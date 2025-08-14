@@ -14,7 +14,7 @@ exercises: 0
 ::::::::::::::::::::::::::::::::::::: objectives
 
 - Be able to add new tasks, based on changes in requirements and priorities from the Stakeholder(s).
-- Know how to re-prioritise a list of requirements using [GitHub Project](../learners/reference.md#github-project) labels and fields..
+- Know how to re-prioritise a list of requirements using [GitHub Project](../learners/reference.md#github-project) labels and fields.
 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
