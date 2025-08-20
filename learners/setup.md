@@ -2,8 +2,6 @@
 title: "Setup"
 ---
 
-# Summary and Setup
-
 **Agile Fundamentals** introduces beginners to the core principles, values, and practices of Agile in a fun, practical, and interactive way. In this workshop, participants will use **LEGO® bricks** to simulate Agile product delivery. By building with LEGO, participants experience firsthand how Agile teams **collaborate, plan, adapt, and deliver value in short cycles**.
 
 The workshop emphasizes **learning by doing**. Participants will practice sprint planning, daily stand-ups, reviews, and retrospectives while iteratively building LEGO products. This hands-on approach makes abstract Agile concepts **tangible and engaging**, even for those with no prior experience.
@@ -15,7 +13,7 @@ The course is delivered in a **hybrid format**:
 No prior knowledge of Agile, project management, or LEGO building is required.
 
 
-# Pre-Reading
+## Pre-Reading
 Before arriving on day one, please complete the following:
 
 - **Introductory Presentation**  
@@ -38,13 +36,13 @@ You'll also be working with the C4 model for software architecture design during
 - **[Optional] Scrum Guide**  
 For a broader understanding of Scrum as an Agile methodology, you can refer to the official [Scrum Guide](https://scrumguides.org/scrum-guide.html), though it's not required for this course.
 
-# Getting Started
+## Getting Started
 
-## For Online Participants
+### For Online Participants
 
 You should have already familiarised yourself with the Mecabricks tool from the pre-reading.
 
-### 1. Mecabricks Setup (All Participants)
+#### 1. Mecabricks Setup (All Participants)
 
 **All Course Participants (Developers and Scrum Masters):**
 
@@ -52,7 +50,7 @@ You should have already familiarised yourself with the Mecabricks tool from the 
 - Create a free account (this is required; without an account, you will not be able to save or export your model)
 - Log in and be ready to start building during the session  
 
-### 2. Miro Board Setup (Scrum Masters)
+#### 2. Miro Board Setup (Scrum Masters)
 
 **Scrum Masters:**
 
@@ -60,11 +58,11 @@ You should have already familiarised yourself with the Mecabricks tool from the 
 - The designated Scrum Master for each team should create a free account at [https://miro.com](https://miro.com)  
 - Be ready to invite team members and use Miro for collaborative activities  
 
-## For In-Person Participants
+### For In-Person Participants
 
 Participants should collect the following items from the facilitator (If any item is unavailable, the facilitator will guide participants on alternative ways to proceed):
 
-### 1. Materials Collection
+#### 1. Materials Collection
 - **LEGO brick sets** – one kit per team
 - **Post-it notes** – for sprint retrospectives  
 - **Printed cards** – for requirement-gathering exercises  
@@ -72,7 +70,7 @@ Participants should collect the following items from the facilitator (If any ite
 - **Five flipcharts** – one for each sprint cycle (To Do, In Progress, Done) and one for the sprint retrospective  
 - **Scotch tape** – to attach flipcharts to the whiteboard  
 
-### 2. Workspace
+#### 2. Workspace
 - Arrange a table large enough for LEGO building and team discussions  
 - **If a whiteboard is available:**  
   - Draw two vertical lines to create three equal columns  
@@ -82,6 +80,5 @@ Participants should collect the following items from the facilitator (If any ite
 - **If a whiteboard is not available:** use tables for workspace, and keep the product backlog on a separate flipchart  
 - Keep Post-it notes, pens, and requirement cards within easy reach for quick access
 
-![Example Whiteboard Setup](./fig/whiteboard_setup.png)
-{alt='Figure 1: Whiteboard Setup'}
+![Example Whiteboard Setup](./fig/whiteboard_setup.png){alt='Figure 1: Whiteboard Setup'}
 
