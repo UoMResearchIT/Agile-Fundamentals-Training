@@ -77,7 +77,11 @@ Participants should collect the following items from the facilitator (If any ite
 - **If a whiteboard is available:**  
   - Draw two vertical lines to create three equal columns  
   - Use the first column for the product backlog  
-  - Divide the remaining two columns into four equal sections, one for each sprint, as shown in Figure 1  
-- Divide a flipchart into three columns for each sprint cycle—**To Do, In Progress, and Done**—and attach it to the whiteboard as shown in the example  
+  - Divide the remaining two columns into four equal sections, one for each sprint, as shown in Figure 1 below
+- Divide a flipchart into three columns for each sprint cycle—**To Do, In Progress, and Done**—and attach it to the whiteboard as shown in the Figure 1 below
 - **If a whiteboard is not available:** use tables for workspace, and keep the product backlog on a separate flipchart  
-- Keep Post-it notes, pens, and requirement cards within easy reach for quick access  
+- Keep Post-it notes, pens, and requirement cards within easy reach for quick access
+
+<img width="764" height="557" alt="whiteboard_setup" src="https://github.com/user-attachments/assets/0504a193-f422-454e-889e-0d8035778931" />
+{alt='Figure 1: Whiteboard Setup'}
+
