@@ -61,9 +61,10 @@ You should have already familiarised yourself with the Mecabricks tool from the 
 
 ### For In-Person Participants
 
+#### 1. Materials Collection
+
 Participants should collect the following items from the facilitator (If any item is unavailable, the facilitator will guide participants on alternative ways to proceed):
 
-#### 1. Materials Collection
 - **LEGO brick sets** – one kit per team
 - **Post-it notes** – for sprint retrospectives  
 - **Printed cards** – for requirement-gathering exercises  
