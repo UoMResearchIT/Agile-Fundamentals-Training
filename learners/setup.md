@@ -2,11 +2,12 @@
 title: "Setup"
 ---
 
-**Agile Fundamentals** introduces beginners to the core principles, values, and practices of Agile in a fun, practical, and interactive way. In this workshop, participants will use **LEGO® bricks** to simulate Agile product delivery. By building with LEGO, participants experience firsthand how Agile teams **collaborate, plan, adapt, and deliver value in short cycles**.
+Agile Fundamentals introduces beginners to the core principles, values, and practices of Agile in a fun, practical, and interactive way. In this workshop, participants will use LEGO® bricks to simulate Agile product delivery. By building with LEGO, participants experience firsthand how Agile teams collaborate, plan, adapt, and deliver value in short cycles.
 
-The workshop emphasizes **learning by doing**. Participants will practice sprint planning, daily stand-ups, reviews, and retrospectives while iteratively building LEGO products. This hands-on approach makes abstract Agile concepts **tangible and engaging**, even for those with no prior experience.
+The workshop emphasises learning by doing. Participants will practise sprint planning, daily stand-ups, reviews, and retrospectives while iteratively building LEGO products. This hands-on approach makes abstract Agile concepts tangible and engaging, even for those with no prior experience.
 
 The course is delivered in a **hybrid format**:  
+
 - **Online participants** use Mecabricks (a virtual LEGO building platform) and Miro Board (for sprint planning and retrospectives).  
 - **In-person participants** use physical LEGO bricks, Post-it notes, pens, flipcharts, and requirement-gathering cards.  
 
@@ -44,7 +45,7 @@ You should have already familiarised yourself with the Mecabricks tool from the 
 
 #### 1. Mecabricks Setup (All Participants)
 
-**All Course Participants (Developers and Scrum Masters):**
+**All Course Participants:**
 
 - Visit [https://mecabricks.com](https://mecabricks.com)  
 - Create a free account (this is required; without an account, you will not be able to save or export your model)
@@ -76,7 +77,7 @@ Participants should collect the following items from the facilitator (If any ite
   - Draw two vertical lines to create three equal columns  
   - Use the first column for the product backlog  
   - Divide the remaining two columns into four equal sections, one for each sprint, as shown in Figure 1 below
-- Divide a flipchart into three columns for each sprint cycle—**To Do, In Progress, and Done**—and attach it to the whiteboard as shown in the Figure 1 below
+- Divide a flipchart into three columns for each sprint cycle *To Do, In Progress, and Done* to create a Kanban board and attach it to the whiteboard as shown in the Figure 1 below
 - **If a whiteboard is not available:** use tables for workspace, and keep the product backlog on a separate flipchart  
 - Keep Post-it notes, pens, and requirement cards within easy reach for quick access
 
