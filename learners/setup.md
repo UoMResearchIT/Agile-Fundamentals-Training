@@ -82,6 +82,6 @@ Participants should collect the following items from the facilitator (If any ite
 - **If a whiteboard is not available:** use tables for workspace, and keep the product backlog on a separate flipchart  
 - Keep Post-it notes, pens, and requirement cards within easy reach for quick access
 
-<img width="764" height="557" alt="whiteboard_setup" src="https://github.com/user-attachments/assets/0504a193-f422-454e-889e-0d8035778931" />
+![Example Whiteboard Setup](./fig/whiteboard_setup.png)
 {alt='Figure 1: Whiteboard Setup'}
 
