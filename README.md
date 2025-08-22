@@ -1,14 +1,19 @@
-# Agile Fundamentals
+# Agile Methods for RSEs
 This lesson is a template lesson that uses [The Carpentries Workbench][workbench].
 
 ## Lesson Description
 ### Purpose
-
+This training lesson is a hackathon for one or more groups of RSEs to put Agile and Scrum methods into practice with hands-on exercises. These exercises involve working collaboratively in development teams, each with a Scrum Master, to create and improve the front-end of a pet show event planning web application. The emphasis is not on the software produced but the process which is followed and how participants work together. 
 
 ### Learning Outcomes
-
+1.	Understand the agile workflow and its constituent steps and inputs and outputs.
+2.	Know the divisions of responsibility and ownership of the elements of the process.
+3.	Work confidently with Git and GitHub as part of the Agile process in a consistent manner.
+4.	Gain familiarity and confidence in agile activities and the key components of iterations.
 
 ### Target Audience
+A typical learner for this course is a Research Software Engineer (RSEs), or anyone similar, who develops software for academic research projects. The course is for both software developers (e.g. RSEs) and software Project Managers (e.g. RSE Leaders).
+For each 2-day course event, the participants divide into one or more teams, each consisting of a project manager and 1-4 software developers. Developer and PM roles can be swapped over after day 1.
 
 
 ## Contributing Information
@@ -31,12 +36,12 @@ This indicates that the maintainers will welcome pull requests fixing such issue
 
 Current maintainers of this lesson (in alphabetical order) are:
 
-* [Adina Rahim](https://github.com/Adina-Rahim)
-
+* [Ann Gledson](https://github.com/annannfryingpan)
+* [Adrian Harwood](https://github.com/aharwood2)
 
 ## Contact
 
-If you have any questions, contact [@Adina-Rahim](https://github.com/Adina-Rahim)
+If you have any questions, contact [@annannfryingpan](https://github.com/annannfryingpan)
 
 
 

@@ -11,7 +11,7 @@
 carpentry: 'incubator'
 
 # Overall title for pages.
-title: 'Agile Fundamentals'
+title: 'Agile methods for RSEs'
 
 # Date the lesson was created (YYYY-MM-DD, this is empty by default)
 created: '2024-01-23'
@@ -71,7 +71,7 @@ episodes:
 # Information for Learners
 learners:
 - setup.md
-- micro_project.md
+- handbook.md
 - reference.md
 
 
