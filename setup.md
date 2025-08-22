@@ -12,11 +12,8 @@ The course is delivered in a hybrid format:
 - In-person participants use physical materials, group activities, and face-to-face collaboration to practise Agile techniques.
 
 ::::::::::::::::::::::::::::::::::::::::::  prereq
-
-This is an introductory course that requires no prior knowledge of Agile, Scrum, Project Management.
-
+This is an introductory course that requires no prior knowledge of Agile, Scrum, or Project Management.
 ::::::::::::::::::::::::::::::::::::::::::::::::::
-
  
 ## Getting Started
  

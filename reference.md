@@ -2,6 +2,7 @@
 title: "Learner Reference"
 ---
 
+
 ## Glossary
 This glossary defines the key terms used in the handbook and also throughout this course.
 
