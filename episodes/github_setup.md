@@ -17,7 +17,7 @@ There is a departmental [RSE Repository Template](https://github.com/UoMResearch
 - [__Java Web__](https://github.com/UoMResearchIT/Java-Web-Template)
 - [__Blazor Web__](https://github.com/UoMResearchIT/Blazor-NET8-Template)
 
-New repositories should be created from the above templates and named with capitalised words and dashes between words e.g. My-New-Repo as per the conventions established in the Agile Methods for RSEs Handbook. Something like "Agile-Training-YEAR-Group-A" would be a suitable name.
+New repositories should be created from the above templates and named with capitalised words and dashes between words e.g. My-New-Repo as per the conventions established in the [Agile Methods for RSEs Handbook](../learners/handbook.md#departmental-repo-and-project-templates). Something like "Agile-Training-YEAR-Group-A" would be a suitable name.
 
 
 ::::::::::::::::::::::::::::::::::::: callout
@@ -32,7 +32,7 @@ There are also associated rulesets to be imported to ensure GitFlow is enforced 
 
 
 ## Template GitHub Project
-New projects should be created from the [departmental project template](https://github.com/orgs/UoMResearchIT/projects/33) and named starting with the RTP reference followed by a capitalised name e.g. RTP-123 My Cool Project as per the conventions established in the Agile Methods for RSEs Handbook. For the training course, we do not have an RTP reference so you can use a name such as "**[INTERNAL] Agile Training `<year>` Group A**" (make sure that **`<year>`** is replaced with the current year).
+New projects should be created from the [departmental project template](https://github.com/orgs/UoMResearchIT/projects/33) and named starting with the RTP reference followed by a capitalised name e.g. RTP-123 My Cool Project as per the conventions established in the [Agile Methods for RSEs Handbook](../learners/handbook.md#departmental-repo-and-project-templates). For the training course, we do not have an RTP reference so you can use a name such as "**[INTERNAL] Agile Training `<year>` Group A**" (make sure that **`<year>`** is replaced with the current year).
 
 ## Have a Go
 In the challenge below, you will use the repository and project templates to get your micro-project set up.
