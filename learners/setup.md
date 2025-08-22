@@ -16,6 +16,7 @@ The course is delivered in a hybrid format:
 This is an introductory course that requires no prior knowledge of Agile, Scrum, Project Management.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
+
  
 ## Getting Started
  

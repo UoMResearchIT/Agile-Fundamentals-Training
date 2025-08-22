@@ -71,9 +71,10 @@ episodes:
 # Information for Learners
 learners:
 - setup.md
-- handbook.md
+- micro_project.md
 - reference.md
 - micro_project.md
+- handbook.md
 
 
 # Information for Instructors
