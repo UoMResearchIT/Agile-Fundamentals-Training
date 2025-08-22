@@ -12,6 +12,6 @@
 "episodes/sprint_review_and_retro.md" "919ab95541b382ef5a75e00c8f1ce8e1" "site/built/sprint_review_and_retro.md" "2025-07-28"
 "episodes/backlog_refinement.md" "c3581cc9f996ac1ea176077d8a469e2b" "site/built/backlog_refinement.md" "2025-08-19"
 "instructors/instructor-notes.md" "cae72b6712578d74a49fea7513099f8c" "site/built/instructor-notes.md" "2025-07-28"
-"learners/setup.md" "4fd4fe1fa4eba2cc1ba72cf7766f3314" "site/built/setup.md" "2025-08-20"
+"learners/setup.md" "fff4f8e556852ff48459510a7127684d" "site/built/setup.md" "2025-08-22"
 "learners/reference.md" "66be93a13dccdf08a837674b1ca6d330" "site/built/reference.md" "2025-08-22"
 "profiles/learner-profiles.md" "3243196b48c0afb36c754986e758267e" "site/built/learner-profiles.md" "2025-07-28"
