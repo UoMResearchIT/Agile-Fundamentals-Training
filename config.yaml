@@ -17,7 +17,7 @@ title: 'Agile methods for RSEs'
 created: '2024-01-23'
 
 # Comma-separated list of keywords for the lesson
-keywords: 'agile, scrum, RSE, software, lesson'
+keywords: 'agile, scrum, software, lesson'
 
 # Life cycle stage of the lesson
 # possible values: pre-alpha, alpha, beta, stable
@@ -33,7 +33,7 @@ source: 'https://github.com/UoMResearchIT/agile-training-workshop'
 branch: 'main'
 
 # Who to contact if there are any issues
-contact: 'ann.gledson@manchester.ac.uk'
+contact: 'adina.rahim@manchester.ac.uk'
 
 # Navigation ------------------------------------------------
 #
@@ -71,7 +71,7 @@ episodes:
 # Information for Learners
 learners:
 - setup.md
-- handbook.md
+- micro_project.md
 - reference.md
 
 
