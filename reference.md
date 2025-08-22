@@ -2,6 +2,34 @@
 title: "Learner Reference"
 ---
 
+## Agile Methods for RSEs Handbook
+[Agile Methods for RSEs Handbook](../learners/handbook.md)
+
+## RSE Request Document for Micro-Project
+The following sections follow the typical structure of the "RSE Request Document" used as part of the departmental Project Demand and Monitoring Process. This document is described further in the [Agile Methods for RSEs Handbook](../learners/handbook.md#requirements-capture-and-development). It is used to record initial discussions with the customer and outlines the broad scope and gist of the project. Where possible, it also suggests fundamental requirements to help define the potential solution enough such that project effort and duration may be estimated. This information is then used for funding applications and/or scheduling and resourcing. 
+
+For this training course, the RSE Request Document below represents the scope of the development work to allow population of the backlog.
+
+![](fig/pets.jpg){alt='C4 Architecture diagram for BestInShow.'}
+
+### Project Background 
+An event planning company "BestInShow" want to increase event participation, by estimating the number of registered people that are likely to attend events, based on their travel preferences and other event related demographics. There is an existing solution for holding and querying customer and venue data deployed at http://10.99.53.60/. (For a full list of the available API calls, suffix the URL with "/api/ui" .) The database is populated with the people and venues from a survey conducted by the marketing department. The backend provides a basic API, based only on [CRUD](../learners/reference.md#crud) operations on the customers, venues and pets and is maintained by an external company who are not prepared to update the backend in any way. The customer would like us to construct a suitable user interface to allow Event Organisers (the end users) to query the data locally instead so that decisions can be made by their staff with respect to efficient organisation of events. 
+
+#### Technical Information 
+The API and Database use Python / Flask / SQLite / Swagger as their technologies but, naturally, any client application that supports REST API calls can be used with it. We can create a frontend solution of our choice; the customer is not wedded to any particular technology. The external company maintaining the backend are not prepared to update it in anyway so we have to work with what we have. 
+
+#### Existing Software Architecture 
+The current system already has a simple existing architectural design which the customer would like to preserve to minimise the need for backend maintenance. We therefore propose to develop the frontend software without further modification to the backend. 
+![BestInShow Solution Architecture](fig/architecture_best_in_show.png){alt='C4 Architecture diagram for BestInShow.'}
+
+### Requirements 
+The customer would like us to deliver a suitable solution which meets the following primary goals. 
+
+1. They want event organisers to use some kind of application to effectively retrieve and view the information in the database. 
+2. They would like for event organisers to view the venues on a map of some kind. 
+3. They would like event organisers to filter the information so that only data which satisfies their queries is shown on the map: e.g. show me all the venues with a capacity over 100. 
+4. They would like an optimisation algorithm to run which minimises the number of venues required to run shows so all participants in the database can attend. 
+
 ## Glossary
 This glossary defines the key terms used in the handbook and also throughout this course.
 
