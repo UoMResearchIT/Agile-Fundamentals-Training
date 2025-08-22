@@ -14,7 +14,7 @@ The course is delivered in a hybrid format:
   
 ::::::::::::::::::::::::::::::::::::::::::  prereq
  
-This is an introductory course that requires no prior knowledge of Agile, Scrum, project management, or LEGO building.
+This is an introductory course that requires no prior knowledge of Agile, Scrum, or Project Management.
  
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
