@@ -22,8 +22,8 @@ exercises: 0
 ::::::::::::::::::::::::::::::::::::::::::::::::
 --->
 
-## 1	Defining the Product
-### 1.2	Product Visioning
+## 1.	Defining the Product
+### 1.2.	Product Visioning
 In Agile, projects don’t start with long requirement documents. Instead, they begin with a Product Vision. The Product Vision explains the purpose of the product, the value it should deliver, and the people it is intended to serve.
 
 The Product Vision is usually introduced by the Product Owner at the start of a project to give everyone a shared sense of direction. It is owned by the Product Owner, but shaped together with stakeholders, customers, and business goals. The vision then acts as a guiding “north star”, helping the team stay focused throughout development.
@@ -60,7 +60,7 @@ While the PO shares the vision, the rest of the team listens actively and notes 
 :::::::::::::::::::::::::::::::::::::
 
 
-## Product Backlog Creation as User Story Mapping 
+## 2. Product Backlog Creation as User Story Mapping 
 
 Once the Product Vision is clear — the why and who of the product — the next step is to move towards the what. We need a structured way of capturing the key insights about:
 
@@ -78,7 +78,7 @@ In Agile, the responsibility for creating the Product Backlog and writing user s
 
 Here, we want to make backlog creation a joint effort. This approach ensures genuine collaboration between the business, domain experts, and engineering, allowing the team to leverage the knowledge and expertise of all parties involved.
 
-### Structure of User Story Map
+### 2.1. Structure of User Story Map
 
 User story map consists of two main layers. The top layer (backbone) displays main user actions, while the bottom layer contains detailed breakdowns of these actions. 
 
@@ -111,7 +111,7 @@ The horizontal layout maps the user flow:
 - Activities arranged in user flow order.  
 - Related Epics placed under activities.
 
-### Core Components of User Story Map Structure
+### 2.1.1. Core Components of User Story Map Structure
 
 The user story map is built on several key components that work together to create a comprehensive view of your product. 
 
