@@ -22,24 +22,97 @@ exercises: 0
 ::::::::::::::::::::::::::::::::::::::::::::::::
 --->
 
-## Introduction
-The initial scope of a project, along with high-level stakeholder needs, is captured in an RSE Request Document completed at the beginning of the demand process. This document is used by us to communicate a likely scope for the project to reserachers and includes the initial costing for the service. After a project kicks off, this scoping document forms the basis of the initial population of the backlog with more granular [Issues](../learners/reference.md#issue-github), (see the [Requirements Capture and Development section in the Handbook](../learners/handbook.md#requirements-capture-and-development)).
+## 1	Defining the Product
+### 1.2	Product Visioning
+In Agile, projects don’t start with long requirement documents. Instead, they begin with a Product Vision. The Product Vision explains the purpose of the product, the value it should deliver, and the people it is intended to serve.
 
-The [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and owns and defines end-user requirements. These are divided into [Functional](../learners/reference.md#functional-requirements) and [Non-Functional](../learners/reference.md#non-functional-requirements) which are described below. The P.O. will then break these requirements down into a set of high-level, prioritised [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) which are entered as new items in the [GitHub Project](../learners/reference.md#github-project). These items (called [Issues](../learners/reference.md#issue-github) in GitHub terminology) can also be linked to larger bodies of work called [Epics](../learners/reference.md#epic), which may span multiple repositories (see the [Issue Hierarchies section in the handbook](../learners/handbook.md#issue-hierarchies).) The departmental [GitHub project template](https://github.com/orgs/UoMResearchIT/projects/33) provides custom fields for assigning [Issues](../learners/reference.md#issue-github) to [Epics](../learners/reference.md#epic).
+The Product Vision is usually introduced by the Product Owner at the start of a project to give everyone a shared sense of direction. It is owned by the Product Owner, but shaped together with stakeholders, customers, and business goals. The vision then acts as a guiding “north star”, helping the team stay focused throughout development.
 
-As part of [Sprint Planning](../learners/sprint_planning.md), the [Development Team](../learners/reference.md#development-team) will use the [Issues](../learners/reference.md#issue-github) developed by the [Product Owner](../learners/reference.md#product-owner) to generate more granular tasks for them to complete during a Sprint.
+A good Product Vision is built incrementally, with plenty of opportunities for inspection and adaptation as the product evolves. It is a stand-alone, transparent reference point that allows both stakeholders and the Scrum Team to clearly understand the product’s overall intention.
 
-## Types of Requirements
+::::::::::::::::::::::::::::::::::::: challenge 
 
-### Functional Requirements
-[Functional Requirements](../learners/reference.md#functional-requirements) are based on the functionality that the user wants to see, in order for the product to fulfil their specific needs. 
+## Challenge 1: Understanding the Product (15 min)
 
-### Non-Functional Requirements
-[Non-Functional Requirements](../learners/reference.md#non-functional-requirements) are based on expectations of the system, rather than specific tasks that the user wants to perform. They related to things like usability, scalability and performance. They are usually defined by the developers, rather than by the user.
+### Step 1: Facilitator/PO Briefing (5 minutes)
 
-The following table shows the main differences between the two types of requirements:
-![Functional vs Non-Functional Requirements](./fig/Requirements_func_nonfunc.png){alt='Table of functional vs non-functional requirements.'}
-[Figure source: www.altexsoft.com/blog/functional-and-non-functional-requirements-specification-and-types/](https://www.altexsoft.com/blog/functional-and-non-functional-requirements-specification-and-types/)
+- The Product Owner (PO) presents the **Product Vision** (using the provided vision document or in their own words).
+
+#### Team Listening Task
+While the PO shares the vision, the rest of the team listens actively and notes down:
+
+1. What they think the _purpose of the product_ is.
+2. What they think the _core value_ the product will deliver is.
+3. Who the _end users_ are (people the product is intended to serve). Identify user types (personas).
+
+### Step 2: Reflection & Feedback (10 minutes)
+
+- Each team member shares their notes with the group and engages in a group discussion.
+- The group discusses:
+  - Whether the vision was clear.
+  - Whether they can correctly identify the purpose, core value, and all user types/end users.
+- At the end of the discussion, the team should agree on what they understood from the PO’s briefing about:
+  - Purpose of the product
+  - Core value it will deliver
+  - End users
+- Team members can ask questions to the **Facilitator acting as PO** to clarify anything.
+
+:::::::::::::::::::::::::::::::::::::
+
+
+## Product Backlog Creation as User Story Mapping 
+
+Once the Product Vision is clear — the why and who of the product — the next step is to move towards the what. We need a structured way of capturing the key insights about:
+
+-	the people who will use the product,
+-	their needs,
+-	the possible solutions to meet those needs, and
+-	the minimum viable product (MVP).
+  
+To do this, we use User Story Mapping.
+
+User Story Mapping is a visual representation of the steps a customer takes when interacting with a product, from start to finish. It captures all the tasks a user would typically complete as part of their journey. It also acts as a backlog co-creation tool, allowing the Scrum Team and stakeholders to build the initial Product Backlog together.
+This way, instead of a long list of tasks, the backlog starts as a shared map of how the product should deliver value, how to do release plan and guiding the team towards the first release or minimum viable product (MVP).
+
+In Agile, the responsibility for creating the Product Backlog and writing user stories primarily lies with the Product Owner (PO). It is not necessary for a PO to create the backlog personally – he or she may instruct the development team and/or the Scrum Master to help him/her in defining the backlog items and in estimating them. 
+
+Here, we want to make backlog creation a joint effort. This approach ensures genuine collaboration between the business, domain experts, and engineering, allowing the team to leverage the knowledge and expertise of all parties involved.
+
+### Structure of User Story Map
+
+User story map consists of two main layers. The top layer (backbone) displays main user actions, while the bottom layer contains detailed breakdowns of these actions. 
+
+
+![Structure of User Story Map](./fig/USM-Structure.png){alt='Structure of User Story Map.'}
+
+**1. The Backbone**
+
+The backbone forms the foundation with two key elements:
+
+- **User Activities**: Main user actions.  
+- **Steps (Epics)**: Major feature groups supporting activities.
+
+
+**2. Release Slices / Horizontal Slicing**
+
+Release Slices (or Horizontal Slicing) represent complete, usable features and make releases manageable:
+
+- First slice contains MVP features.  
+- Later slices include additional features.  
+- Each slice delivers user value.  
+
+> Your first slice (MVP) should focus on solving the **user’s core problem**.
+
+
+**3. Horizontal Organization: Following the User’s Journey**
+
+The horizontal layout maps the user flow:
+
+- Activities arranged in user flow order.  
+- Related Epics placed under activities.  
+- Details added in lower levels as User Stories.
+
+
 
 ## Requirements Prioritisation using MuSCoW
 A list of requirements (both [Functional](../learners/reference.md#functional-requirements) and [Non-Functional](../learners/reference.md#non-functional-requirements)) can be ellicited from the stakeholder needs by the [Product Owner](../learners/reference.md#product-owner) (the [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team) in today's set-up). These can 
