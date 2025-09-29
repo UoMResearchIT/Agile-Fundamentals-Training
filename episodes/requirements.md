@@ -109,8 +109,71 @@ Release Slices (or Horizontal Slicing) represent complete, usable features and m
 The horizontal layout maps the user flow:
 
 - Activities arranged in user flow order.  
-- Related Epics placed under activities.  
-- Details added in lower levels as User Stories.
+- Related Epics placed under activities.
+
+### Core Components of User Story Map Structure
+
+The user story map is built on several key components that work together to create a comprehensive view of your product. 
+
+-	User Personas
+-	User Activities (Backbone)
+-	Epics
+-	User Stories 
+-	Release Slices (Swimlanes)
+  
+We’re going to explore each part of the User Story Map and see how it helps us build a Product Backlog. To make things easier to follow, I’ll use a sample product — ‘The Rental Booking Product’ (similar to Booking.com or Airbnb) — just to show you how each step works. This is only for illustration. After each step, you’ll then practise by applying the same method to our real product, Smart City. By the end, you’ll have created your own initial Product Backlog as a User Story Map.
+
+#### User Personas
+
+User personas are fictional representations of your actual users. They help teams deeply understand who they are building for.
+
+**Example:** Consider a rental booking product, e.g., Booking.com/Airbnb:
+
+The possible personas for rental booking product are listed below:
+
+- Traveler/Guest  
+- Host  
+- Admin 
+
+> The most important persona for The Rental Booking is usually the guest (the traveler) — because they are the primary driver of usage and revenue. Without guests booking, hosts and the platform itself don’t function.
+
+Now that you have identified the different users of the product in **Challenge 1**, it’s time to make some tough decisions. In the real world, teams rarely have unlimited time, budget, or resources to satisfy everyone at once. Agile encourages us to focus on delivering the highest value first — which means deciding _whose needs matter most at the start._
+
+::::::::::::::::::::::::::::::::::::: challenge 
+
+## Challenge 2: Ranking the User Types / Personas for Smart City Product (5 mins)
+
+As a team, **rank the identified users by importance**.
+
+Decide:  
+
+- Which user must we satisfy first for the product to deliver **real value**?  
+- Consider trade-offs: If resources are limited, whose needs could reasonably be postponed until later without undermining the product’s **core purpose**?  
+- Discuss and agree on a **shared ranking**.
+
+:::::::::::::::::::::::::::::::::::::
+
+
+### User Activities (Backbone)
+
+As mentioned earlier, the backbone of the story map consists of the main things users do when interacting with the product. These high-level user activities form the structure. This is also called users’ Goals.
+
+How to define effective user activities?
+
+-	Focus on the user’s goals, not just features
+-	Arrange activities horizontally in the order users would complete them
+-	Group related activities together for better organisation
+
+User activities create the “why” behind your development efforts, while the lower-level details fill in the “what” and “how.”
+
+**Example:** For a rental booking product e.g., Booking.com/Airbnb 
+
+![User Activities for rental booking product](./fig/USM-Activities.png){alt='User Activities for rental booking product.'} 
+
+
+
+
+
 
 
 
