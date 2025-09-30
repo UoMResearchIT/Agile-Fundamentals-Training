@@ -45,7 +45,7 @@ While the PO shares the vision, the rest of the team listens actively and notes 
 2. What they think the _core value_ the product will deliver is.
 3. Who the _end users_ are (people the product is intended to serve). Identify user types (personas).
 
-### Step 2: Reflection & Feedback (10 minutes)
+### Step 2: Reflection & Discussion (10 minutes)
 
 - Each team member shares their notes with the group and engages in a group discussion.
 - The group discusses:
@@ -55,7 +55,7 @@ While the PO shares the vision, the rest of the team listens actively and notes 
   - Purpose of the product
   - Core value it will deliver
   - End users
-- Team members can ask questions to the **Facilitator acting as PO** to clarify anything.
+- Team members can ask questions to the Facilitator acting as PO to clarify anything.
 
 :::::::::::::::::::::::::::::::::::::
 
