@@ -229,10 +229,8 @@ Connecting user stories to the higher-level activities and epics on your map pro
 - Identify the _big things_ this user needs to do (Activities).  
 - Arrange Activities _left-to-right_ in chronological order , this creates the **“backbone”** of the story map.  
 
-
 ### Step 2: Break Activities into Epics
 - For each _Activity_, define _Epics_ (bigger goals within the Activity).  
-
 
 ### Step 3: Break Epics into User Stories
 - Write _User Stories_ (specific actions to achieve the epic) under each _Epic_.  
@@ -308,106 +306,29 @@ In short, release planning helps us make tough choices about what to deliver fir
 By combining swimlanes with MoSCoW prioritisation, you can clearly see what to build first (MVP), what comes next, and what can be deferred and by structuring your story map into swimlanes, you can better align development to your product roadmap.
 
 
+::::::::::::::::::::::::::::::::::::: challenge 
 
 
+## Challenge 4: Prioritise User Stories and Plan First Release/MVP (5–7 mins)
 
+In your teams, take on the **P.O. role** and
 
+- Prioritising User Stories with MoSCoW
+- Organise the MoSCoW-labelled stories into horizontal swimlanes 
+- Plan the First Release / MVP
+- Reprioritise as Needed (Adjust stories between swimlanes if necessary to ensure the first release delivers maximum user value)
 
---------------------------------------
-
-
-## Breaking Requirements Down into User Stories and Tasks
-![Epics, Stories and Tasks](./fig/epics_stories_tasks.png){alt='Epics, stories and Tasks hierarchy.'}
-
-Figure source: [https://www.atlassian.com/agile/project-management/epics-stories-themes](https://www.atlassian.com/agile/project-management/epics-stories-themes)
-
-Next we can begin to consider how these high-level requirements can be translated into [Issues](../learners/reference.md#issue-github) residing in our [GitHub Project](../learners/reference.md#github-project). In [Scrum](../learners/reference.md#scrum), [Functional Requirements](../learners/reference.md#functional-requirements) are expressed as [User Stories](../learners/reference.md#user-story), requirements written from the perspective of an end-user.
-
-#### A User Story Template and Some Examples
-What defines a user story is how it is expressed. It uses a sentence template:
-
-_"As a [persona], I [want to], [so that]."_
-
-- As a postgrad, I want to collaborate with fellow students on the system to run analyses on the data.
-- As a researcher, I want to calibrate our model by uploading existing data sets as text files. 
-- As a manager, I want to be able to view my colleagues progress graphically, so I can better report our success and failures.
-
- Where possible, [Functional Requirements](../learners/reference.md#functional-requirements) must be written as user stories and recorded in the [Issue](../learners/reference.md#issue-github) tracker of the relevant repository. These should be marked as a user story using the label provided in the [department repo template](https://github.com/UoMResearchIT/RSE-Repository-Template). As well as user stories, all tasks (things that need to be done that cannot be expressed as a user story) must be recorded on [Backlog](../learners/reference.md#product-backlog-backlog) on the GitHub [Issue](../learners/reference.md#issue-github) tracker associated with the project. Issues must have clear titles and enough detail in their descriptions to make it clear what the [Definition of Done](../learners/reference.md#definition-of-done) looks like.
-
-[Non-Functional Requirements](../learners/reference.md#non-functional-requirements) can be simply stated without any particular syntax.  
+**Instructions**
+- In-person participants: Use duct tape or markers on the wall/board to divide the sections to separate our releases.  
+- Online participants: Use lists or labels to in Trello organise stories into releases.
+- - Scrum Masters: Ensure that all members of the team are involved.
  
-## Epics
-Epics are large bodies of work that take multiple sprints to complete (e.g. the application needs to have a low memory footprint, or it needs to run fast). They could be considered "meta-issues" but should not be represented as [Issues](../learners/reference.md#issue-github) at all as they can span multiple repositories. (See the [Issue Hierarchies](../learners/handbook.md#issue-hierarchies) section of the handbook for more details on Managing Epics.) The departmental [GitHub project template](https://github.com/orgs/UoMResearchIT/projects/33) provides custom fields for assigning [Issues](../learners/reference.md#issue-github) to [Epics](../learners/reference.md#epic).
-
-## Adding Stories, Tasks and Epics to our GitHub Project
-The new [GitHub Project](../learners/reference.md#github-project) that you created during the [Set-Up](../episodes/github_setup.md) does not yet contain any [Issues](../learners/reference.md#issue-github). The next step is to add the high-level [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) that the [Product Owner](../learners/reference.md#product-owner) has created, to the [Product Backlog](../learners/reference.md#product-backlog-backlog). In practice, they are added as [Issues](../learners/reference.md#issue-github) to the new [GitHub Project](../learners/reference.md#github-project). These can also be assigned to larger [Epics](../learners/reference.md#epic) if required using the custom field.
-
-::::::::::::::::::::::::::::::::::::: callout
-
-An [Issue](../learners/reference.md#issue-github) in GitHub Projects is a generic term for [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) in the [Product Backlog](../learners/reference.md#product-backlog-backlog). In other words, a [Tasks](../learners/reference.md#task) and a [User Story](../learners/reference.md#user-story) are types of [Issues](../learners/reference.md#issue-github).
 
 :::::::::::::::::::::::::::::::::::::
 
-![The Product Backlog](./fig/product_backlog.png){alt='Product Backlog visualisation from slides'}
-
-To add a new Issue, go to your [GitHub Project](../learners/reference.md#github-project), find the [Product Backlog](../learners/reference.md#product-backlog-backlog) view and then click on the '+' symbol next to "Add Item" text and click on "Create a New Issue". If adding an Issue directly in the project view like this you will see that it is created as a "draft" or note to begin with. You must convert these drafts into Issues as soon as possible. In the side panel displayed when the Issue is clicked you can select "Convert to Issue" to assign the Issue to a repository and enabled all the options. It may be necessary to create an [Issue-Only Repository](../learners/handbook.md#issue-only-repositories) to hold issues that wouldn't make sense living alongside code. You can aggregate Issues from multiple repositories in the same project and even ducplicate the auto-add workflow to automatically add issues from multiple repositories.
-
-### Examples of User Stories for the Micro Project
-Below is an example of some [User Stories](../learners/reference.md#user-story) that have been generated from the request document. These are written in the User Story style and map directly onto one of the stakeholder needs in the request document. They may all be considered to be part of an [Epic](../learners/reference.md#epic) called "Displaying Data on the UI".
-
-| Req. # (from request doc) | Task Detail         |
-| ------------- | ----------------------------------------------------------|
-| 1             | As a user, I would like to see a list of venues in a table along with locations and capacities |
-| 1             | As a user, I would like to see a list of pet owner names in a table along with their \n location and the maximum distance they are prepared to travel |
-| 1             | As a user, I would like to see a list of pet names, types and owners' names in a table |
 
 
-It is important to write clear titles and descriptions for all [Issues](../learners/reference.md#issue-github) being added. If you need to add an Issue quickly, you can begin with just a title, but other details should be added as early as possible. For example a good description that makes it clear what the Issue is about and what its [Definition of Done](../learners/reference.md#definition-of-done) is.
 
-::::::::::::::::::::::::::::::::::::: challenge
-
-## Challenge 2: 
-- Acting as P.O. again, re-interpret your requirements from the previous challenge as user stories and add to your [GitHub Project](../learners/reference.md#github-project) for the Pet Show Planning front-end product.
-- In your new GitHub Projects repository, use the "Add Item" button to add your new Stories and Tasks to the [Product Backlog](../learners/reference.md#product-backlog-backlog). Be sure to add clear titles and descriptions, with a clear [Definition of Done](../learners/reference.md#definition-of-done) for each one.
-- There should already be a field, for each [Issues](../learners/reference.md#issue-github) called MuSCoW, with the options: "Must have", "Should have", "Could have" and "Won't have". Assign the appropriate "MuSCoW" value to each Issue. Feel free to ask the Stakeholders (represented by the course organisers) their thoughts about the level of priority for each Issue if you are unsure.
-
-::::::::::::::::::::::::::::::::::::::::::::::::
-
-::::::::::::::::::::::::::::::::::::: callout
-
-It may be necessary to create an [Issue-Only Repository](../learners/handbook.md#issue-only-repositories) and aggregate [Issues](../learners/reference.md#issue-github) onto a single project backlog from multiple repositories to ensure the full scope of the project is visible. The [GitHub Project](../learners/reference.md#github-project) must be created at the organisation level from the department template (see [Setup](../episodes/setup.md)) and linked to all relevant repositories. Auto-add workflows for each member repository can be configured by duplicating the default workflow provided in the project template.
-
-::::::::::::::::::::::::::::::::::::: 
-
-## Further Prioritisation and Categorisation of Issues
-It is up to the [Scrum Team](../learners/reference.md#scrum-team) how items in the [Product Backlog](../learners/reference.md#product-backlog-backlog) are prioritised and what system is used, and the [Product Owner](../learners/reference.md#product-owner) has the final say. Each [Issue](../learners/reference.md#issue-github) could be assigned a "priority", which shows its level of urgency and which can be a number, or text categories. The template project already has a "Priority" field with "High", "Medium" and "Low" values included. To further categorise Issues, descriptors could also be added as new labels, to the "Labels" field. 
-
-- __To add further labels to the labels field__: 
-Visit the repository connected to your [GitHub Project](../learners/reference.md#github-project), and select either "Pull Requests" or "Issues". In the top right-hand corner, select "Labels" to see a list of all existing labels, and then select "New Label". Note that labels live in a repository and are not syncrhonised across repositories in a project.
-
-- __To view a list of all available fields__: 
-Click on the "+" symbol at the right-hand end of the column headers, (in the "Product Backlog" view). This will show a drop-down menu of all "Visible fields" and "Hidden fields" and these can be toggled to change visibility. 
-
-- __To add a new field__: 
-The option to add a new field ("+ New Field") is also included in the drop-down menu of available fields, described above.
-
-- __To edit or delete fields__: 
-Click on the ellipse ("...") symbol next to the field's title, in the column header.
-
-### How can we add Epics into our GitHub Project?
-An [Epic](../learners/reference.md#epic) field already exists in the template project, but each [Scrum Team](../learners/reference.md#scrum-team) must replace the placeholder values with the relevant titles and descriptions for that project. When editing the Epic field's options in the [GitHub Project](../learners/reference.md#github-project) settings, each individual option should be given a short title but the description of the option can be used to express the Epic (using a user story sentence structure if necessary) or simply to add detail to what the Epic is about e.g. Title: "Implement UI"; Description: "As a user, I would like to interact with a graphic user interface, so non-technical people can use the software"
-
-::::::::::::::::::::::::::::::::::::: challenge
-
-## Challenge 3: 
-- Try adding more labels to the "Labels" field to group [Issues](../learners/reference.md#issue-github). For example, your team could add labels like: "Map Feature", using the above instructions. 
-- Have a go at editing the "Epic" field and replacing the placeholder values with one or two Epics relating to your project.
-- Mark each new Issue with the relevant options in the "Label" and "Priority" fields. (Feel free to ask the Stakeholders (represented by the course organisers) their thoughts about the level of priority for each Issue.)
-- If any Issues belong to [Epics](../learners/reference.md#epic), have a go at assigning that Epic to the Issue.
-
-::::::::::::::::::::::::::::::::::::::::::::::::
-
-Our [Product Backlog](../learners/reference.md#product-backlog-backlog) is now up to date with the latest set of requirements from the users broken down into "User Stories" and "Tasks" (and represented as [Issues](../learners/reference.md#issue-github) in GitHub). The first sprint is almost ready to begin, but first we need a [Sprint Planning](../learners/reference.md#sprint-planning) Meeting, to select a subset of these Issues to go into the [Sprint Backlog](../learners/reference.md#sprint-backlog), the set of items that will be worked on during this sprint. 
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
