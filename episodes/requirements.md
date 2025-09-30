@@ -154,7 +154,7 @@ Decide:
 :::::::::::::::::::::::::::::::::::::
 
 
-#### 2.1.1.2. Identify User Activities
+#### 2.1.1.2. Define User Activities
 
 As mentioned earlier, the backbone of the story map consists of the main things users do when interacting with the product. These high-level user activities form the structure. This is also called users’ Goals.
 
