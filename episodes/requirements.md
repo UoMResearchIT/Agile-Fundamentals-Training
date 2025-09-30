@@ -154,7 +154,7 @@ Decide:
 :::::::::::::::::::::::::::::::::::::
 
 
-#### 2.1.1.2. User Activities (Backbone)
+#### 2.1.1.2. Identify User Activities
 
 As mentioned earlier, the backbone of the story map consists of the main things users do when interacting with the product. These high-level user activities form the structure. This is also called users’ Goals.
 
@@ -172,7 +172,7 @@ User activities create the “why” behind your development efforts, while the 
 
 **💡Tip:** You can often infer User Activities from wireframes as a starting point, since wireframes show the main steps a user takes in the interface.
 
-#### 2.1.1.3. Epics
+#### 2.1.1.3. Identify Epics (Steps) from User Activities
 
 Under each user activity, you’ll identify the specific features (epics) required to support that activity.
 
@@ -196,7 +196,7 @@ The relationship between activities, epics, and user stories is the heart of you
 -	User Stories: Usually _verb + object_, describing an action.
 
 
-#### 2.1.1.4. User Stories
+#### 2.1.1.4. Break Down Epics into User Stories
 
 User stories capture specific features or requirements from the user’s perspective. They describe the “who, what, and why” of each piece of functionality.
 
@@ -219,37 +219,35 @@ When writing user stories follow rules below:
 Connecting user stories to the higher-level activities and epics on your map provides critical context. 
 
 
-
-
-
-
-
-
-
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1: Can you do it?
-- In your teams, have a go at the P.O. role and draw up a list of [Functional](../learners/reference.md#functional-requirements) and [Non-Functional](../learners/reference.md#non-functional-requirements) requirements, using the [RSE Request Document](../learners/reference.md#rse-request-document-for-micro-project) as a guide.
-- Assign MuSCoW categories to each one based on your interpretation of the stakeholder needs.
+## Challenge 3: Create User Story Map for Smart City Product (15 Mins)
+- In your teams, have a go at the P.O. role
+
+### Step 1: Brainstorm User Activities
+- Focus on the _top-priority user persona_ (from Challenge 2).  
+- Identify the _big things_ this user needs to do (Activities).  
+- Arrange Activities _left-to-right_ in chronological order , this creates the **“backbone”** of the story map.  
+
+
+### Step 2: Break Activities into Epics
+- For each _Activity_, define _Epics_ (bigger goals within the Activity).  
+
+
+### Step 3: Break Epics into User Stories
+- Write _User Stories_ (specific actions to achieve the epic) under each _Epic_.  
+- Use the standard format as demonstrated above in Fig (need to be added). Make sure each story captures the who, what, and why from the user’s perspective.
+
+### Step 4: Keep it simple
+- At this point just write the title of the User Story as depicted in Figure (placeholder) and Avoid technical details and Acceptance Criteria at this stage, we will write the details after priositisation and release plan (section 2.1.1.5.). This builds the vertical dimension of the map (from abstract goals to concrete actions).
+
+**Instructions**
+- In-person participants: use Post-it notes on a wall/whiteboard.
+- Online participants: use Trello (create “cards” to represent Post-its).
 - Scrum Masters: Ensure that all members of the team are involved.
-- Do this on a whiteboard or sheet of paper.
 
-:::::::::::::::::::::::: solution 
-
-## Output
-A document or whiteboard with identified high-level requirements:
-
-```output
- E.g. functional requirement: 
- 'A map should be displayed showing customer/pet locations and venues' 
- [Should Have]
- 
- E.g. [Non-Functional Requirement](../learners/reference.md#non-functional-requirements): 
- 'The GUI map loading should be quick enough to avoid timeouts' [Must Have]
-```
-
-::::::::::::::::::::::::
 :::::::::::::::::::::::::::::::::::::
+
 
 ## Breaking Requirements Down into User Stories and Tasks
 ![Epics, Stories and Tasks](./fig/epics_stories_tasks.png){alt='Epics, stories and Tasks hierarchy.'}
