@@ -170,6 +170,7 @@ User activities create the “why” behind your development efforts, while the 
 
 ![User Activities for rental booking product](./fig/USM-Activities.png){alt='User Activities for rental booking product.'} 
 
+**💡Tip:** You can often infer User Activities from wireframes as a starting point, since wireframes show the main steps a user takes in the interface.
 
 #### 2.1.1.3. Epics
 
@@ -188,6 +189,12 @@ By identifying epics, you can:
 ![Activities, Epics, and User Stories for rental booking product](./fig/USM-ActivitiesAndEpicsAndUserStories.png){alt='Activities, Epics, and User Stories for rental booking product.'} 
 
 The relationship between activities, epics, and user stories is the heart of your story map.
+
+**💡Tip:**
+-	Activities: Usually _noun_ phrases describing phases.
+-	Epics: Usually _verb + object_, describing a goal.
+-	User Stories: Usually _verb + object_, describing an action.
+
 
 #### 2.1.1.4. User Stories
 
