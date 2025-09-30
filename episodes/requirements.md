@@ -184,7 +184,7 @@ By identifying epics, you can:
 -	Prioritise development based on user value
 -	Allocate resources more effectively
 
-**Example:** For a rental booking product e.g., Booking.com/Airbnb 
+**Example:** For a Rental Booking product e.g., Booking.com/Airbnb 
 
 ![Activities, Epics, and User Stories for rental booking product](./fig/USM-ActivitiesAndEpicsAndUserStories.png){alt='Activities, Epics, and User Stories for rental booking product.'} 
 
@@ -212,7 +212,7 @@ When writing user stories follow rules below:
   - S (Small) 
   - T (Testable)
 
-**Example:** For a rental booking product e.g., Booking.com/Airbnb 
+**Example:** For a Rental Booking product e.g., Booking.com/Airbnb 
 
 ![User Stories for rental booking product](./fig/USM-StoryTemplateAcceptanceCriteria.png){alt='User Stories for rental booking product.'} 
  
@@ -266,7 +266,7 @@ In order to identify which stories are most important and should be worked on fi
 - C (Could-have): These requirements are “nice to have.” But don’t have as much impact as the others. 
 - W (Won’t-have this time): These requirements aren’t a priority for the project.
 
-**Example:** User Stories with MoSCoW labels for rental booking product
+**Example:** User Stories with MoSCoW labels for Rental Booking product e.g., Booking.com/Airbnb 
 
 ![Prioritised User Stories with MoSCoW labels for rental booking product](./fig/USM-MUSCOW-labelled.png){alt='Prioritised User Stories with MoSCoW labels for rental booking product.'} 
 
@@ -279,7 +279,7 @@ After prioritisng we will arrange the MoSCoW categories into swimlanes so each r
 - C (Could-have): Nice-to-have stories for future iterations go into lower swimlanes.
 - W (Won’t-have this time): Out of scope for now, but may be revisited later 
 
-**Example:** Organised User Stories with MoSCoW labels for rental booking product
+**Example:** Organised User Stories with MoSCoW labels for Rental Booking product e.g., Booking.com/Airbnb 
 
 ![Organised User Stories with MoSCoW labels for rental booking product](./fig/USM-MUSCOW-labelled-arranged.png){alt='Organised User Stories with MoSCoW labels for rental booking product.'} 
 
@@ -298,9 +298,9 @@ When planning releases, keep in mind:
 In short, release planning helps us make tough choices about what to deliver first, what to deliver next, and what can wait — ensuring the product grows in a way that’s both sustainable and valuable.
 
 
-**Example:** Release planning for Rental Booking product
+**Example:** Release plan for Rental Booking product e.g., Booking.com/Airbnb 
 
-![Release planning for Rental Booking product](./fig/USM-Releases.png){alt='Release planning for Rental Booking product.'} 
+![Release plan for Rental Booking product](./fig/USM-Releases.png){alt='Release plan for Rental Booking product.'} 
 
 
 By combining swimlanes with MoSCoW prioritisation, you can clearly see what to build first (MVP), what comes next, and what can be deferred and by structuring your story map into swimlanes, you can better align development to your product roadmap.
@@ -321,7 +321,7 @@ In your teams, take on the **P.O. role** and
 **Instructions**
 - In-person participants: Use duct tape or markers on the wall/board to divide the sections to separate our releases.  
 - Online participants: Use lists or labels to in Trello organise stories into releases.
-- - Scrum Masters: Ensure that all members of the team are involved.
+- Scrum Masters: Ensure that all members of the team are involved.
  
 
 :::::::::::::::::::::::::::::::::::::
