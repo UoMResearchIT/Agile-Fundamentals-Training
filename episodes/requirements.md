@@ -123,7 +123,7 @@ The user story map is built on several key components that work together to crea
   
 We’re going to explore each part of the User Story Map and see how it helps us build a Product Backlog. To make things easier to follow, I’ll use a sample product — ‘The Rental Booking Product’ (similar to Booking.com or Airbnb) — just to show you how each step works. This is only for illustration. After each step, you’ll then practise by applying the same method to our real product, Smart City. By the end, you’ll have created your own initial Product Backlog as a User Story Map.
 
-#### User Personas
+#### 2.1.1.1. User Personas
 
 User personas are fictional representations of your actual users. They help teams deeply understand who they are building for.
 
@@ -154,7 +154,7 @@ Decide:
 :::::::::::::::::::::::::::::::::::::
 
 
-### User Activities (Backbone)
+#### 2.1.1.2. User Activities (Backbone)
 
 As mentioned earlier, the backbone of the story map consists of the main things users do when interacting with the product. These high-level user activities form the structure. This is also called users’ Goals.
 
@@ -171,22 +171,53 @@ User activities create the “why” behind your development efforts, while the 
 ![User Activities for rental booking product](./fig/USM-Activities.png){alt='User Activities for rental booking product.'} 
 
 
+#### 2.1.1.3. Epics
+
+Under each user activity, you’ll identify the specific features (epics) required to support that activity.
+
+-	Epics are large bodies of work that take multiple sprints to complete. Epics group related User Stories into higher-level feature areas (See the example shown in image below)
+  
+By identifying epics, you can:
+
+-	Understand the full scope of work required
+-	Prioritise development based on user value
+-	Allocate resources more effectively
+
+**Example:** For a rental booking product e.g., Booking.com/Airbnb 
+
+![Activities, Epics, and User Stories for rental booking product](./fig/USM-ActivitiesAndEpicsAndUserStories.png){alt='Activities, Epics, and User Stories for rental booking product.'} 
+
+The relationship between activities, epics, and user stories is the heart of your story map.
+
+#### 2.1.1.4. User Stories
+
+User stories capture specific features or requirements from the user’s perspective. They describe the “who, what, and why” of each piece of functionality.
+
+When writing user stories follow rules below:
+
+- **Use a consistent format User story structure** - `As a <user role>, I want <activity> so that <business value>`
+- **Acceptance criteria** - Each User Story also has Acceptance Criterion defined, so that correctness of implementation of the user story is confirmed by passing the Acceptance Test that is based on the Acceptance Criteria.
+- **INVEST** helps to remember a widely accepted set of criteria, or checklist, to assess the quality of a user story. 
+  - I (Independent) 
+  - N (Negotiable) 
+  - V (Valuable) 
+  - E (Estimable) 
+  - S (Small) 
+  - T (Testable)
+
+**Example:** For a rental booking product e.g., Booking.com/Airbnb 
+
+![User Stories for rental booking product](./fig/USM-StoryTemplateAcceptanceCriteria.png){alt='User Stories for rental booking product.'} 
+ 
+Connecting user stories to the higher-level activities and epics on your map provides critical context. 
 
 
 
 
 
 
-## Requirements Prioritisation using MuSCoW
-A list of requirements (both [Functional](../learners/reference.md#functional-requirements) and [Non-Functional](../learners/reference.md#non-functional-requirements)) can be ellicited from the stakeholder needs by the [Product Owner](../learners/reference.md#product-owner) (the [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team) in today's set-up). These can 
-each be assigned one of the following categories: 
 
-- **Mu**st have
-- **S**hould have
-- **Co**uld have
-- **W**on't have
 
-When the time comes to translate these into GitHub [Issues](../learners/reference.md#issue-github), the departmental [GitHub project template](https://github.com/orgs/UoMResearchIT/projects/33) provides a custom field for categorising the Issues by MuSCoW.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
