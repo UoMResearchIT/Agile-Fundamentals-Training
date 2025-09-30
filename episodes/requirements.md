@@ -249,6 +249,73 @@ Connecting user stories to the higher-level activities and epics on your map pro
 :::::::::::::::::::::::::::::::::::::
 
 
+#### 2.1.1.5. Prioritisation of USer Stories & Release Planning 
+
+As so far we have created our User Story Map and identified our User Activities, Epics, and User Stories, in this section we will learn:
+
+- how to prioritise our User Stories, 
+- create a release plan, 
+- and plan our first release, also known as the **MVP**.
+
+To support this, we use **Swimlanes**.  Swimlanes are horizontal bands that represent planned product releases or iterations. They allow us to visually organise the backlog and decide what to build first. By slicing the story map into swimlanes, we can separate the MVP features from those that can be delivered in later releases.
+
+**1.	Prioritise stories using MoSCoW**
+   
+In order to identify which stories are most important and should be worked on first, we will prioritise them using MoSCoW labels.
+
+- M (Must-have): These are the requirements needed for the project's success.
+- S (Should-have): These are important requirements for the project but not necessary.
+- C (Could-have): These requirements are “nice to have.” But don’t have as much impact as the others. 
+- W (Won’t-have this time): These requirements aren’t a priority for the project.
+
+**Example:** User Stories with MoSCoW labels for rental booking product
+
+![Prioritised User Stories with MoSCoW labels for rental booking product](./fig/USM-MUSCOW-labelled.png){alt='Prioritised User Stories with MoSCoW labels for rental booking product.'} 
+
+
+**2. Organise User Stories from Top to Bottom**
+
+After prioritisng we will arrange the MoSCoW categories into swimlanes so each release delivers cohesive user value. The highest priority (Must-have labelled) stories will go into top lane.
+- M (Must-have): Essential stories go in top swimlane.
+- S (Should-have): Important stories go into next release.
+- C (Could-have): Nice-to-have stories for future iterations go into lower swimlanes.
+- W (Won’t-have this time): Out of scope for now, but may be revisited later 
+
+**Example:** Organised User Stories with MoSCoW labels for rental booking product
+
+![Organised User Stories with MoSCoW labels for rental booking product](./fig/USM-MUSCOW-labelled-arranged.png){alt='Organised User Stories with MoSCoW labels for rental booking product.'} 
+
+
+**3. Plan Release**
+
+Now that we’ve prioritised our stories and organised them into swimlanes, the next step is to think about how we release value to our users. Release planning is not only about finding the MVP — it’s about shaping a roadmap of incremental deliveries that keep adding value over time.
+
+We’ll start by defining the MVP, which is the smallest set of stories that deliver the most critical functionality for our users. From there, we can layer in additional releases, each building on the last.
+
+When planning releases, keep in mind:  
+- Focus on the minimum set of stories that deliver meaningful value early.  
+- Balance ambitions with available resources — aim for the smallest amount of work that still feels like a real product.  
+- Remember that later releases should expand the product in ways that deepen value for users and broaden adoption.  
+
+In short, release planning helps us make tough choices about what to deliver first, what to deliver next, and what can wait — ensuring the product grows in a way that’s both sustainable and valuable.
+
+
+**Example:** Release planning for Rental Booking product
+
+![Release planning for Rental Booking product](./fig/USM-Releases.png){alt='Release planning for Rental Booking product.'} 
+
+
+By combining swimlanes with MoSCoW prioritisation, you can clearly see what to build first (MVP), what comes next, and what can be deferred and by structuring your story map into swimlanes, you can better align development to your product roadmap.
+
+
+
+
+
+
+
+--------------------------------------
+
+
 ## Breaking Requirements Down into User Stories and Tasks
 ![Epics, Stories and Tasks](./fig/epics_stories_tasks.png){alt='Epics, stories and Tasks hierarchy.'}
 
