@@ -185,7 +185,7 @@ User activities create the “why” behind your development efforts, while the 
 
 Under each user activity, you’ll identify the specific features (epics) required to support that activity.
 
--	Epics are large bodies of work that take multiple sprints to complete. Epics group related User Stories into higher-level feature areas (See the example shown in image below)
+-	Epics are large bodies of work that take multiple sprints to complete. 
   
 By identifying epics, you can:
 
@@ -193,7 +193,16 @@ By identifying epics, you can:
 -	Prioritise development based on user value
 -	Allocate resources more effectively
 
-**Example:** For a Rental Booking product e.g., Booking.com/Airbnb 
+**Example:** Epics for the 'Rental Booking product' 
+
+![Epics for the Rental Booking product](./fig/USM-ActivitiesAndEpics.png){alt='Epics for the Rental Booking product.'} 
+
+
+#### 2.1.1.4. Break Down Epics into User Stories
+
+User stories capture specific features or requirements from the user’s perspective. They describe the “who, what, and why” of each piece of functionality. Epics group related User Stories into higher-level feature areas. Breaking down an Epic into User Stories helps the team define smaller, actionable pieces of work that can be planned, developed, and delivered incrementally.
+
+**Example:** Break down of Epics into User Stories for the 'Rental Booking product'
 
 ![Activities, Epics, and User Stories for rental booking product](./fig/USM-ActivitiesAndEpicsAndUserStories.png){alt='Activities, Epics, and User Stories for rental booking product.'} 
 
@@ -204,12 +213,7 @@ The relationship between activities, epics, and user stories is the heart of you
 -	Epics: Usually _verb + object_, describing a goal.
 -	User Stories: Usually _verb + object_, describing an action.
 
-
-#### 2.1.1.4. Break Down Epics into User Stories
-
-User stories capture specific features or requirements from the user’s perspective. They describe the “who, what, and why” of each piece of functionality.
-
-When writing user stories follow rules below:
+To ensure high-quality User Stories, it’s important to follow a few widely accepted rules:
 
 - **Use a consistent format User story structure** - `As a <user role>, I want <activity> so that <business value>`
 - **Acceptance criteria** - Each User Story also has Acceptance Criterion defined, so that correctness of implementation of the user story is confirmed by passing the Acceptance Test that is based on the Acceptance Criteria.
