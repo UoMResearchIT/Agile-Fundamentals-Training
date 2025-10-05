@@ -272,7 +272,7 @@ Connecting user stories to the higher-level activities and epics on your map pro
 :::::::::::::::::::::::::::::::::::::
 
 
-#### 2.1.1.5. Prioritisation of USer Stories & Release Planning 
+#### 2.1.1.5. Prioritisation of User Stories & Release Planning 
 
 As so far we have created our User Story Map and identified our User Activities, Epics, and User Stories, in this section we will learn:
 
@@ -286,12 +286,12 @@ To support this, we use **Swimlanes**.  Swimlanes are horizontal bands that repr
    
 In order to identify which stories are most important and should be worked on first, we will prioritise them using MoSCoW labels.
 
-- M (Must-have): These are the requirements needed for the project's success.
-- S (Should-have): These are important requirements for the project but not necessary.
-- C (Could-have): These requirements are “nice to have.” But don’t have as much impact as the others. 
-- W (Won’t-have this time): These requirements aren’t a priority for the project.
+- **M (Must-have):** These are the requirements needed for the project's success.
+- **S (Should-have):** These are important requirements for the project but not necessary.
+- **C (Could-have):** These requirements are “nice to have.” But don’t have as much impact as the others. 
+- **W (Won’t-have this time):** These requirements aren’t a priority for the project.
 
-**Example:** User Stories with MoSCoW labels for Rental Booking product e.g., Booking.com/Airbnb 
+**Example:** User Stories with MoSCoW labels for 'Rental Booking product'
 
 ![Prioritised User Stories with MoSCoW labels for rental booking product](./fig/USM-MUSCOW-labelled.png){alt='Prioritised User Stories with MoSCoW labels for rental booking product.'} 
 
@@ -323,7 +323,7 @@ When planning releases, keep in mind:
 In short, release planning helps us make tough choices about what to deliver first, what to deliver next, and what can wait — ensuring the product grows in a way that’s both sustainable and valuable.
 
 
-**Example:** Release plan for Rental Booking product e.g., Booking.com/Airbnb 
+**Example:** Release plan for 'Rental Booking product'
 
 ![Release plan for Rental Booking product](./fig/USM-Releases.png){alt='Release plan for Rental Booking product.'} 
 
@@ -338,13 +338,18 @@ By combining swimlanes with MoSCoW prioritisation, you can clearly see what to b
 
 In your teams, take on the **P.O. role** and
 
-- Prioritising User Stories with MoSCoW
+- Prioritise User Stories with MoSCoW labels
 - Organise the MoSCoW-labelled stories into horizontal swimlanes 
 - Plan the First Release / MVP
 - Reprioritise as Needed (Adjust stories between swimlanes if necessary to ensure the first release delivers maximum user value)
+- After planning the first release (MVP), take the User Stories included in the MVP and add details to them:
+  - Ensure each story clearly captures the **who, what, and why** from the user’s perspective.
+  - Add **Acceptance Criteria** using **Gherkin syntax**, as demonstrated in [Section 2.1.1.4](#2114-break-down-epics-into-user-stories).
+
+> **Note:** At this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
 
 **Instructions**
-- In-person participants: Use duct tape or markers on the wall/board to divide the sections to separate our releases.  
+- In-person participants: Use duct tape or markers on the wall/board to divide the sections to separate your releases.  
 - Online participants: Use lists or labels to in Trello organise stories into releases.
 - Scrum Masters: Ensure that all members of the team are involved.
  
