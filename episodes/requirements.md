@@ -99,9 +99,9 @@ The backbone forms the foundation with two key elements:
 - **Steps (Epics)**: Major feature groups supporting activities.
 
 
-**2. Release Slices / Horizontal Slicing**
+**2. Release Slices**
 
-Release Slices (or Horizontal Slicing) represent complete, usable features and make releases manageable:
+Release Slices represent complete, usable features and make releases manageable:
 
 - First slice contains MVP features.  
 - Later slices include additional features.  
@@ -110,7 +110,7 @@ Release Slices (or Horizontal Slicing) represent complete, usable features and m
 > Your first slice (MVP) should focus on solving the **user’s core problem**.
 
 
-**3. Horizontal Organization: Following the User’s Journey**
+**3. Horizontal Organisation: Following the User’s Journey**
 
 The horizontal layout maps the user flow:
 
