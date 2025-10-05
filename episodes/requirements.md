@@ -175,7 +175,7 @@ How to define effective user activities?
 
 User activities create the “why” behind your development efforts, while the lower-level details fill in the “what” and “how.”
 
-**Example:** For a rental booking product e.g., Booking.com/Airbnb 
+**Example:** User activities for the ‘The Rental Booking Product’ are demonstrated in the picture below:
 
 ![User Activities for rental booking product](./fig/USM-Activities.png){alt='User Activities for rental booking product.'} 
 
