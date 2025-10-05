@@ -1,14 +1,15 @@
 ---
-title: "Requirements Gathering"
-teaching: 10
-exercises: 0
+title: "Getting a Scrum Project Started"
+teaching: 15
+exercises: 45
 ---
 
 <!---
 :::::::::::::::::::::::::::::::::::::: questions 
 
-- How do we capture requirements?
-- How do we prioritise requirements?
+What is a Product Vision and how does it guide product development?
+How do we create Product Backlog as a User Story Map?
+How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -16,7 +17,7 @@ exercises: 0
 
 **Main Goal:**
 
-- To get hands-on experience in planning and starting an Agile product, from understanding the Product Vision to creating and prioritising a collaborative Product Backlog.
+- To get hands-on experience in planning and starting an Agile product development, from understanding the Product Vision to creating and prioritising a collaborative Product Backlog.
 
 **Learning Objectives:**
 
@@ -45,7 +46,7 @@ A good Product Vision is built incrementally, with plenty of opportunities for i
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1: Understanding the Product (15 min)
+## Challenge 1: Understanding the Product (15 minutes)
 
 **Step 1: Facilitator/PO Briefing (5 minutes)**
 
@@ -160,7 +161,7 @@ Now that you have identified the different users of the product in [Challenge 1]
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Ranking the User Types / Personas for Smart City Product (5 mins)
+## Challenge 2: Ranking the User Types / Personas for Smart City Product (5 minutes)
 
 As a team, **rank the identified users by importance**.
 
@@ -262,7 +263,7 @@ Connecting user stories to the higher-level activities and epics on your map pro
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 3: Create User Story Map for Smart City Product (15 mins)
+## Challenge 3: Create User Story Map for Smart City Product (15 minutes)
 In your teams, have a go at the P.O. role
 
 **Step 1: Brainstorm User Activities**
@@ -347,7 +348,7 @@ By combining swimlanes with MoSCoW prioritisation, you can clearly see what to b
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 
-## Challenge 4: Prioritise User Stories and Plan First Release/MVP (10 mins)
+## Challenge 4: Prioritise User Stories and Plan First Release/MVP (10 minutes)
 
 In your teams, take on the P.O. role and
 
@@ -355,9 +356,9 @@ In your teams, take on the P.O. role and
 - Organise the MoSCoW-labelled stories into horizontal swimlanes 
 - Plan the First Release / MVP
 - Reprioritise as Needed (Adjust stories between swimlanes if necessary to ensure the first release delivers maximum user value)
-- After planning the first release (MVP), take the User Stories included in the MVP and add details to them:
-  - Ensure each story clearly captures the **who, what, and why** from the user’s perspective.
-  - Add **Acceptance Criteria** using **Gherkin syntax**, as demonstrated in [Section 2.1.1.4](#2114-break-down-epics-into-user-stories).
+- After planning the first release (MVP), take only the User Stories included in the MVP and add details to them:
+  - Add **Description**, ensure each story clearly captures the **who, what, and why** from the user’s perspective.
+  - Add **Acceptance Criteria** using Gherkin syntax, as demonstrated in [Section 2.1.1.4](#2114-break-down-epics-into-user-stories).
 
 > **Note:** Remeber that at this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
 
