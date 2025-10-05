@@ -375,11 +375,11 @@ In your teams, take on the **P.O. role** and
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- The RSE Request document forms the basis for gathering [Functional](../learners/reference.md#functional-requirements) and [Non-Functional](../learners/reference.md#non-functional-requirements) requirements.
-- We can use the MuSCoW strategy to help Stakeholders to prioritise the list of requirements.
-- Requirements are broken down into [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) which are added to the [GitHub Project](../learners/reference.md#github-project) as [Issues](../learners/reference.md#issue-github).
-- The new Issues added to the [Product Backlog](../learners/reference.md#product-backlog-backlog) must to be prioritised, led by the [Product Owner](../learners/reference.md#product-owner).
-- Issues can be categorised further by using a variety of fields, for example the "Labels" field.
-- [Epics](../learners/reference.md#epic) are larger bodies of work, spanning multiple sprints (possibly multiple projects). A custom "Epic" field exists to allow Issues to be assigned to an owning Epic.
+- The Product Vision forms the basis for understanding the product’s purpose, value, and end users.
+- User Story Mapping (USM) breaks down the product vision into User Activities, Epics, and User Stories, forming the basis of the Product Backlog.
+- Epics are large bodies of work that take multiple sprints to complete. 
+- User Stories capture features from the user’s perspective.
+- MoSCoW prioritisation and Swimlanes guide backlog organisation and MVP planning.
+- The Product Owner leads backlog creation with team collaboration to plan incremental releases.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
