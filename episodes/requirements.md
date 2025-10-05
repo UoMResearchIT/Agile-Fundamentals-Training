@@ -47,18 +47,18 @@ A good Product Vision is built incrementally, with plenty of opportunities for i
 
 ## Challenge 1: Understanding the Product (15 min)
 
-### Step 1: Facilitator/PO Briefing (5 minutes)
+**Step 1: Facilitator/PO Briefing (5 minutes)**
 
 - The Product Owner (PO) presents the **Product Vision** (using the product vision document provided by the organisers).
 
-#### Team Listening Task
+**Team Listening Task**
 While the PO shares the vision, the rest of the team listens actively and notes down:
 
 1. What they think the _purpose of the product_ is.
 2. What they think the _core value_ the product will deliver is.
 3. Who the _end users_ are (people the product is intended to serve). Identify user types (personas).
 
-### Step 2: Reflection & Discussion (10 minutes)
+**Step 2: Reflection & Discussion (10 minutes)**
 
 - Each team member shares their notes with the group and engages in a group discussion.
 - The group discusses:
@@ -263,17 +263,17 @@ Connecting user stories to the higher-level activities and epics on your map pro
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Challenge 3: Create User Story Map for Smart City Product (15 mins)
-- In your teams, have a go at the P.O. role
+In your teams, have a go at the P.O. role
 
-### Step 1: Brainstorm User Activities
-- Focus on the _top-priority user persona_ (from Challenge 2).  
+**Step 1: Brainstorm User Activities**
+- Focus on the _top-priority user persona_ (from [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-mins)).  
 - Identify the _big things_ this user needs to do (Activities).  
 - Arrange Activities _left-to-right_ in chronological order , this creates the **“backbone”** of the story map.  
 
-### Step 2: Break Activities into Epics
+**Step 2: Break Activities into Epics**
 - For each _Activity_, define _Epics_ (bigger goals within the Activity).  
 
-### Step 3: Break Epics into User Stories
+**Step 3: Break Epics into User Stories**
 - Write _User Stories_ (specific actions to achieve the epic) under each _Epic_.  
 - At this point just write the title of the User Story as depicted in Figure (placeholder) and Avoid technical details and Acceptance Criteria at this stage, we will write the details after priositisation and release plan ([section 2.1.1.5.](#2115-prioritisation-of-user-stories--release-planning)). This builds the vertical dimension of the map (from abstract goals to concrete actions).
 
@@ -291,7 +291,7 @@ As so far we have created our User Story Map and identified our User Activities,
 
 - how to prioritise our User Stories, 
 - create a release plan, 
-- and plan our first release, also known as the **MVP**.
+- and plan our first release, also known as the MVP.
 
 To support this, we use **Swimlanes**.  Swimlanes are horizontal bands that represent planned product releases or iterations. They allow us to visually organise the backlog and decide what to build first. By slicing the story map into swimlanes, we can separate the MVP features from those that can be delivered in later releases.
 
@@ -317,7 +317,7 @@ After prioritisng we will arrange the MoSCoW categories into swimlanes so each r
 - C (Could-have): Nice-to-have stories for future iterations go into lower swimlanes.
 - W (Won’t-have this time): Out of scope for now, but may be revisited later 
 
-**Example:** Organised User Stories with MoSCoW labels for Rental Booking product e.g., Booking.com/Airbnb 
+**Example:** Organised User Stories with MoSCoW labels for 'Rental Booking product'
 
 ![Organised User Stories with MoSCoW labels for rental booking product](./fig/USM-MUSCOW-labelled-arranged.png){alt='Organised User Stories with MoSCoW labels for rental booking product.'} 
 
