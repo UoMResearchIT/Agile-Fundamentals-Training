@@ -7,8 +7,9 @@ exercises: 0
 <!---
 :::::::::::::::::::::::::::::::::::::: questions 
 
-- How do we capture requirements?
-- How do we prioritise requirements?
+What is a Product Vision and how does it guide product development?
+How do we create Product Backlog as a User Story Map?
+How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -16,7 +17,7 @@ exercises: 0
 
 **Main Goal:**
 
-- To get hands-on experience in planning and starting an Agile product, from understanding the Product Vision to creating and prioritising a collaborative Product Backlog.
+- To get hands-on experience in planning and starting an Agile product development, from understanding the Product Vision to creating and prioritising a collaborative Product Backlog.
 
 **Learning Objectives:**
 
@@ -45,7 +46,7 @@ A good Product Vision is built incrementally, with plenty of opportunities for i
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1: Understanding the Product (15 min)
+## Challenge 1: Understanding the Product (15 minutes)
 
 **Step 1: Facilitator/PO Briefing (5 minutes)**
 
@@ -160,7 +161,7 @@ Now that you have identified the different users of the product in [Challenge 1]
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Ranking the User Types / Personas for Smart City Product (5 mins)
+## Challenge 2: Ranking the User Types / Personas for Smart City Product (5 minutes)
 
 As a team, **rank the identified users by importance**.
 
@@ -262,7 +263,7 @@ Connecting user stories to the higher-level activities and epics on your map pro
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 3: Create User Story Map for Smart City Product (15 mins)
+## Challenge 3: Create User Story Map for Smart City Product (15 minutes)
 In your teams, have a go at the P.O. role
 
 **Step 1: Brainstorm User Activities**
@@ -347,7 +348,7 @@ By combining swimlanes with MoSCoW prioritisation, you can clearly see what to b
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 
-## Challenge 4: Prioritise User Stories and Plan First Release/MVP (10 mins)
+## Challenge 4: Prioritise User Stories and Plan First Release/MVP (10 minutes)
 
 In your teams, take on the P.O. role and
 
