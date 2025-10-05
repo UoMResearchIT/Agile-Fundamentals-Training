@@ -36,7 +36,7 @@ A good Product Vision is built incrementally, with plenty of opportunities for i
 
 ### Step 1: Facilitator/PO Briefing (5 minutes)
 
-- The Product Owner (PO) presents the **Product Vision** (using the provided vision document or in their own words).
+- The Product Owner (PO) presents the **Product Vision** (using the product vision document provided by the organisers).
 
 #### Team Listening Task
 While the PO shares the vision, the rest of the team listens actively and notes down:
@@ -51,7 +51,7 @@ While the PO shares the vision, the rest of the team listens actively and notes 
 - The group discusses:
   - Whether the vision was clear.
   - Whether they can correctly identify the purpose, core value, and all user types/end users.
-- At the end of the discussion, the team should agree on what they understood from the PO’s briefing about:
+- At the end of the discussion, the team should commonly agree on what they understood from the PO’s briefing about:
   - Purpose of the product
   - Core value it will deliver
   - End users
@@ -62,7 +62,7 @@ While the PO shares the vision, the rest of the team listens actively and notes 
 
 ## 2. Product Backlog Creation as User Story Mapping 
 
-Once the Product Vision is clear — the why and who of the product — the next step is to move towards the what. We need a structured way of capturing the key insights about:
+At this point, the Product Vision is clear — the why and who of the product — the next step is to move towards the what. We need a structured way of capturing the key insights about:
 
 -	the people who will use the product,
 -	their needs,
@@ -71,8 +71,11 @@ Once the Product Vision is clear — the why and who of the product — the next
   
 To do this, we use User Story Mapping.
 
-User Story Mapping is a visual representation of the steps a customer takes when interacting with a product, from start to finish. It captures all the tasks a user would typically complete as part of their journey. It also acts as a backlog co-creation tool, allowing the Scrum Team and stakeholders to build the initial Product Backlog together.
-This way, instead of a long list of tasks, the backlog starts as a shared map of how the product should deliver value, how to do release plan and guiding the team towards the first release or minimum viable product (MVP).
+User Story Mapping is a visual representation of the steps a customer takes when interacting with a product, from start to finish. It captures all the tasks a user would typically complete as part of their journey. 
+
+Through User Story Mapping, we translate our understanding of users and their journeys into tangible backlog items. Each step in the user journey becomes a potential user story that describes how the product should support the user’s goals. This forms the foundation of the Product Backlog — a prioritised, value-focused collection of work items derived directly from the customer experience.
+
+It also serves as a collaborative backlog creation tool, enabling the Scrum Team and stakeholders to jointly build the initial Product Backlog. In this way, rather than beginning with a long, disjointed list of tasks, the backlog starts as a shared visual map that illustrates how the product will deliver value, guide release planning, and lead the team towards the first release or Minimum Viable Product (MVP).
 
 In Agile, the responsibility for creating the Product Backlog and writing user stories primarily lies with the Product Owner (PO). It is not necessary for a PO to create the backlog personally – he or she may instruct the development team and/or the Scrum Master to help him/her in defining the backlog items and in estimating them. 
 
