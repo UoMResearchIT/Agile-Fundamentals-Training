@@ -122,12 +122,12 @@ The horizontal layout maps the user flow:
 The user story map is built on several key components that work together to create a comprehensive view of your product. 
 
 -	User Personas
--	User Activities (Backbone)
+-	User Activities
 -	Epics
 -	User Stories 
--	Release Slices (Swimlanes)
+-	Release Slices
   
-We’re going to explore each part of the User Story Map and see how it helps us build a Product Backlog. To make things easier to follow, I’ll use a sample product — ‘The Rental Booking Product’ (similar to Booking.com or Airbnb) — just to show you how each step works. This is only for illustration. After each step, you’ll then practise by applying the same method to our real product, Smart City. By the end, you’ll have created your own initial Product Backlog as a User Story Map.
+We’re going to explore each part of the User Story Map and see how it helps us build a Product Backlog. To make things easier to follow, we’ll use a sample product — ‘The Rental Booking Product’ (similar to Booking.com or Airbnb) — just to show you how each step works. This is only for illustration. After each step, you’ll then practise by applying the same method to our real product, Smart City. By the end, you’ll have created your own initial Product Backlog as a User Story Map.
 
 #### 2.1.1.1. User Personas
 
