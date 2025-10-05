@@ -1,7 +1,7 @@
 ---
-title: "Requirements Gathering"
-teaching: 10
-exercises: 0
+title: "Getting a Scrum Project Started"
+teaching: 15
+exercises: 45
 ---
 
 <!---
@@ -356,9 +356,9 @@ In your teams, take on the P.O. role and
 - Organise the MoSCoW-labelled stories into horizontal swimlanes 
 - Plan the First Release / MVP
 - Reprioritise as Needed (Adjust stories between swimlanes if necessary to ensure the first release delivers maximum user value)
-- After planning the first release (MVP), take the User Stories included in the MVP and add details to them:
-  - Ensure each story clearly captures the **who, what, and why** from the user’s perspective.
-  - Add **Acceptance Criteria** using **Gherkin syntax**, as demonstrated in [Section 2.1.1.4](#2114-break-down-epics-into-user-stories).
+- After planning the first release (MVP), take only the User Stories included in the MVP and add details to them:
+  - Add **Description**, ensure each story clearly captures the **who, what, and why** from the user’s perspective.
+  - Add **Acceptance Criteria** using Gherkin syntax, as demonstrated in [Section 2.1.1.4](#2114-break-down-epics-into-user-stories).
 
 > **Note:** Remeber that at this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
 
