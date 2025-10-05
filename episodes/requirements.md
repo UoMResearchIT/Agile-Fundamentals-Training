@@ -215,8 +215,23 @@ The relationship between activities, epics, and user stories is the heart of you
 
 To ensure high-quality User Stories, it’s important to follow a few widely accepted rules:
 
-- **Use a consistent format User story structure** - `As a <user role>, I want <activity> so that <business value>`
-- **Acceptance criteria** - Each User Story also has Acceptance Criterion defined, so that correctness of implementation of the user story is confirmed by passing the Acceptance Test that is based on the Acceptance Criteria.
+- **Use a consistent format User story structure** -
+```text
+As a <user role>,
+I want <activity>
+so that <business value>
+```
+see example given in figure below for the 'Rental Booking product'
+
+- **Acceptance criteria** - Acceptance Criteria are conditions that a product must satisfy to be accepted by a user, customer or other stakeholder. These are best written using the Cucumber language and Gherkin syntax.
+
+```text
+Given <condition>
+When <trigger>
+Then <result/outcome>
+```
+see example of Acceptance Criteria given in figure below for the 'Rental Booking product'
+
 - **INVEST** helps to remember a widely accepted set of criteria, or checklist, to assess the quality of a user story. 
   - I (Independent) 
   - N (Negotiable) 
@@ -225,7 +240,7 @@ To ensure high-quality User Stories, it’s important to follow a few widely acc
   - S (Small) 
   - T (Testable)
 
-**Example:** For a Rental Booking product e.g., Booking.com/Airbnb 
+**Example:** User Stroies with the Acceptance Criteria for a 'Rental Booking product'
 
 ![User Stories for rental booking product](./fig/USM-StoryTemplateAcceptanceCriteria.png){alt='User Stories for rental booking product.'} 
  
@@ -247,10 +262,7 @@ Connecting user stories to the higher-level activities and epics on your map pro
 
 ### Step 3: Break Epics into User Stories
 - Write _User Stories_ (specific actions to achieve the epic) under each _Epic_.  
-- Use the standard format as demonstrated above in Fig (need to be added). Make sure each story captures the who, what, and why from the user’s perspective.
-
-### Step 4: Keep it simple
-- At this point just write the title of the User Story as depicted in Figure (placeholder) and Avoid technical details and Acceptance Criteria at this stage, we will write the details after priositisation and release plan (section 2.1.1.5.). This builds the vertical dimension of the map (from abstract goals to concrete actions).
+- At this point just write the title of the User Story as depicted in Figure (placeholder) and Avoid technical details and Acceptance Criteria at this stage, we will write the details after priositisation and release plan ([section 2.1.1.5.](#2115-prioritisation-of-user-stories--release-planning)). This builds the vertical dimension of the map (from abstract goals to concrete actions).
 
 **Instructions**
 - In-person participants: use Post-it notes on a wall/whiteboard.
