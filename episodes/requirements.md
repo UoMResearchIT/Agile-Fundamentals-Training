@@ -14,10 +14,23 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Get hands-on experience of breaking down an RSE Request document into requirements.
-- Learn how to state requirements as Stories and Tasks and add these to a [GitHub Project](../learners/reference.md#github-project).
-- Know how to prioritise a list of requirements using [GitHub Project](../learners/reference.md#github-project) labels and fields.
-- Learn about how we use [Epics](../learners/reference.md#epic) to represent larger bodies of work.
+**Main Goal:**
+
+- To get hands-on experience in planning and starting an Agile product, from understanding the Product Vision to creating and prioritising a collaborative Product Backlog.
+
+**Learning Objectives:**
+
+- Understanding a Product Vision, including purpose, value, and end users.
+
+- Identify and prioritise user personas to focus on delivering the highest value first.
+
+- Learn how to create Product Backlog as a User Story Map by breaking down user activities into Epics and User Stories.
+
+- Know how to write actionable User Stories with acceptance criteria using Gherkin syntax.
+
+- Learn how to prioritise User Stories using MoSCoW labels and plan releases, including the Minimum Viable Product (MVP).
+
+- Gain practical experience collaborating as a team to plan, structure, and start an Agile product incrementally.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 --->
