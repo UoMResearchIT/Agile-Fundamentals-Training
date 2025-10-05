@@ -249,7 +249,7 @@ Connecting user stories to the higher-level activities and epics on your map pro
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 3: Create User Story Map for Smart City Product (15 Mins)
+## Challenge 3: Create User Story Map for Smart City Product (15 mins)
 - In your teams, have a go at the P.O. role
 
 ### Step 1: Brainstorm User Activities
@@ -334,7 +334,7 @@ By combining swimlanes with MoSCoW prioritisation, you can clearly see what to b
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 
-## Challenge 4: Prioritise User Stories and Plan First Release/MVP (5–7 mins)
+## Challenge 4: Prioritise User Stories and Plan First Release/MVP (10 mins)
 
 In your teams, take on the **P.O. role** and
 
@@ -346,7 +346,7 @@ In your teams, take on the **P.O. role** and
   - Ensure each story clearly captures the **who, what, and why** from the user’s perspective.
   - Add **Acceptance Criteria** using **Gherkin syntax**, as demonstrated in [Section 2.1.1.4](#2114-break-down-epics-into-user-stories).
 
-> **Note:** At this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
+> **Note:** Remeber that at this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
 
 **Instructions**
 - In-person participants: Use duct tape or markers on the wall/board to divide the sections to separate your releases.  
