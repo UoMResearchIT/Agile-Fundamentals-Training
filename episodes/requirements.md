@@ -349,7 +349,7 @@ By combining swimlanes with MoSCoW prioritisation, you can clearly see what to b
 
 ## Challenge 4: Prioritise User Stories and Plan First Release/MVP (10 mins)
 
-In your teams, take on the **P.O. role** and
+In your teams, take on the P.O. role and
 
 - Prioritise User Stories with MoSCoW labels
 - Organise the MoSCoW-labelled stories into horizontal swimlanes 
