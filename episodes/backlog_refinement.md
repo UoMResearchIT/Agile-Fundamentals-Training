@@ -19,9 +19,9 @@ exercises: 0
 --->
 
 ## Introduction
-To recap from our first sprint, the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The Product Owner defines the end-user requirements and works with the [Development Team](../learners/reference.md#development-team) and the Scrum Master to help define, estimate, and refine the backlog items. These requirements are captured and prioritised as [User Stories](../learners/reference.md#user-story), which the Development Team helps refine into smaller, actionable pieces during backlog refinement. Estimations are often added at this stage with input from the Development Team; however, some teams prefer to do detailed effort estimation during Sprint Planning. In this course, we will be performing estimations in Sprint Planning.
+To recap from our first sprint, the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The P.O. defines the end-user requirements and works with the Development Team and Scrum Master to help capture these requirements as User Stories, clarify, detail, and break larger stories (Epics) into smaller, actionable User Stories during backlog refinement. 
 
-Agile ways of working encourage a mindset where change is expected and embraced. In [Scrum](../learners/reference.md#scrum), this flexibility is supported by continuously updating the backlog throughout the project. Each Sprint delivers the next [Increment](../learners/reference.md#increment) of the product. This ongoing review and improvement of backlog items is known as Backlog Refinement. It ensures that the backlog stays relevant, prioritised, and ready for upcoming sprints.
+Agile ways of working encourage a mindset where change is expected and embraced. Backlog refinement is the ongoing process of reviewing and improving these User Stories to ensure the backlog stays relevant, prioritised, and ready for upcoming sprints. Estimations are often added at this stage with input from the Development Team; however, some teams prefer to do detailed effort estimation during Sprint Planning. In this course, we will be performing estimations in Sprint Planning.
 
 Backlog refinement usually takes place before each Sprint Planning meeting, typically every two weeks. Most teams spend around 30 minutes reviewing the backlog. The [Product Owner](../learners/reference.md#product-owner) leads this activity and may also refine the backlog at any time — for example, when new feedback comes in from customers or the business.
 
@@ -31,7 +31,7 @@ The main goals of backlog refinement are to:
 2. Break large stories into smaller, more manageable pieces.
 3. Ensure top-priority stories are clearly defined, with actionable acceptance criteria, and are ready for Sprint Planning.
 
-Backlog refinement meetings are usually run by the [Product Owner](../learners/reference.md#product-owner), with support from the Scrum Master and at least one member of the [Development Team](../learners/reference.md#development-team). Not every team member needs to attend, but it is important to have someone technical present — such as a lead developer or architect to provide input on technical feasibility and help ensure stories are well-defined and ready for development.
+Backlog refinement meetings are usually run by the [P.O.](../learners/reference.md#product-owner), with support from the Scrum Master and at least one member of the [Development Team](../learners/reference.md#development-team). Not every team member needs to attend, but it is important to have someone technical present — such as a lead developer or architect to provide input on technical feasibility and help ensure stories are well-defined and ready for development.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
