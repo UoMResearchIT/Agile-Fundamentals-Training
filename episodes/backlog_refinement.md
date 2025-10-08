@@ -40,7 +40,7 @@ Backlog refinement meetings are usually run by the [Product Owner](../learners/r
 
 In your teams,
 
-1. Review the Product Backlog (exists as a User Story Map)
+1. Review the Product Backlog (represented as a User Story Map)
 
    - Look through all existing issues in the backlog.
    - Check if any new issues should be added based on what you’ve learned about the product, any challenges, or new requirements.
