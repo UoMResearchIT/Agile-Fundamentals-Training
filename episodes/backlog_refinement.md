@@ -56,29 +56,30 @@ In your teams,
 
    - Split large or unclear issues into smaller, actionable tasks.
    - For the top-priority items, ensure details and acceptance criteria are added and clear.
+  
+**Instructions**
+
+Scrum Masters: Ensure that all members of the team are involved.
 
 :::::::::::::::::::::::::::::::::::::
 
 
 ## Extending the MVP 
 
-Throughout this course, our goal has been to work toward a Minimum Viable Product (MVP) — the smallest version of the product that still delivers real, usable value.
+Throughout this course, our goal has been to work toward a Minimum Viable Product (MVP), also referred to as the first release — the smallest version of the product that still delivers real, usable value.
 
 So far, your backlog and first-release/MVP have focused on the top-priority user, identified earlier in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes) (in the Product Discovery chapter) — the one whose needs matter most when resources are limited. This approach ensured that the first iteration of your product could deliver core value quickly.
 
 However, a truly functional MVP must also include the minimum features needed for all essential users to make the system work end-to-end.
 
-**For example**, a rental booking product can’t operate with only the guest’s features — it must also include the host’s basic functionality to complete the booking process.
+**For example**, _a Rental Booking product can’t operate with only the guest’s features — it must also include the host’s basic functionality to complete the booking process._
 
-In this next step, you’ll extend your existing User Story Map to cover the next-highest-priority user identified earlier in your Product Discovery phase. This helps your MVP evolve into a balanced product that supports the entire ecosystem of essential users.
+In this next step, you’ll extend your existing Product Backlog represented as User Story Map to cover the next-highest-priority user identified earlier in your Product Discovery phase. This helps your MVP evolve into a balanced product that supports the entire ecosystem of essential users.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Challenge 2: Extend your Backlogs (If needed)
-
-**Objective:**
-After refining, decide whether your MVP still meets the needs of all essential users. If not, extend your Product Backlog, represented as a User Story Map, to include any missing user journeys.
 
 In your teams,
 
@@ -94,8 +95,12 @@ In your teams,
 
 3. Prioritise New Stories
 
-   - Apply MoSCoW labels to all new stories and decide which belong in the MVP.
+   - Apply MoSCoW labels to all new stories, organise them from high priority (Must-have) to low priority (Won’t-have), and decide which stories belong in the MVP.
    - For any stories added to the MVP, refine them by writing clear descriptions and acceptance criteria using the Gherkin syntax (Given / When / Then) to prepare them for Sprint Planning.
+  
+**Instructions**
+
+Scrum Masters: Ensure that all members of the team are involved.
 
 :::::::::::::::::::::::::::::::::::::
 
