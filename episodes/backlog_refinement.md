@@ -19,13 +19,13 @@ exercises: 0
 --->
 
 ## Introduction
-To recap from our first sprint, the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The P.O. defines the end-user requirements and works with the Development Team and Scrum Master to help capture these requirements as User Stories, clarify, detail, and break larger stories (Epics) into smaller, actionable User Stories during backlog refinement. 
+To recap from our first sprint, you’ve learned that the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The P.O. defines the end-user requirements and works with the Development Team and Scrum Master to help capture these requirements as User Stories, clarify, detail, and break larger stories (Epics) into smaller, actionable User Stories during backlog refinement. 
 
-Agile ways of working encourage a mindset where change is expected and embraced. Backlog refinement is the ongoing process of reviewing and improving these User Stories to ensure the backlog stays relevant, prioritised, and ready for upcoming sprints. Estimations are often added at this stage with input from the Development Team; however, some teams prefer to do detailed effort estimation during Sprint Planning. In this course, we will be performing estimations in Sprint Planning.
+Agile ways of working encourage a mindset where change is expected and embraced. Backlog refinement is the ongoing process of reviewing and improving these User Stories to ensure the backlog stays relevant, prioritised, and ready for upcoming sprints. Estimations are often added at this stage with input from the Development Team; however, some teams prefer to do detailed effort estimation during Sprint Planning. In this course, you will perform detailed estimations during Sprint Planning.
 
 Backlog refinement usually takes place before each Sprint Planning meeting, typically every two weeks. Most teams spend around 30 minutes reviewing the backlog. The P.O. leads this activity and may also refine the backlog at any time — for example, when new feedback comes in from customers or the business.
 
-The main goals of backlog refinement are to:
+The main goals of backlog refinement are to help you:
 
 1. Keep the product backlog prioritised so the most important items are at the top.
 2. Break large stories into smaller, more manageable pieces.
@@ -61,15 +61,17 @@ Scrum Masters: Ensure that all members of the team are involved.
 
 ## Extending MVP Value Across Users
 
-Throughout this course, our goal has been to work toward a Minimum Viable Product (MVP), also referred to as the first release — the smallest version of the product that still delivers real, usable value.
+Throughout this course, your goal has been to work toward a Minimum Viable Product (MVP), also referred to as the first release — the smallest version of the product that still delivers real, usable value.
 
-As a recap from the [Product Discovery](../episodes/requirements.md) chapter, your product backlog (represented as a User Story Map) and your release planning focused on the top-priority user identified in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes) (in the Product Discovery chapter). This MVP delivered real, usable, end-to-end value for that single user, allowing you to test assumptions and ensure the product works fully for that user before expanding to include additional personas.
+As a recap from the [Product Discovery](../episodes/requirements.md) chapter, you created your product backlog (as a User Story Map) and developed your first release plan focused on your top-priority user identified in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes) (in the Product Discovery chapter). The purpose of this was to help you deliver real, end-to-end value for that single user, allowing you to test assumptions and ensure the product works fully for that user before expanding to others.
 
-Now, it’s time to revisit your MVP and extend its value to include additional essential users. A fully functional MVP must also include the minimum features needed for all essential users to make the system work end-to-end.
+In real-world projects, teams rarely have unlimited time, budget, or resources to satisfy every user at once. Agile encourages you to make strategic choices — deciding which user’s needs will deliver the most value or learning first. This approach helps you focus limited resources where they’ll have the greatest impact. It reflects a core Agile principle: “_focusing on delivering the highest value first and iterating based on feedback within available time and resources._”
+
+Now, you’ll revisit your MVP and learn how to extend its value to additional essential users. A fully functional MVP must include the minimum features required for all essential users to make the system work end-to-end.
 
 **For example**, _a Rental Booking product can’t operate with only the guest’s features — it must also include the host’s basic functionality to complete the booking process._
 
-In this section, you’ll expand your Product Backlog (represented as User Story Map), to cover the next-highest-priority user, helping your MVP evolve into a balanced, ecosystem-ready product.
+In this section, you’ll expand your Product Backlog (using your User Story Map) to cover the next-highest-priority user. This exercise will help your MVP evolve into a more balanced, ecosystem-ready product that supports all key personas.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
