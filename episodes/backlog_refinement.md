@@ -38,7 +38,7 @@ Backlog refinement meetings are usually run by the [P.O.](../learners/reference.
 
 ## Challenge 1: Refine your Backlogs
 
-**Goal:** Ensure all current User Stories for existing users are up-to-date, prioritised, and ready for Sprint Planning.
+**Goal:** Ensure all current User Stories for existing personas are up-to-date, prioritised, and ready for Sprint Planning.
 
 In your teams:
 
@@ -76,7 +76,7 @@ In this next step, you’ll extend your existing Product Backlog represented as 
 
 ## Challenge 2: Extend and Refine your MVP for other Personas (If needed)
 
-**Goal:** Add new User Stories for essential users not yet covered, ensuring the MVP supports all users
+**Goal:** Add new User Stories for essential personas not yet covered, ensuring the MVP supports all users
 
 In your teams:
 
