@@ -38,24 +38,19 @@ Backlog refinement meetings are usually run by the [Product Owner](../learners/r
 
 ## Challenge 1: Refine your Backlogs
 
+**Goal:** Ensure all current backlog items are up-to-date, prioritised, and ready for Sprint Planning.
+
 In your teams,
 
-1. Review the Product Backlog (represented as a User Story Map)
-
-   - Look through all existing issues in the backlog.
-   - Check if any new issues should be added based on what you’ve learned about the product, any challenges, or new requirements.
-   - Make sure every issue is correctly grouped under the right Epic.
-
-2. Reassess Priorities (Check whether priority levels need to change)
-
-   - Are there new or more urgent issues?
-   - Have lessons from the previous sprint changed your understanding?
-   - Are there new risks or external changes that affect priorities?
-
-3. Refine and Prepare for Development
-
-   - Split large or unclear issues into smaller, actionable tasks.
-   - For the top-priority items, ensure details and acceptance criteria are added and clear.
+1. Look through all existing User Stories in the product backlog (represented as a User Story Map) and see if you need to add any further ones based on what you now understand of the product, any challenges, or new requirements (e.g., clarifications or missing details in existing user journeys).
+2. Make sure every User Story is correctly grouped under the right Epic.
+3. Reassess Priorities (Check whether priority levels need to change):
+   - This might be based on any User Stories that have been added. 
+   - It may be based on things you learnt during the previous Sprint.
+   - It may be based on external factors or new risks you have identified.
+4. Refine and Prepare for Sprint Planning:
+   - Split large or unclear User Stories into smaller, actionable tasks.
+   - For the top-priority User Stories, ensure details and acceptance criteria are added and clear.
   
 **Instructions**
 
@@ -79,7 +74,9 @@ In this next step, you’ll extend your existing Product Backlog represented as 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Extend your Backlogs (If needed)
+## Challenge 2: Extend and Refine your MVP for other Personas (If needed)
+
+**Goal:** Add new backlog items to ensure the MVP covers all essential users and complete user journeys.
 
 In your teams,
 
