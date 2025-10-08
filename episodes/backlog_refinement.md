@@ -14,16 +14,25 @@ exercises: 0
 ::::::::::::::::::::::::::::::::::::: objectives
 
 - Be able to add new tasks, based on changes in requirements and priorities from the Stakeholder(s).
-- Know how to re-prioritise a list of requirements using [GitHub Project](../learners/reference.md#github-project) labels and fields.
 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 --->
 
 ## Introduction
-To recap from our first sprint, the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and owns and defines end-user requirements. These are divided into [Functional](../learners/reference.md#functional-requirements) and [Non-Functional](../learners/reference.md#non-functional-requirements) and added as [Issues](../learners/reference.md#issue-github) in the [Product Backlog](../learners/reference.md#product-backlog). They are then broken down by the [Development Team](../learners/reference.md#development-team) into a set of prioritised [User Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) which are entered as new [Issues](../learners/reference.md#issue-github) in the [GitHub Project](../learners/reference.md#github-project). 
+To recap from our first sprint, the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The Product Owner defines the end-user requirements and works with the [Development Team](../learners/reference.md#development-team) and the Scrum Master to help define, estimate, and refine the backlog items. These requirements are captured and prioritised as [User Stories](../learners/reference.md#user-story), which the Development Team helps refine into smaller, actionable pieces during backlog refinement. Estimations are often added at this stage with input from the Development Team; however, some teams prefer to do detailed effort estimation during Sprint Planning. In this course, we will be performing estimations in Sprint Planning.
 
-Agile ways of working encourage a mindset where changes in requirements are the norm, and where the solution development process embraces that change. With [Scrum](../learners/reference.md#scrum), this is achieved by updating the requirements continuously throughout the duration of the project, and each Sprint can then deliver the next [Increment](../learners/reference.md#increment) of the required output.
+Agile ways of working encourage a mindset where change is expected and embraced. In [Scrum](../learners/reference.md#scrum), this flexibility is supported by continuously updating the backlog throughout the project. Each Sprint delivers the next [Increment](../learners/reference.md#increment) of the product. This ongoing review and improvement of backlog items is known as Backlog Refinement. It ensures that the backlog stays relevant, prioritised, and ready for upcoming sprints.
+
+Backlog refinement usually takes place before each Sprint Planning meeting, typically every two weeks. Most teams spend around 30 minutes reviewing the backlog. The [Product Owner](../learners/reference.md#product-owner) leads this activity and may also refine the backlog at any time — for example, when new feedback comes in from customers or the business.
+
+The main goals of backlog refinement are to:
+
+1. Keep the product backlog prioritised so the most important items are at the top.
+2. Break large stories into smaller, more manageable pieces.
+3. Ensure top-priority stories are clearly defined, with actionable acceptance criteria, and are ready for development.
+
+Backlog refinement meetings are usually run by the [Product Owner](../learners/reference.md#product-owner), with support from the Scrum Master and at least one member of the [Development Team](../learners/reference.md#development-team). Not every team member needs to attend, but it is important to have someone technical present — such as a lead developer or architect to provide input on technical feasibility and help ensure stories are well-defined and ready for development.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
