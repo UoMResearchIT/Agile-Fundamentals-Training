@@ -71,7 +71,7 @@ Now, you’ll revisit your MVP and learn how to extend its value to additional e
 
 **For example**, _a Rental Booking product can’t operate with only the guest’s features — it must also include the host’s basic functionality to complete the booking process._
 
-In this section, you’ll expand your Product Backlog (using your User Story Map) to cover the next-highest-priority user. This exercise will help your MVP evolve into a more balanced, ecosystem-ready product that supports all key personas.
+In this section, you’ll expand your Product Backlog (using your User Story Map) to cover the next-highest-priority user. This exercise will help your MVP evolve into a more balanced, ecosystem-ready product that supports all key personas, while continuing to deliver value incrementally.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
