@@ -367,12 +367,14 @@ In your teams, take on the P.O. role and:
 - Online participants: Use lists or labels to in Trello organise stories into releases.
 - Scrum Masters: Ensure that all members of the team are involved.
  
-
 :::::::::::::::::::::::::::::::::::::
+
 
 ::::::::::::::::::::::::::::::::::::: callout
 
 During this lesson, you focused on discovering user journeys, planning releases, and defining the MVP for the top-priority persona — the smallest set of features that delivers real, usable, end-to-end value to that key user. Focusing on one user at a time allows you to deliver core functionality quickly, test assumptions, and ensure the product works fully for that user before expanding to support additional users.
+
+In real-world projects, teams rarely have unlimited time, budget, or resources to satisfy every user at once. By concentrating on the top-priority persona, you learn how to make strategic decisions under constraints, ensuring limited effort delivers the most value and insight.
 
 In the upcoming lessons, you’ll extend value to the additional essential personas identified in [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes). This ensures the product evolves into a balanced, ecosystem-ready solution that supports all critical users.
 
