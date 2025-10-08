@@ -111,11 +111,11 @@ Others are __"Backlog Enhancement"__, __"Backlog Grooming"__ or __"Backlog Pruni
 ::::::::::::::::::::::::::::::::::::: 
 
 
-Our [Product Backlog](../learners/reference.md#product-backlog) is once more up to date with the latest set of requirements from the [Stakeholder(s)](../learners/reference.md#stakeholder) broken down into [Issues](../learners/reference.md#issue-github). We are now ready to do the [Sprint Planning meeting](../learners/reference.md#sprint-planning), where we will select the next subset of Issues to go into the [Sprint Backlog](../learners/reference.md#sprint-backlog). 
+Our [Product Backlog](../learners/reference.md#product-backlog) is once more up to date with the latest set of requirements from the [Stakeholder(s)](../learners/reference.md#stakeholder) broken down into User Stories. We are now ready to do the [Sprint Planning meeting](../learners/reference.md#sprint-planning), where we will select the next subset of User Stories to go into the [Sprint Backlog](../learners/reference.md#sprint-backlog). 
 
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
-- Adding and prioritising [Issues](../learners/reference.md#issue-github) is an ongoing task, known as [Backlog Refinement](../learners/reference.md#backlog-refinement). (AKA "Backlog Enhancement", "Backlog Grooming" or "Backlog Pruning".)
+- Adding and prioritising User Stories is an ongoing task, known as [Backlog Refinement](../learners/reference.md#backlog-refinement). (AKA "Backlog Enhancement", "Backlog Grooming" or "Backlog Pruning".)
 - The Backlog needs to be fully refined and up-to-date before each [Sprint Planning](../learners/reference.md#sprint-planning) session begins.
 - The MVP should provide the minimum functionality needed to support all essential users, ensuring the product works as a complete system.
 
