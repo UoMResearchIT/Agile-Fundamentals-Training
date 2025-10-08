@@ -120,6 +120,6 @@ Our [Product Backlog](../learners/reference.md#product-backlog) is once more up 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 - Adding and prioritising [Issues](../learners/reference.md#issue-github) is an ongoing task, known as [Backlog Refinement](../learners/reference.md#backlog-refinement). (AKA "Backlog Enhancement", "Backlog Grooming" or "Backlog Pruning".)
 - The Backlog needs to be fully refined and up-to-date before each [Sprint Planning](../learners/reference.md#sprint-planning) session begins.
-- The MVP must include the minimum functionality for all essential users, not just the top-priority persona.
+- The MVP should provide the minimum functionality needed to support all essential users, ensuring the product works as a complete system.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
