@@ -15,7 +15,6 @@ exercises: 0
 
 - Be able to add new tasks, based on changes in requirements and priorities from the Stakeholder(s).
 
-
 ::::::::::::::::::::::::::::::::::::::::::::::::
 --->
 
@@ -60,11 +59,12 @@ In your teams,
 
 :::::::::::::::::::::::::::::::::::::
 
-## Extending the MVP for the Next User
+
+## Extending the MVP 
 
 Throughout this course, our goal has been to work toward a Minimum Viable Product (MVP) — the smallest version of the product that still delivers real, usable value.
 
-So far, your backlog and first-release/MVP have focused on the top-priority user, identified earlier in Challenge 2: Ranking the User Types (in the Product Discovery chapter) — the one whose needs matter most when resources are limited. This approach ensured that the first iteration of your product could deliver core value quickly.
+So far, your backlog and first-release/MVP have focused on the top-priority user, identified earlier in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes) (in the Product Discovery chapter) — the one whose needs matter most when resources are limited. This approach ensured that the first iteration of your product could deliver core value quickly.
 
 However, a truly functional MVP must also include the minimum features needed for all essential users to make the system work end-to-end.
 
@@ -75,10 +75,12 @@ In this next step, you’ll extend your existing User Story Map to cover the nex
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Extend your Backlog (If needed)
+## Challenge 2: Extend your Backlogs (If needed)
 
 **Objective:**
 After refining, decide whether your MVP still meets the needs of all essential users. If not, extend your Product Backlog, represented as a User Story Map, to include any missing user journeys.
+
+In your teams,
 
 1. Review MVP Coverage
 
@@ -87,7 +89,7 @@ After refining, decide whether your MVP still meets the needs of all essential u
 
 2. Decide Whether to Extend
 
-   - If gaps exist or priorities have shifted, move to the next-highest-priority user identified earlier in Challenge 2: Ranking the User Types (Product Discovery chapter).
+   - If gaps exist or priorities have shifted, move to the next-highest-priority user identified earlier in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes) (Product Discovery chapter).
    - Extend your User Story Map by adding this user’s activities, epics, and new user stories.
 
 3. Prioritise New Stories
@@ -113,6 +115,6 @@ Our [Product Backlog](../learners/reference.md#product-backlog) is once more up 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 - Adding and prioritising [Issues](../learners/reference.md#issue-github) is an ongoing task, known as [Backlog Refinement](../learners/reference.md#backlog-refinement). (AKA "Backlog Enhancement", "Backlog Grooming" or "Backlog Pruning".)
 - The Backlog needs to be fully refined and up-to-date before each [Sprint Planning](../learners/reference.md#sprint-planning) session begins.
-- Mid-sprint changes to the Sprint Backlog are permitted if it doesn't change the sprint goal but sometimes in a research environment, the current sprint just needs to be stopped and a new sprint planned as changes in direction can be dramatic!
+- The MVP must include the minimum functionality for all essential users, not just the top-priority persona.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
