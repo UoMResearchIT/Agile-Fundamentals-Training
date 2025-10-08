@@ -348,9 +348,9 @@ By combining swimlanes with MoSCoW prioritisation, you can clearly see what to b
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 
-## Challenge 4: Prioritise User Stories and Plan First Release/MVP (10 minutes)
+## Challenge 4: Prioritise User Stories and Plan First Release/MVP for Your Top-Priority Persona (10 minutes)
 
-In your teams, take on the P.O. role and
+In your teams, take on the P.O. role and:
 
 - Prioritise User Stories with MoSCoW labels
 - Organise the MoSCoW-labelled stories into horizontal swimlanes 
@@ -370,8 +370,15 @@ In your teams, take on the P.O. role and
 
 :::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::: callout
 
+During this lesson, you focused on discovering user journeys, planning releases, and defining the MVP for the top-priority persona — the smallest set of features that delivers real, usable, end-to-end value to that key user. Focusing on one user at a time allows you to deliver core functionality quickly, test assumptions, and ensure the product works fully for that user before expanding to support additional users.
 
+In the upcoming lessons, you’ll extend value to the additional essential personas identified in [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes). This ensures the product evolves into a balanced, ecosystem-ready solution that supports all critical users.
+
+In short, release planning helps you make tough choices about what to deliver first, what to deliver next, and what can wait — ensuring the product grows in a sustainable and valuable way.
+
+::::::::::::::::::::::::::::::::::::: 
 
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
