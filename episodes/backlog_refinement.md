@@ -23,7 +23,7 @@ To recap from our first sprint, the [Product Owner](../learners/reference.md#pro
 
 Agile ways of working encourage a mindset where change is expected and embraced. Backlog refinement is the ongoing process of reviewing and improving these User Stories to ensure the backlog stays relevant, prioritised, and ready for upcoming sprints. Estimations are often added at this stage with input from the Development Team; however, some teams prefer to do detailed effort estimation during Sprint Planning. In this course, we will be performing estimations in Sprint Planning.
 
-Backlog refinement usually takes place before each Sprint Planning meeting, typically every two weeks. Most teams spend around 30 minutes reviewing the backlog. The [Product Owner](../learners/reference.md#product-owner) leads this activity and may also refine the backlog at any time — for example, when new feedback comes in from customers or the business.
+Backlog refinement usually takes place before each Sprint Planning meeting, typically every two weeks. Most teams spend around 30 minutes reviewing the backlog. The P.O. leads this activity and may also refine the backlog at any time — for example, when new feedback comes in from customers or the business.
 
 The main goals of backlog refinement are to:
 
@@ -31,7 +31,7 @@ The main goals of backlog refinement are to:
 2. Break large stories into smaller, more manageable pieces.
 3. Ensure top-priority stories are clearly defined, with actionable acceptance criteria, and are ready for Sprint Planning.
 
-Backlog refinement meetings are usually run by the [P.O.](../learners/reference.md#product-owner), with support from the Scrum Master and at least one member of the [Development Team](../learners/reference.md#development-team). Not every team member needs to attend, but it is important to have someone technical present — such as a lead developer or architect to provide input on technical feasibility and help ensure stories are well-defined and ready for development.
+Backlog refinement meetings are usually run by the P.O., with support from the Scrum Master and at least one member of the [Development Team](../learners/reference.md#development-team). Not every team member needs to attend, but it is important to have someone technical present — such as a lead developer or architect to provide input on technical feasibility and help ensure stories are well-defined and ready for development.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
@@ -63,20 +63,18 @@ Scrum Masters: Ensure that all members of the team are involved.
 
 Throughout this course, our goal has been to work toward a Minimum Viable Product (MVP), also referred to as the first release — the smallest version of the product that still delivers real, usable value.
 
-So far, your backlog and first-release/MVP have focused on the top-priority user, identified earlier in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes) (in the Product Discovery chapter) — the one whose needs matter most when resources are limited. This approach ensured that the first iteration of your product could deliver core value quickly.
+As a recap from the [Product Discovery](../episodes/requirements.md) chapter, your product backlog (represented as a User Story Map) and your release planning focused on the top-priority user identified in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes) (in the Product Discovery chapter). This MVP delivered real, usable, end-to-end value for that single user, allowing you to test assumptions and ensure the product works fully for that user before expanding to include additional personas.
 
 Now, it’s time to revisit your MVP and extend its value to include additional essential users. A fully functional MVP must also include the minimum features needed for all essential users to make the system work end-to-end.
 
 **For example**, _a Rental Booking product can’t operate with only the guest’s features — it must also include the host’s basic functionality to complete the booking process._
 
-In this section, you’ll expand your Product Backlog, using your User Story Map, to cover the next-highest-priority user, helping your MVP evolve into a balanced, ecosystem-ready product.
+In this section, you’ll expand your Product Backlog (represented as User Story Map), to cover the next-highest-priority user, helping your MVP evolve into a balanced, ecosystem-ready product.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Extend and Refine your MVP for other Personas (If needed)
-
-**Goal:** Add new User Stories for essential personas not yet covered, ensuring the MVP supports all critical users.
+## Challenge 2: Extend and Refine Your Product Backlog and Release Plan for Other Personas
 
 In your teams:
 
