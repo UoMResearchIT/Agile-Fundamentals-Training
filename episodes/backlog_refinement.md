@@ -30,45 +30,72 @@ The main goals of backlog refinement are to:
 
 1. Keep the product backlog prioritised so the most important items are at the top.
 2. Break large stories into smaller, more manageable pieces.
-3. Ensure top-priority stories are clearly defined, with actionable acceptance criteria, and are ready for development.
+3. Ensure top-priority stories are clearly defined, with actionable acceptance criteria, and are ready for Sprint Planning.
 
 Backlog refinement meetings are usually run by the [Product Owner](../learners/reference.md#product-owner), with support from the Scrum Master and at least one member of the [Development Team](../learners/reference.md#development-team). Not every team member needs to attend, but it is important to have someone technical present — such as a lead developer or architect to provide input on technical feasibility and help ensure stories are well-defined and ready for development.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
+
 ## Challenge 1: Refine your Backlogs
 
-- In your teams, look at the [Issues](../learners/reference.md#issue-github) in the [Product Backlog](../learners/reference.md#product-backlog) and see if you need to add any further ones based on what you now understand of the product, technical challenges and any new requirements.
-- Check if the priority levels of each Issue has changed:
-    - This might be based on any new Issues that have been added.
-    - It may be based on things you learnt during the previous Sprint.
-    - It may be based on external factors or new risks you have identified.
-    
-- Don't forget to assign tasks to [Epics](../learners/reference.md#epic), where appropriate. For a reminder of 
-what Epics are and how to incorporate them in your project, see the [Requirements episode](../episodes/requirements.md)
+In your teams,
+
+1. Review the Product Backlog (exists as a User Story Map)
+
+   - Look through all existing issues in the backlog.
+   - Check if any new issues should be added based on what you’ve learned about the product, any challenges, or new requirements.
+   - Make sure every issue is correctly grouped under the right Epic.
+
+2. Reassess Priorities (Check whether priority levels need to change)
+
+   - Are there new or more urgent issues?
+   - Have lessons from the previous sprint changed your understanding?
+   - Are there new risks or external changes that affect priorities?
+
+3. Refine and Prepare for Development
+
+   - Split large or unclear issues into smaller, actionable tasks.
+   - For the top-priority items, ensure details and acceptance criteria are added and clear.
 
 :::::::::::::::::::::::::::::::::::::
 
-## Handling Mid-Sprint Requirement Changes 
+## Extending the MVP for the Next User
 
-As mentioned in the [Handling Mid-Sprint Requirement Changes](../learners/handbook.md#handling-mid-sprint-requirement-changes) section of the handbook, changes to the [Sprint Backlog](../learners/reference.md#sprint-backlog), if it modifies the [Sprint Goal](../learners/reference.md#sprint-goal), are not permitted during a Sprint. However, in a research environment, where it is common for urgent and unforeseen tasks to arise at short notice, [Product Owners](../learners/reference.md#product-owner) may raise urgent new Issues. The [Development Team](../learners/reference.md#development-team), as owners of the [Sprint Backlog](../learners/reference.md#sprint-backlog), may choose to add new [Issues](../learners/reference.md#issue-github) to the sprint if they cannot wait for the next sprint. However, the [Development Team](../learners/reference.md#development-team) must ensure these [Issues](../learners/reference.md#issue-github) have an effort estimate and the total volume of work within the sprint remains constant. This essentially means that for every X story points added, X is removed by removing an [Issue](../learners/reference.md#issue-github) from the sprint backlog. 
+Throughout this course, our goal has been to work toward a Minimum Viable Product (MVP) — the smallest version of the product that still delivers real, usable value.
+
+So far, your backlog and first-release/MVP have focused on the top-priority user, identified earlier in Challenge 2: Ranking the User Types (in the Product Discovery chapter) — the one whose needs matter most when resources are limited. This approach ensured that the first iteration of your product could deliver core value quickly.
+
+However, a truly functional MVP must also include the minimum features needed for all essential users to make the system work end-to-end.
+
+**For example**, a rental booking product can’t operate with only the guest’s features — it must also include the host’s basic functionality to complete the booking process.
+
+In this next step, you’ll extend your existing User Story Map to cover the next-highest-priority user identified earlier in your Product Discovery phase. This helps your MVP evolve into a balanced product that supports the entire ecosystem of essential users.
+
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 2: Have any mid-sprint changes to requirements been announced?
 
-If the Stakeholders (course organisers) have announced any changes to requirements, then either:
+## Challenge 2: Extend your Backlog (If needed)
 
-- Add new [Issues](../learners/reference.md#issue-github) to the current Sprint, as described above
+**Objective:**
+After refining, decide whether your MVP still meets the needs of all essential users. If not, extend your Product Backlog, represented as a User Story Map, to include any missing user journeys.
 
-OR
+1. Review MVP Coverage
 
-- Stop the current active Sprint! This will remove all issues from the Sprint Backlog (but they remain in the Product Backlog).
+   - Ask: does the current MVP still support all essential users and complete the main user journeys?
+   - Identify any missing interactions or dependencies that would prevent the MVP from functioning end-to-end.
 
-    - In your teams, adopt the [Product Owner](../learners/reference.md#product-owner) role and decide how the requirements have changed.
-    - Follow the steps in the [Requirements Gathering episode](../episodes/requirements.md) and then start a new Sprint.
+2. Decide Whether to Extend
+
+   - If gaps exist or priorities have shifted, move to the next-highest-priority user identified earlier in Challenge 2: Ranking the User Types (Product Discovery chapter).
+   - Extend your User Story Map by adding this user’s activities, epics, and new user stories.
+
+3. Prioritise New Stories
+
+   - Apply MoSCoW labels to all new stories and decide which belong in the MVP.
+   - For any stories added to the MVP, refine them by writing clear descriptions and acceptance criteria using the Gherkin syntax (Given / When / Then) to prepare them for Sprint Planning.
 
 :::::::::::::::::::::::::::::::::::::
-
 
 
 ::::::::::::::::::::::::::::::::::::: callout
