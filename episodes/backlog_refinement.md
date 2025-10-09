@@ -43,18 +43,18 @@ Backlog refinement meetings are usually run by the P.O., with support from the S
 In your teams:
 
 1. Look through all existing User Stories in the product backlog (represented as a User Story Map) and see if you need to add any further ones based on what you now understand of the product, any challenges, or new requirements (e.g., clarifications or missing details in existing user journeys).
-2. Make sure every User Story is correctly grouped under the right Epic.
-3. Reassess Priorities (Check whether priority levels need to change):
+2. Split large or unclear User Stories into smaller, actionable tasks.
+3. Make sure every User Story is correctly grouped under the right Epic.
+4. Reassess Priorities (Check whether priority levels need to change) and update MoSCoW labels accordingly:
    - This might be based on any User Stories that have been added. 
    - It may be based on things you learnt during the previous Sprint.
    - It may be based on external factors or new risks you have identified.
-4. Refine and Prepare for Sprint Planning:
-   - Split large or unclear User Stories into smaller, actionable tasks.
-   - For the top-priority User Stories, ensure details and acceptance criteria are added and clear.
+5. For the top-priority User Stories, ensure details and acceptance criteria are added and clear.
   
 **Instructions**
+- Entire Team: engage with your Facilitator who is acting P.O. to confirm any changes in priorities or new demands, and refine your work accordingly
+- Scrum Masters: ensure that all members of the team are involved
 
-Scrum Masters: Ensure that all members of the team are involved.
 
 :::::::::::::::::::::::::::::::::::::
 
@@ -96,8 +96,8 @@ In your teams:
    - For any stories added to the MVP, refine them by writing clear descriptions and acceptance criteria using the Gherkin syntax (Given / When / Then) to prepare them for Sprint Planning.
   
 **Instructions**
-
-Scrum Masters: Ensure that all members of the team are involved.
+- Entire Team: engage with your Facilitator (acting Product Owner) throughout the activity
+- Scrum Masters: ensure that all members of the team are involved
 
 :::::::::::::::::::::::::::::::::::::
 
