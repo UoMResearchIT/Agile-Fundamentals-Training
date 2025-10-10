@@ -238,6 +238,12 @@ The relationship between activities, epics, and user stories is the heart of you
 -	Epics: Usually _verb + object_, describing a goal.
 -	User Stories: Usually _verb + object_, describing an action.
 
+::::::::::::::::::::::::::::::::::::: callout
+
+The text in each User Story box in the diagram shown above is a short User Story title capturing the main action (2–3 words). We will look into the full details, including Description, Acceptance Criteria, and best practices, as we proceed below.
+
+::::::::::::::::::::::::::::::::::::: 
+
 To ensure high-quality User Stories, it’s important to follow a few widely accepted rules:
 
 - **Use a consistent format User story structure** -
