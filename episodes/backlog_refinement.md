@@ -13,7 +13,7 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Be able to add new tasks, based on changes in requirements and priorities from the Stakeholder(s).
+- Be able to add new user stories, based on changes in requirements and priorities from the Stakeholder(s).
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 --->
