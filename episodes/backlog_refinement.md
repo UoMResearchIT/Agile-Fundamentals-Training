@@ -53,7 +53,7 @@ In your teams:
    - It may be based on external factors or new risks that have been identified.
 5. For the top-priority User Stories, ensure details and acceptance criteria are added and clear.
   
-**Instructions**
+**Further Instructions**
 - Entire Team: engage with your Facilitator who is acting P.O. to confirm any changes in priorities or new demands, and refine your work accordingly
 - Scrum Masters: ensure that all members of the team are involved
 
@@ -97,7 +97,7 @@ In your teams:
    - Apply MoSCoW labels to all new stories, organise them from high priority (Must-have) to low priority (Won’t-have), and decide which stories belong in the MVP.
    - For any stories added to the MVP, refine them by writing clear descriptions and acceptance criteria using the Gherkin syntax (Given / When / Then) to prepare them for Sprint Planning.
   
-**Instructions**
+**Further Instructions**
 - Entire Team: engage with your Facilitator (acting Product Owner) throughout the activity
 - Scrum Masters: ensure that all members of the team are involved
 
