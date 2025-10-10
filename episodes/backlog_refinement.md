@@ -19,11 +19,13 @@ exercises: 0
 --->
 
 ## Introduction
-To recap from our first sprint, you’ve learned that the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The P.O. defines the end-user requirements and works with the Development Team and Scrum Master to help capture these requirements as User Stories, clarify, detail, and break larger stories (Epics) into smaller, actionable User Stories during backlog refinement. 
+To recap from our first sprint, you’ve learned that the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The P.O. defines the end-user requirements and works with the Development Team and Scrum Master to help capture these requirements as User Stories, prioritise and detail them, and break larger stories (Epics) into smaller actionable User Stories. This process of prioritising, detailing, and preparing User Stories for upcoming sprints is called Backlog Refinement. 
 
-Agile ways of working encourage a mindset where change is expected and embraced. Backlog refinement is the ongoing process of reviewing and improving these User Stories to ensure the backlog stays relevant, prioritised, and ready for upcoming sprints. Estimations are often added at this stage with input from the Development Team; however, some teams prefer to do detailed effort estimation during Sprint Planning. In this course, you will perform detailed estimations during Sprint Planning.
+In [Product Discovery Chaper](../episodes/requirements.md), you already practiced a form of backlog refinement [(recap)](../episodes/requirements.md#readiness-for-the-first-sprint-planning): you prioritised the top-priority MVP stories, wrote them clearly with descriptions and acceptance criteria, and made them ready for the first Sprint Planning. In this lesson, we will build on that knowledge and prepare for the next Sprint Planning meeting.
 
-Backlog refinement usually takes place before each Sprint Planning meeting, typically every two weeks. Most teams spend around 30 minutes reviewing the backlog. The P.O. leads this activity and may also refine the backlog at any time — for example, when new feedback comes in from customers or the business.
+Agile ways of working encourage a mindset where change is expected and embraced. Backlog refinement is an ongoing activity to ensure the backlog stays relevant, prioritised, and ready for upcoming sprints. 
+
+Typically, backlog refinement takes place before each Sprint Planning meeting, often every two weeks, and lasts around 30 minutes. The P.O. leads this activity and may also refine the backlog at any time — for example, when new feedback comes in from customers or the business.
 
 The main goals of backlog refinement are to help you:
 
