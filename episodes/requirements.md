@@ -392,14 +392,14 @@ In your teams, take on the P.O. role and:
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-## Readiness for the First Sprint
+## Readiness for the First Sprint Planning
 
-By the end of this session, your team has created a ready Product Backlog as a User Story Map for the first sprint — the top priority MVP stories have been prioritised, clearly written, and include acceptance criteria.
+By the end of this session, your team has created a ready Product Backlog as a User Story Map for the first sprint — you have prioritised the top-priority stories, written them clearly, with a description and acceptance criteria, making them ready for the first Sprint Planning.
 
-In Scrum, this preparation step is known as Backlog Refinement — a collaborative activity where the team reviews and clarifies backlog items to ensure they’re ready for development.
-You’ll learn more about this ongoing practice in a later chapter, but for now, what you’ve done here in [Challenge 4](../episodes/requirements.md#challenge-4-prioritise-user-stories-and-plan-first-releasemvp-for-your-top-priority-persona-10-minutes) serves as the first refinement session, ensuring Sprint 1 can start smoothly.
+In Scrum, this preparation step is known as Backlog Refinement — a collaborative activity where the team reviews and clarifies backlog items to ensure they’re ready for Sprint Planning. You’ll learn more about this ongoing practice in a later chapter, but for now, what you’ve done here in [Challenge 4](../episodes/requirements.md#challenge-4-prioritise-user-stories-and-plan-first-releasemvp-for-your-top-priority-persona-10-minutes) serves as your first refinement session, ensuring the team can smoothly conduct Sprint Planning, where effort is estimated, the sprint goal is defined, and work for Sprint 1 is selected.
 
 :::::::::::::::::::::::::::::::::::::
+
 
 
 ::::::::::::::::::::::::::::::::::::: callout
