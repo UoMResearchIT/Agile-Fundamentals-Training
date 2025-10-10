@@ -25,7 +25,7 @@ In [Product Discovery Chaper](../episodes/requirements.md), you already practice
 
 Agile ways of working encourage a mindset where change is expected and embraced. Backlog refinement is an ongoing activity to ensure the backlog stays relevant, prioritised, and ready for upcoming sprints. 
 
-Typically, backlog refinement takes place before each Sprint Planning meeting, often every two weeks, and lasts around 30 minutes. The P.O. leads this activity and may also refine the backlog at any time — for example, when new feedback comes in from customers or the business.
+Typically, backlog refinement takes place before each Sprint Planning meeting, often every two weeks, and lasts around 30 minutes. The P.O. may also refine the backlog at any time — for example, when new feedback comes in from customers or the business.
 
 The main goals of backlog refinement are to help you:
 
