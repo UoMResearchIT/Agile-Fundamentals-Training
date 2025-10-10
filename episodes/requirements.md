@@ -183,7 +183,7 @@ Decide:
 - Consider trade-offs: If resources are limited, whose needs could reasonably be postponed until later without undermining the product’s **core purpose**?  
 - Discuss and agree on a **shared ranking** in your team.
 
-**Instructions**
+**Further Instructions**
 - Scrum Masters: Ensure that all members of the team are involved.
 
 :::::::::::::::::::::::::::::::::::::
@@ -295,7 +295,7 @@ In your teams, have a go at the P.O. role
 - Write _User Stories_ (specific actions to achieve the epic) under each _Epic_.  
 - At this point just write the title of the User Story as depicted in Figure (placeholder) and Avoid technical details and Acceptance Criteria at this stage, we will write the details after priositisation and release plan ([section 2.1.1.5.](#2115-prioritisation-of-user-stories--release-planning)). This builds the vertical dimension of the map (from abstract goals to concrete actions).
 
-**Instructions**
+**Further Instructions**
 - In-person participants: use Post-it notes on a wall/whiteboard.
 - Online participants: use Trello (create “cards” to represent Post-its).
 - Scrum Masters: Ensure that all members of the team are involved.
@@ -379,7 +379,7 @@ In your teams, take on the P.O. role and:
 
 > **Note:** Remeber that at this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
 
-**Instructions**
+**Further Instructions**
 - In-person participants: Use duct tape or markers on the wall/board to divide the sections to separate your releases.  
 - Online participants: Use lists or labels to in Trello organise stories into releases.
 - Scrum Masters: Ensure that all members of the team are involved.
