@@ -218,7 +218,7 @@ By identifying epics, you can:
 -	Prioritise development based on user value
 -	Allocate resources more effectively
 
-**Example:** Epics for the 'Rental Booking product' 
+**Example:** Epics for the 'Rental Booking product' — see the row labeled "Epics" in diagram below
 
 ![Epics for the Rental Booking product](./fig/USM-ActivitiesAndEpics.png){alt='Epics for the Rental Booking product.'} 
 
