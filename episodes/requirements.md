@@ -205,7 +205,6 @@ User activities create the “why” behind your development efforts, while the 
 
 ![User Activities for rental booking product](./fig/USM-Activities.png){alt='User Activities for rental booking product.'} 
 
-**💡Tip:** You can often infer User Activities from wireframes as a starting point, since wireframes show the main steps a user takes in the interface.
 
 #### 2.1.1.3. Identify Epics (Steps) from User Activities
 
