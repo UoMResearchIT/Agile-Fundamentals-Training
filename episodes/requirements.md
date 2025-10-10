@@ -124,12 +124,24 @@ Release Slices represent complete, usable features and make releases manageable:
 > Your first slice (MVP) should focus on solving the **user’s core problem**.
 
 
-**3. Horizontal Organisation: Following the User’s Journey**
+**3. Horizontal Organisation: Mapping Width (User Flow)**
 
-The horizontal layout maps the user flow:
+The horizontal layout maps the width (user flow):
 
-- Activities arranged in user flow order.  
-- Related Epics placed under activities.
+- Activities: High-level goals in the user journey, arranged left to right to show the sequence of steps.
+- Epics: Detailed steps within each activity, also arranged left to right beneath their corresponding activity to show the order of work.
+
+**4. Vertical Organisation: Mapping Depth**
+
+The vertical layout represents the depth of each epic:
+
+- User Stories: Detailed work required to complete an epic, stacked vertically beneath the corresponding epic.
+
+::::::::::::::::::::::::::::::::::::: callout
+
+Key Point: Width shows the sequence of the user journey on the User Story Map, while Depth shows the detailed work required at each step.
+
+::::::::::::::::::::::::::::::::::::: 
 
 ### 2.1.1. Core Components of User Story Map Structure
 
