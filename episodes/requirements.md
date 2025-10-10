@@ -135,7 +135,7 @@ The horizontal layout maps the width (user flow):
 
 The vertical layout represents the depth of each epic:
 
-- User Stories: Detailed work required to complete an epic, stacked vertically beneath the corresponding epic.
+- User Stories: Detailed work required to complete an epic, stacked vertically beneath the corresponding epic in priority order, with higher-priority items near the top and lower-priority items below.
 
 ::::::::::::::::::::::::::::::::::::: callout
 
