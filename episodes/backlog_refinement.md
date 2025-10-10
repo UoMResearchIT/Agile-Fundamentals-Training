@@ -50,7 +50,7 @@ In your teams:
 4. Reassess Priorities (Check whether priority levels need to change) and update MoSCoW labels accordingly:
    - This might be based on any User Stories that have been added. 
    - It may be based on things you learnt during the previous Sprint.
-   - It may be based on external factors or new risks you have identified.
+   - It may be based on external factors or new risks that have been identified.
 5. For the top-priority User Stories, ensure details and acceptance criteria are added and clear.
   
 **Instructions**
