@@ -392,6 +392,18 @@ In your teams, take on the P.O. role and:
 
 ::::::::::::::::::::::::::::::::::::: callout
 
+## Readiness for the First Sprint
+
+By the end of this session, your team has created a ready Product Backlog as a User Story Map for the first sprint — the top priority MVP stories have been prioritised, clearly written, and include acceptance criteria.
+
+In Scrum, this preparation step is known as Backlog Refinement — a collaborative activity where the team reviews and clarifies backlog items to ensure they’re ready for development.
+You’ll learn more about this ongoing practice in a later chapter, but for now, what you’ve done here in [Challenge 4](../episodes/requirements.md#challenge-4-prioritise-user-stories-and-plan-first-releasemvp-for-your-top-priority-persona-10-minutes) serves as the first refinement session, ensuring Sprint 1 can start smoothly.
+
+:::::::::::::::::::::::::::::::::::::
+
+
+::::::::::::::::::::::::::::::::::::: callout
+
 During this lesson, you focused on discovering user journeys, planning releases, and defining the MVP for the top-priority persona — the smallest set of features that delivers real, usable, end-to-end value to that key user. Focusing on one user at a time allows you to deliver core functionality quickly, test assumptions, and ensure the product works fully for that user before expanding to support additional users.
 
 In real-world projects, teams rarely have unlimited time, budget, or resources to satisfy every user at once. By concentrating on the top-priority persona, you learn how to make strategic decisions under constraints, ensuring limited effort delivers the most value and insight.
