@@ -126,7 +126,7 @@ Release Slices represent complete, usable features and make releases manageable:
 
 **3. Horizontal Organisation: Mapping Width (User Flow)**
 
-The horizontal layout maps the width (user flow):
+The horizontal layout ('width') maps the user flow:
 
 - Activities: High-level goals in the user journey, arranged left to right to show the sequence of steps.
 - Epics: Detailed steps within each activity, also arranged left to right beneath their corresponding activity to show the order of work.
