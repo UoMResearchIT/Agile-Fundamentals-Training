@@ -124,7 +124,7 @@ Release Slices represent complete, usable features and make releases manageable:
 > Your first slice (MVP) should focus on solving the **user’s core problem**.
 
 
-**3. Horizontal Organisation: Mapping Width (User Flow)**
+**3. Horizontal Organisation: Following the User’s Journey**
 
 The horizontal layout ('width') maps the user flow:
 
