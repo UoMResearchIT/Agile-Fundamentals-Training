@@ -243,7 +243,7 @@ The relationship between activities, epics, and user stories is the heart of you
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-The text in each User Story box in the diagram shown above is a short User Story title capturing the main action (2–3 words). We will look into the full details, including Description, Acceptance Criteria, and best practices, as we proceed below.
+The text in each User Story box in the diagram shown above is a short User Story title capturing the main action (2–3 words). We will look into adding in the full details, including Description, Acceptance Criteria, and best practices, as we proceed below.
 
 ::::::::::::::::::::::::::::::::::::: 
 
