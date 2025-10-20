@@ -33,7 +33,7 @@ source: 'https://github.com/UoMResearchIT/agile-training-workshop'
 branch: 'main'
 
 # Who to contact if there are any issues
-contact: 'ann.gledson@manchester.ac.uk'
+contact: 'adina.rahim@manchester.ac.uk'
 
 # Navigation ------------------------------------------------
 #
@@ -61,7 +61,6 @@ contact: 'ann.gledson@manchester.ac.uk'
 # Order of episodes in your lesson
 episodes:
 - introduction.md
-- github_setup.md
 - requirements.md
 - sprint_planning.md
 - sprint_development.md
