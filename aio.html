@@ -2341,7 +2341,7 @@ any links that you are not going to use.
 </div>
 </section></section><section id="aio-backlog_refinement"><p>Content from <a href="backlog_refinement.html">Backlog Refinement</a></p>
 <hr>
-<p>Last updated on 2025-08-19 |
+<p>Last updated on 2025-10-20 |
 
         <a href="https://github.com/UoMResearchIT/agile-training-workshop/edit/main/episodes/backlog_refinement.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -2350,19 +2350,42 @@ any links that you are not going to use.
 <section><h2 class="section-heading" id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a>
 </h2>
 <hr class="half-width">
-<p>To recap from our first sprint, the <a href="reference.html#product-owner">Product Owner</a> (P.O.) represents
-the needs of the stakeholders and owns and defines end-user
-requirements. These are divided into <a href="reference.html#functional-requirements">Functional</a> and <a href="reference.html#non-functional-requirements">Non-Functional</a> and
-added as <a href="reference.html#issue-github">Issues</a> in the <a href="reference.html#product-backlog">Product Backlog</a>. They are then
-broken down by the <a href="reference.html#development-team">Development
-Team</a> into a set of prioritised <a href="reference.html#user-story">User Stories</a> and <a href="reference.html#task">Tasks</a> which are entered as new <a href="reference.html#issue-github">Issues</a> in the <a href="reference.html#github-project">GitHub Project</a>.</p>
-<p>Agile ways of working encourage a mindset where changes in
-requirements are the norm, and where the solution development process
-embraces that change. With <a href="reference.html#scrum">Scrum</a>,
-this is achieved by updating the requirements continuously throughout
-the duration of the project, and each Sprint can then deliver the next
-<a href="reference.html#increment">Increment</a> of the required
-output.</p>
+<p>To recap from our first sprint, you’ve learned that the <a href="reference.html#product-owner">Product Owner</a> (P.O.) represents
+the needs of the stakeholders and is responsible for creating and
+maintaining the <a href="reference.html#product-backlog">Product
+Backlog</a>. The P.O. defines the end-user requirements and works with
+the Development Team and Scrum Master to help capture these requirements
+as User Stories, prioritise and detail them, and break larger stories
+(Epics) into smaller actionable User Stories. This process of
+prioritising, detailing, and preparing User Stories for upcoming sprints
+is called Backlog Refinement.</p>
+<p>During <a href="requirements.html">Product Discovery phase</a>, you
+already practiced a form of backlog refinement <a href="requirements.html#readiness-for-the-first-sprint-planning">(recap)</a>:
+you prioritised the top-priority MVP stories, wrote them clearly with
+descriptions and acceptance criteria, and made them ready for the first
+Sprint Planning. In this lesson, we will build on that knowledge and
+prepare for the next Sprint Planning meeting.</p>
+<p>Agile ways of working encourage a mindset where change is expected
+and embraced. Backlog refinement is an ongoing activity to ensure the
+backlog stays relevant, prioritised, and ready for upcoming sprints.</p>
+<p>Typically, backlog refinement takes place before each Sprint Planning
+meeting, often every two weeks, and lasts around 30 minutes. The P.O.
+may also refine the backlog at any time — for example, when new feedback
+comes in from customers or other stakeholders within the business.</p>
+<p>The main goals of backlog refinement are to help you:</p>
+<ol style="list-style-type: decimal">
+<li>Keep the product backlog prioritised so the most important items are
+at the top.</li>
+<li>Break large stories into smaller, more manageable pieces.</li>
+<li>Ensure top-priority stories are clearly defined, with actionable
+acceptance criteria, and are ready for Sprint Planning.</li>
+</ol>
+<p>Backlog refinement meetings are usually run by the P.O., with support
+from the Scrum Master and at least one member of the <a href="reference.html#development-team">Development Team</a>. Not every
+team member needs to attend, but it is important to have someone
+technical present — such as a lead developer or architect to provide
+input on technical feasibility and help ensure stories are well-defined
+and ready for development.</p>
 <div id="challenge-1-refine-your-backlogs" class="callout discussion">
 <div class="callout-square">
 <i class="callout-icon" data-feather="message-circle"></i>
@@ -2371,74 +2394,117 @@ output.</p>
 <div id="challenge-1-refine-your-backlogs" class="callout-inner">
 <h3 class="callout-title">Challenge 1: Refine your Backlogs</h3>
 <div class="callout-content">
+<p><strong>Goal:</strong> Ensure all current User Stories for existing
+personas are up-to-date, prioritised, and ready for Sprint Planning.</p>
+<p>In your teams:</p>
+<ol style="list-style-type: decimal">
+<li>Look through all existing User Stories in the product backlog
+(represented as a User Story Map) and see if you need to add any further
+ones based on what you now understand of the product, any challenges, or
+new requirements (e.g., clarifications or missing details in existing
+user journeys).</li>
+<li>Split large or unclear User Stories into smaller, actionable
+tasks.</li>
+<li>Make sure every User Story is correctly grouped under the right
+Epic.</li>
+<li>Reassess Priorities (Check whether priority levels need to change)
+and update MoSCoW labels accordingly:
 <ul>
-<li>In your teams, look at the <a href="reference.html#issue-github">Issues</a> in the <a href="reference.html#product-backlog">Product Backlog</a> and see if you
-need to add any further ones based on what you now understand of the
-product, technical challenges and any new requirements.</li>
-<li>Check if the priority levels of each Issue has changed:
-<ul>
-<li>This might be based on any new Issues that have been added.</li>
+<li>This might be based on any User Stories that have been added.</li>
 <li>It may be based on things you learnt during the previous
 Sprint.</li>
-<li>It may be based on external factors or new risks you have
+<li>It may be based on external factors or new risks that have been
 identified.</li>
 </ul>
 </li>
-<li>Don’t forget to assign tasks to <a href="reference.html#epic">Epics</a>, where appropriate. For a reminder
-of what Epics are and how to incorporate them in your project, see the
-<a href="requirements.html">Requirements episode</a>
-</li>
-</ul>
+<li>For the top-priority User Stories, ensure details and acceptance
+criteria are added and clear.</li>
+</ol>
+<p><strong>Further Instructions</strong> - Entire Team: engage with your
+Facilitator who is acting P.O. to confirm any changes in priorities or
+new demands, and refine your work accordingly - Scrum Masters: ensure
+that all members of the team are involved</p>
 </div>
 </div>
 </div>
-</section><section><h2 class="section-heading" id="handling-mid-sprint-requirement-changes">Handling Mid-Sprint Requirement Changes<a class="anchor" aria-label="anchor" href="#handling-mid-sprint-requirement-changes"></a>
+</section><section><h2 class="section-heading" id="extending-mvp-value-across-users">Extending MVP Value Across Users<a class="anchor" aria-label="anchor" href="#extending-mvp-value-across-users"></a>
 </h2>
 <hr class="half-width">
-<p>As mentioned in the <a href="handbook.html#handling-mid-sprint-requirement-changes">Handling
-Mid-Sprint Requirement Changes</a> section of the handbook, changes to
-the <a href="reference.html#sprint-backlog">Sprint Backlog</a>, if it
-modifies the <a href="reference.html#sprint-goal">Sprint Goal</a>, are
-not permitted during a Sprint. However, in a research environment, where
-it is common for urgent and unforeseen tasks to arise at short notice,
-<a href="reference.html#product-owner">Product Owners</a> may raise
-urgent new Issues. The <a href="reference.html#development-team">Development Team</a>, as owners
-of the <a href="reference.html#sprint-backlog">Sprint Backlog</a>, may
-choose to add new <a href="reference.html#issue-github">Issues</a> to
-the sprint if they cannot wait for the next sprint. However, the <a href="reference.html#development-team">Development Team</a> must ensure
-these <a href="reference.html#issue-github">Issues</a> have an effort
-estimate and the total volume of work within the sprint remains
-constant. This essentially means that for every X story points added, X
-is removed by removing an <a href="reference.html#issue-github">Issue</a> from the sprint
-backlog.</p>
-<div id="challenge-2-have-any-mid-sprint-changes-to-requirements-been-announced" class="callout discussion">
+<p>Throughout this course, your goal has been to work toward a Minimum
+Viable Product (MVP), also referred to as the first release — the
+smallest version of the product that still delivers real, usable
+value.</p>
+<p>As a recap from the <a href="requirements.html">Product Discovery</a>
+chapter, you created your product backlog (as a User Story Map) and
+developed your first release plan focused on your top-priority user
+identified in <a href="requirements.html#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes">Challenge
+2: Ranking the User Types / Personas for Smart City Product</a> (in the
+<a href="requirements.html">Product Discovery phase</a>). The purpose of
+this was to help you deliver real, end-to-end value for that single
+user, allowing you to test assumptions and ensure the product works
+fully for that user before expanding to others.</p>
+<p>In real-world projects, teams rarely have unlimited time, budget, or
+resources to satisfy every user at once. Agile encourages you to make
+strategic choices — deciding which user’s needs will deliver the most
+value first. This approach helps you focus limited resources where
+they’ll have the greatest impact.</p>
+<p>Now, you’ll revisit your MVP and learn how to extend its value to
+additional essential users. A fully functional MVP must include the
+minimum features required for all essential users to make the system
+work end-to-end.</p>
+<p><strong>For example</strong>, <em>a Rental Booking product can’t
+operate with only the guest’s features — it must also include the host’s
+basic functionality to complete the booking process.</em></p>
+<p>In this section, you’ll expand your Product Backlog (using your User
+Story Map) to cover the next-highest-priority user. This exercise will
+help your MVP evolve into a more balanced, ecosystem-ready product that
+supports all key personas, while continuing to deliver value
+incrementally.</p>
+<div id="challenge-2-extend-and-refine-your-product-backlog-and-release-plan-for-other-personas" class="callout discussion">
 <div class="callout-square">
 <i class="callout-icon" data-feather="message-circle"></i>
 </div>
 <span class="callout-header">Discussion</span>
-<div id="challenge-2-have-any-mid-sprint-changes-to-requirements-been-announced" class="callout-inner">
-<h3 class="callout-title">Challenge 2: Have any mid-sprint changes to
-requirements been announced?</h3>
+<div id="challenge-2-extend-and-refine-your-product-backlog-and-release-plan-for-other-personas" class="callout-inner">
+<h3 class="callout-title">Challenge 2: Extend and Refine Your Product
+Backlog and Release Plan for Other Personas</h3>
 <div class="callout-content">
-<p>If the Stakeholders (course organisers) have announced any changes to
-requirements, then either:</p>
-<ul>
-<li>Add new <a href="reference.html#issue-github">Issues</a> to the
-current Sprint, as described above</li>
-</ul>
-<p>OR</p>
-<ul>
+<p>In your teams:</p>
+<ol style="list-style-type: decimal">
 <li>
-<p>Stop the current active Sprint! This will remove all issues from
-the Sprint Backlog (but they remain in the Product Backlog).</p>
+<p>Review MVP Coverage</p>
 <ul>
-<li>In your teams, adopt the <a href="reference.html#product-owner">Product Owner</a> role and decide
-how the requirements have changed.</li>
-<li>Follow the steps in the <a href="requirements.html">Requirements
-Gathering episode</a> and then start a new Sprint.</li>
+<li>Ask: does the current MVP still support all essential users and
+complete the main user journeys?</li>
+<li>Identify any missing interactions or dependencies that would prevent
+the MVP from functioning end-to-end.</li>
 </ul>
 </li>
+<li>
+<p>Decide Whether to Extend</p>
+<ul>
+<li>If gaps exist or priorities have shifted, move to the
+next-highest-priority user identified earlier in <a href="requirements.html#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes">Challenge
+2: Ranking the User Types / Personas for Smart City Product</a> (<a href="requirements.html">Product Discovery phase</a>).</li>
+<li>Extend your User Story Map by adding this user’s activities, epics,
+and new user stories.</li>
 </ul>
+</li>
+<li>
+<p>Prioritise New Stories</p>
+<ul>
+<li>Apply MoSCoW labels to all new stories, organise them from high
+priority (Must-have) to low priority (Won’t-have), and decide which
+stories belong in the MVP.</li>
+<li>For any stories added to the MVP, refine them by writing clear
+descriptions and acceptance criteria using the Gherkin syntax (Given /
+When / Then) to prepare them for Sprint Planning.</li>
+</ul>
+</li>
+</ol>
+<p><strong>Further Instructions</strong> - Entire Team: engage with your
+Facilitator (acting Product Owner) throughout the activity - Scrum
+Masters: ensure that all members of the team are involved</p>
 </div>
 </div>
 </div>
@@ -2457,10 +2523,9 @@ Grooming”</strong> or <strong>“Backlog Pruning”</strong>.</p>
 </div>
 </div>
 <p>Our <a href="reference.html#product-backlog">Product Backlog</a> is
-once more up to date with the latest set of requirements from the <a href="reference.html#stakeholder">Stakeholder(s)</a> broken down into <a href="reference.html#issue-github">Issues</a>. We are now ready to do
-the <a href="reference.html#sprint-planning">Sprint Planning
-meeting</a>, where we will select the next subset of Issues to go into
-the <a href="reference.html#sprint-backlog">Sprint Backlog</a>.</p>
+once more up to date with the latest set of requirements from the <a href="reference.html#stakeholder">Stakeholder(s)</a> broken down into
+User Stories. We are now ready to do the <a href="reference.html#sprint-planning">Sprint Planning meeting</a>, where
+we will select the next subset of User Stories to go into the <a href="reference.html#sprint-backlog">Sprint Backlog</a>.</p>
 <div id="keypoints1" class="callout keypoints">
 <div class="callout-square">
 <i class="callout-icon" data-feather="key"></i>
@@ -2469,16 +2534,13 @@ the <a href="reference.html#sprint-backlog">Sprint Backlog</a>.</p>
 <div class="callout-inner">
 <div class="callout-content">
 <ul>
-<li>Adding and prioritising <a href="reference.html#issue-github">Issues</a> is an ongoing task, known
-as <a href="reference.html#backlog-refinement">Backlog Refinement</a>.
-(AKA “Backlog Enhancement”, “Backlog Grooming” or “Backlog
-Pruning”.)</li>
+<li>Adding and prioritising User Stories is an ongoing task, known as <a href="reference.html#backlog-refinement">Backlog Refinement</a>. (AKA
+“Backlog Enhancement”, “Backlog Grooming” or “Backlog Pruning”.)</li>
 <li>The Backlog needs to be fully refined and up-to-date before each <a href="reference.html#sprint-planning">Sprint Planning</a> session
 begins.</li>
-<li>Mid-sprint changes to the Sprint Backlog are permitted if it doesn’t
-change the sprint goal but sometimes in a research environment, the
-current sprint just needs to be stopped and a new sprint planned as
-changes in direction can be dramatic!</li>
+<li>The MVP should provide the minimum functionality needed to support
+all essential users, ensuring the product works as a complete
+system.</li>
 </ul>
 </div>
 </div>
