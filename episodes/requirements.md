@@ -279,7 +279,7 @@ see example of Acceptance Criteria given in figure below for the 'Rental Booking
 
 **Example:** User Stroies with the Acceptance Criteria for a 'Rental Booking product'
 
-![User Stories for rental booking product](./fig/USM-StoryTemplateAcceptanceCriteria.png){alt='User Stories for rental booking product.'} 
+![Detailed User Stories for 'Rental Booking Product'](./fig/USM-StoryTemplateAcceptanceCriteria.png){alt='Detailed User Stories for Rental Booking Product.'} 
  
 Connecting user stories to the higher-level activities and epics on your map provides critical context. 
 
