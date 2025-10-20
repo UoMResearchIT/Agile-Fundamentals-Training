@@ -187,6 +187,7 @@ Decide:
 - Discuss and agree on a **shared ranking** in your team.
 
 **Further Instructions**
+
 - Scrum Masters: Ensure that all members of the team are involved.
 
 :::::::::::::::::::::::::::::::::::::
@@ -237,6 +238,7 @@ User stories capture specific features or requirements from the user’s perspec
 The relationship between activities, epics, and user stories is the heart of your story map.
 
 **💡Tip:**
+
 -	Activities: Usually _noun_ phrases describing phases.
 -	Epics: Usually _verb + object_, describing a goal.
 -	User Stories: Usually _verb + object_, describing an action.
@@ -249,7 +251,8 @@ The text in each User Story box in the diagram shown above is a short User Story
 
 To ensure high-quality User Stories, it’s important to follow a few widely accepted rules:
 
-- **Use a consistent format User story structure** -
+- **Use a consistent format User story structure**
+  
 ```text
 As a <user role>,
 I want <activity>
@@ -287,18 +290,22 @@ Connecting user stories to the higher-level activities and epics on your map pro
 In your teams, have a go at the P.O. role
 
 **Step 1: Brainstorm User Activities**
+
 - Focus on the _top-priority user persona_ (from [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-mins)).  
 - Identify the _big things_ this user needs to do (Activities).  
 - Arrange Activities _left-to-right_ in chronological order , this creates the **“backbone”** of the story map.  
 
 **Step 2: Break Activities into Epics**
+
 - For each _Activity_, define _Epics_ (bigger goals within the Activity).  
 
 **Step 3: Break Epics into User Stories**
+
 - Write _User Stories_ (specific actions to achieve the epic) under each _Epic_.  
 - At this point just write the title of the User Story as depicted in Figure (placeholder) and Avoid technical details and Acceptance Criteria at this stage, we will write the details after priositisation and release plan ([section 2.1.1.5.](#2115-prioritisation-of-user-stories--release-planning)). This builds the vertical dimension of the map (from abstract goals to concrete actions).
 
 **Further Instructions**
+
 - In-person participants: use Post-it notes on a wall/whiteboard.
 - Online participants: use Trello (create “cards” to represent Post-its).
 - Scrum Masters: Ensure that all members of the team are involved.
@@ -333,10 +340,11 @@ In order to identify which stories are most important and should be worked on fi
 **2. Organise User Stories from Top to Bottom**
 
 After prioritisng we will arrange the MoSCoW categories into swimlanes so each release delivers cohesive user value. The highest priority (Must-have labelled) stories will go into top lane.
-- M (Must-have): Essential stories go in top swimlane.
-- S (Should-have): Important stories go into next release.
-- C (Could-have): Nice-to-have stories for future iterations go into lower swimlanes.
-- W (Won’t-have this time): Out of scope for now, but may be revisited later 
+
+- **M (Must-have)**: Essential stories go in top swimlane.
+- **S (Should-have)**: Important stories go into next release.
+- **C (Could-have)**: Nice-to-have stories for future iterations go into lower swimlanes.
+- **W (Won’t-have this time)**: Out of scope for now, but may be revisited later 
 
 **Example:** Organised User Stories with MoSCoW labels for 'Rental Booking product'
 
@@ -350,6 +358,7 @@ Now that we’ve prioritised our stories and organised them into swimlanes, the 
 We’ll start by defining the MVP, which is the smallest set of stories that deliver the most critical functionality for our users. From there, we can layer in additional releases, each building on the last.
 
 When planning releases, keep in mind:  
+
 - Focus on the minimum set of stories that deliver meaningful value early.  
 - Balance ambitions with available resources — aim for the smallest amount of work that still feels like a real product.  
 - Remember that later releases should expand the product in ways that deepen value for users and broaden adoption.  
@@ -383,6 +392,7 @@ In your teams, take on the P.O. role and:
 > **Note:** Remeber that at this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
 
 **Further Instructions**
+
 - In-person participants: Use duct tape or markers on the wall/board to divide the sections to separate your releases.  
 - Online participants: Use lists or labels to in Trello organise stories into releases.
 - Scrum Masters: Ensure that all members of the team are involved.
