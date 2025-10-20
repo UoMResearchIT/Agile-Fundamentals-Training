@@ -162,9 +162,9 @@ We’re going to explore each part of the User Story Map and see how it helps us
 
 User personas are fictional representations of your actual users. They help teams deeply understand who they are building for.
 
-**Example:** Consider a 'The Rental Booking Product', e.g., Booking.com/Airbnb:
+**Example:** Consider a 'Rental Booking' product, e.g., Booking.com/Airbnb:
 
-The possible personas for rental booking product are listed below:
+The possible personas for Rental Booking product are listed below:
 
 - Traveler/Guest  
 - Host  
@@ -224,7 +224,7 @@ By identifying epics, you can:
 
 **Example:** Epics for the 'Rental Booking' product — see the row labeled "Epics" in diagram below
 
-![Epics for the Rental Booking product](./fig/USM-ActivitiesAndEpics.png){alt='Epics for the Rental Booking Product.'} 
+![Epics for the Rental Booking product](./fig/USM-ActivitiesAndEpics.png){alt='Epics for the Rental Booking product.'} 
 
 
 #### 2.1.1.4. Break Down Epics into User Stories
