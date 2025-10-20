@@ -205,9 +205,9 @@ How to define effective user activities?
 
 User activities create the “why” behind your development efforts, while the lower-level details fill in the “what” and “how.”
 
-**Example:** User activities for the ‘The Rental Booking Product’ are demonstrated in the picture below:
+**Example:** User activities for the the 'Rental Booking' product are demonstrated in the picture below:
 
-![User Activities for rental booking product](./fig/USM-Activities.png){alt='User Activities for rental booking product.'} 
+![User Activities for Rental Booking product](./fig/USM-Activities.png){alt='User Activities for Rental Booking product.'} 
 
 
 #### 2.1.1.3. Identify Epics (Steps) from User Activities
@@ -222,18 +222,18 @@ By identifying epics, you can:
 -	Prioritise development based on user value
 -	Allocate resources more effectively
 
-**Example:** Epics for the 'Rental Booking product' — see the row labeled "Epics" in diagram below
+**Example:** Epics for the 'Rental Booking' product — see the row labeled "Epics" in diagram below
 
-![Epics for the Rental Booking product](./fig/USM-ActivitiesAndEpics.png){alt='Epics for the Rental Booking product.'} 
+![Epics for the Rental Booking product](./fig/USM-ActivitiesAndEpics.png){alt='Epics for the Rental Booking Product.'} 
 
 
 #### 2.1.1.4. Break Down Epics into User Stories
 
 User stories capture specific features or requirements from the user’s perspective. They describe the “who, what, and why” of each piece of functionality. Epics group related User Stories into higher-level feature areas. Breaking down an Epic into User Stories helps the team define smaller, actionable pieces of work that can be planned, developed, and delivered incrementally.
 
-**Example:** Break down of Epics into User Stories for the 'Rental Booking product'
+**Example:** Break down of Epics into User Stories for the 'Rental Booking' product
 
-![Activities, Epics, and User Stories for rental booking product](./fig/USM-ActivitiesAndEpicsAndUserStories.png){alt='Activities, Epics, and User Stories for rental booking product.'} 
+![Activities, Epics, and User Stories for Rental Booking product](./fig/USM-ActivitiesAndEpicsAndUserStories.png){alt='Activities, Epics, and User Stories for Rental Booking product.'} 
 
 The relationship between activities, epics, and user stories is the heart of your story map.
 
@@ -279,7 +279,7 @@ see example of Acceptance Criteria given in figure below for the 'Rental Booking
 
 **Example:** User Stroies with the Acceptance Criteria for a 'Rental Booking product'
 
-![Detailed User Stories for 'Rental Booking Product'](./fig/USM-StoryTemplateAcceptanceCriteria.png){alt='Detailed User Stories for Rental Booking Product.'} 
+![Detailed User Stories for Rental Booking product](./fig/USM-StoryTemplateAcceptanceCriteria.png){alt='Detailed User Stories for Rental Booking product.'} 
  
 Connecting user stories to the higher-level activities and epics on your map provides critical context. 
 
@@ -334,7 +334,7 @@ In order to identify which stories are most important and should be worked on fi
 
 **Example:** User Stories with MoSCoW labels for 'Rental Booking product'
 
-![Prioritised User Stories with MoSCoW labels for rental booking product](./fig/USM-MUSCOW-labelled.png){alt='Prioritised User Stories with MoSCoW labels for rental booking product.'} 
+![Prioritised User Stories with MoSCoW labels for Rental Booking product](./fig/USM-MUSCOW-labelled.png){alt='Prioritised User Stories with MoSCoW labels for Rental Booking product.'} 
 
 
 **2. Organise User Stories from Top to Bottom**
@@ -348,7 +348,7 @@ After prioritisng we will arrange the MoSCoW categories into swimlanes so each r
 
 **Example:** Organised User Stories with MoSCoW labels for 'Rental Booking product'
 
-![Organised User Stories with MoSCoW labels for rental booking product](./fig/USM-MUSCOW-labelled-arranged.png){alt='Organised User Stories with MoSCoW labels for rental booking product.'} 
+![Organised User Stories with MoSCoW labels for Rental Booking product](./fig/USM-MUSCOW-labelled-arranged.png){alt='Organised User Stories with MoSCoW labels for Rental Booking product.'} 
 
 
 **3. Plan Release**
@@ -366,7 +366,7 @@ When planning releases, keep in mind:
 In short, release planning helps us make tough choices about what to deliver first, what to deliver next, and what can wait — ensuring the product grows in a way that’s both sustainable and valuable.
 
 
-**Example:** Release plan for 'Rental Booking product'
+**Example:** Release plan for 'Rental Booking' product
 
 ![Release plan for Rental Booking product](./fig/USM-Releases.png){alt='Release plan for Rental Booking product.'} 
 
