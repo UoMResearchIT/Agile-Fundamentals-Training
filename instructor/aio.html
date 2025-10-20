@@ -248,7 +248,7 @@
 <div class="accordion accordion-flush" id="accordionFlush3">
   <div class="accordion-item">
     <div class="accordion-header" id="flush-heading3">
-        <a href="github_setup.html">2. Setting Up Your GitHub Repo and Project</a>
+        <a href="requirements.html">2. Getting a Scrum Project Started</a>
     </div>
 <!--/div.accordion-header-->
 
@@ -260,7 +260,7 @@
 <div class="accordion accordion-flush" id="accordionFlush4">
   <div class="accordion-item">
     <div class="accordion-header" id="flush-heading4">
-        <a href="requirements.html">3. Getting a Scrum Project Started</a>
+        <a href="sprint_planning.html">3. Sprint Planning</a>
     </div>
 <!--/div.accordion-header-->
 
@@ -272,7 +272,7 @@
 <div class="accordion accordion-flush" id="accordionFlush5">
   <div class="accordion-item">
     <div class="accordion-header" id="flush-heading5">
-        <a href="sprint_planning.html">4. Sprint Planning</a>
+        <a href="sprint_development.html">4. Sprint Development Work</a>
     </div>
 <!--/div.accordion-header-->
 
@@ -284,7 +284,7 @@
 <div class="accordion accordion-flush" id="accordionFlush6">
   <div class="accordion-item">
     <div class="accordion-header" id="flush-heading6">
-        <a href="sprint_development.html">5. Sprint Development Work</a>
+        <a href="sprint_review_and_retro.html">5. Sprint Review and Retrospective</a>
     </div>
 <!--/div.accordion-header-->
 
@@ -296,19 +296,7 @@
 <div class="accordion accordion-flush" id="accordionFlush7">
   <div class="accordion-item">
     <div class="accordion-header" id="flush-heading7">
-        <a href="sprint_review_and_retro.html">6. Sprint Review and Retrospective</a>
-    </div>
-<!--/div.accordion-header-->
-
-  </div>
-<!--/div.accordion-item-->
-</div>
-<!--/div.accordion-flush-->
-
-<div class="accordion accordion-flush" id="accordionFlush8">
-  <div class="accordion-item">
-    <div class="accordion-header" id="flush-heading8">
-        <a href="backlog_refinement.html">7. Backlog Refinement</a>
+        <a href="backlog_refinement.html">6. Backlog Refinement</a>
     </div>
 <!--/div.accordion-header-->
 
@@ -598,249 +586,6 @@ temporarily act as a PO through specific challenges.</li>
 Place links that you need to refer to multiple times across pages here. Delete
 any links that you are not going to use.
  -->
-</section></section><section id="aio-github_setup"><p>Content from <a href="github_setup.html">Setting Up Your GitHub Repo and Project</a></p>
-<hr>
-<p>Last updated on 2025-08-22 |
-
-        <a href="https://github.com/UoMResearchIT/agile-training-workshop/edit/main/episodes/github_setup.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
-<p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 10 minutes</p>
-<div class="text-end">
-          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
-        </div>
-<section><h2 class="section-heading" id="outline">Outline<a class="anchor" aria-label="anchor" href="#outline"></a>
-</h2>
-<hr class="half-width">
-<p>For this activity to be more about the development process and not
-the product, we have pre-selected some front-end tech stacks already.
-Hence, participants (hopefully) do not have to worry about learning a
-new or unfamiliar language or framework throughout the course as this
-would detract from achieving the learning outcomes. There are template
-repositories for each tech stack which are ready to use immediately by
-the <a href="reference.html#development-team">Development Team</a>. They
-have all been generated from the <a href="https://github.com/UoMResearchIT/RSE-Repository-Template" class="external-link">departmental
-GitHub Repo Template</a>. There is also a <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">departmental
-GitHub Projects template</a> that already exists for the UoM RSE
-department, the link to which is also provided below.</p>
-</section><section><h2 class="section-heading" id="template-code-repo">Template Code Repo<a class="anchor" aria-label="anchor" href="#template-code-repo"></a>
-</h2>
-<hr class="half-width">
-<p>There is a departmental <a href="https://github.com/UoMResearchIT/RSE-Repository-Template" class="external-link">RSE
-Repository Template</a> that you will use for all new code from now on
-both during this course but also as part of your day-to-day job. For the
-purposes of this course, we have set up several template code
-repositories based on the tech stack assigned to your team:</p>
-<ul>
-<li><a href="https://github.com/UoMResearchIT/Python-CLI-Template" class="external-link"><strong>Python
-CLI</strong></a></li>
-<li><a href="https://github.com/UoMResearchIT/Streamlit-App-Template" class="external-link"><strong>Streamlit</strong></a></li>
-<li><a href="https://github.com/UoMResearchIT/Xamarin-App-Template" class="external-link"><strong>Mobile
-(Xamarin)</strong></a></li>
-<li><a href="https://github.com/UoMResearchIT/Django-App-Template" class="external-link"><strong>Django</strong></a></li>
-<li><a href="https://github.com/UoMResearchIT/Java-Web-Template" class="external-link"><strong>Java
-Web</strong></a></li>
-<li><a href="https://github.com/UoMResearchIT/Blazor-NET8-Template" class="external-link"><strong>Blazor
-Web</strong></a></li>
-</ul>
-<p>New repositories should be created from the above templates and named
-with capitalised words and dashes between words e.g. My-New-Repo as per
-the conventions established in the <a href="handbook.html#departmental-repo-and-project-templates">Agile
-Methods for RSEs Handbook</a>. Something like
-“Agile-Training-YEAR-Group-A” would be a suitable name.</p>
-<div id="callout1" class="callout">
-<div class="callout-square">
-<i class="callout-icon" data-feather="bell"></i>
-</div>
-<span class="callout-header">Callout</span>
-<div class="callout-inner">
-<div class="callout-content">
-<p>Note that when setting the repository on GitHub, you need to select
-the template from the dropdown. Leave <code>Include all branches</code>
-unchecked. You will note that a <code>main</code> branch is not created.
-This is fine as this can be created when you first create a release as
-you will discover in a later lesson.</p>
-<p>There are also associated rulesets to be imported to ensure GitFlow
-is enforced for all repository users. Be sure to follow the instructions
-in the README to turn this feature on.</p>
-</div>
-</div>
-</div>
-<figure><img src=".././fig/create_repo.png" alt="Screenshot of repo creation screen" class="figure mx-auto d-block"><div class="figcaption">GitHub repo creation screen</div>
-</figure></section><section><h2 class="section-heading" id="template-github-project">Template GitHub Project<a class="anchor" aria-label="anchor" href="#template-github-project"></a>
-</h2>
-<hr class="half-width">
-<p>New projects should be created from the <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">departmental
-project template</a> and named starting with the RTP reference followed
-by a capitalised name e.g. RTP-123 My Cool Project as per the
-conventions established in the <a href="handbook.html#departmental-repo-and-project-templates">Agile
-Methods for RSEs Handbook</a>. For the training course, we do not have
-an RTP reference so you can use a name such as “<strong>[INTERNAL] Agile
-Training <code>&lt;year&gt;</code> Group A</strong>” (make sure that
-<strong><code>&lt;year&gt;</code></strong> is replaced with the current
-year).</p>
-</section><section><h2 class="section-heading" id="have-a-go">Have a Go<a class="anchor" aria-label="anchor" href="#have-a-go"></a>
-</h2>
-<hr class="half-width">
-<p>In the challenge below, you will use the repository and project
-templates to get your micro-project set up.</p>
-<div id="challenge-1" class="callout discussion">
-<div class="callout-square">
-<i class="callout-icon" data-feather="message-circle"></i>
-</div>
-<span class="callout-header">Discussion</span>
-<div id="challenge-1" class="callout-inner">
-<h3 class="callout-title">Challenge 1:</h3>
-<div class="callout-content">
-<p><strong>Scrum Masters</strong>:</p>
-<ul>
-<li>Create your code repo in GitHub
-<ul>
-<li>Open the Template code repo, selected from the above list</li>
-<li>Click on the green ‘Use this template’ button then ‘Create a new
-repository’</li>
-<li>Name your repo, using our repo naming guidelines (see above)</li>
-<li>Leave the repo as Private</li>
-<li>Ensure GitFlow is enforced for all repository users (see ‘callout’
-above) by following the instructions in the README</li>
-</ul>
-</li>
-<li>Create your GitHub Project
-<ul>
-<li>Open the <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">departmental
-project template</a>
-</li>
-<li>Click on the green ‘Use this template’ button</li>
-<li>Name your project, using our project naming guidelines (see
-above)</li>
-<li>Click the green ‘Use template’ button</li>
-</ul>
-</li>
-</ul>
-</div>
-</div>
-</div>
-<div id="callout2" class="callout">
-<div class="callout-square">
-<i class="callout-icon" data-feather="bell"></i>
-</div>
-<span class="callout-header">Callout</span>
-<div class="callout-inner">
-<div class="callout-content">
-<p>Be sure to follow the handbook closely when setting up a new project
-from the template. You will want to ensure that you have configured and
-enabled the “Auto-Add to Project” workflow to ensure that Issues added
-to the repositories feeding the project are added automatically to the
-Backlog.</p>
-</div>
-</div>
-</div>
-<div class="section level3">
-<h3 id="example-github-project">Example GitHub Project<a class="anchor" aria-label="anchor" href="#example-github-project"></a>
-</h3>
-<p>Your team’s new project won’t contain any <a href="reference.html#issue-github">Issues</a> yet, but here is an
-example of one that is well populated. The top screenshot is the Backlog
-view and the bottom one is a <a href="reference.html#kanban">Kanban</a>
-view.</p>
-<figure><img src=".././fig/example_github_project.png" alt="Example GitHub Project, from slides" class="figure mx-auto d-block"><div class="figcaption">Example GitHub Project: Backlog and Kanban
-views</div>
-</figure><p>In the challenge below, you can link your new GitHub Project and code
-repo, and get your local repositories set up.</p>
-<div id="challenge-2" class="callout discussion">
-<div class="callout-square">
-<i class="callout-icon" data-feather="message-circle"></i>
-</div>
-<span class="callout-header">Discussion</span>
-<div id="challenge-2" class="callout-inner">
-<h3 class="callout-title">Challenge 2:</h3>
-<div class="callout-content">
-<p><strong>Scrum Masters</strong>:</p>
-<ul>
-<li>Link the repo to the Project
-<ul>
-<li>Open the Code Repo<br>
-</li>
-<li>Go to the ‘Projects’ tab<br>
-</li>
-<li>Click on ‘Link Project’<br>
-</li>
-<li>Find the new project by typing its name into the edit box and and
-then select it.</li>
-</ul>
-</li>
-</ul>
-<p><strong>Developers</strong>:</p>
-<ul>
-<li>Verify the Code
-<ul>
-<li>Clone your team’s new code repository to your local machine<br>
-</li>
-<li>Open your new local repo in the IDE (or follow README instructions
-if command line based)<br>
-</li>
-<li>Check it compiles and gives you a “Hello World” app</li>
-</ul>
-</li>
-</ul>
-<p><strong>Everyone</strong>:</p>
-<ul>
-<li>Open the new GitHub Project
-<ul>
-<li>Open up your team’s new GitHub Project.<br>
-</li>
-<li>This is currently empty, but your team will soon be populating it
-with <a href="reference.html#user-story">Stories</a>, <a href="reference.html#epic">Epics</a> and <a href="reference.html#task">Tasks</a>, during the upcoming
-exercises.<br>
-</li>
-<li>It is recommended to have the project open throughout the day as a
-developer and keep <a href="reference.html#issue-github">Issues</a>
-up-to-date with regular comments.</li>
-</ul>
-</li>
-</ul>
-</div>
-</div>
-</div>
-<div id="callout3" class="callout">
-<div class="callout-square">
-<i class="callout-icon" data-feather="bell"></i>
-</div>
-<span class="callout-header">Callout</span>
-<div class="callout-inner">
-<div class="callout-content">
-<p>If you have any problems, remember that you can ask your team mates
-or the organisers at any time. Don’t struggle alone!</p>
-</div>
-</div>
-</div>
-<div id="keypoints1" class="callout keypoints">
-<div class="callout-square">
-<i class="callout-icon" data-feather="key"></i>
-</div>
-<span class="callout-header">Key Points</span>
-<div class="callout-inner">
-<div class="callout-content">
-<ul>
-<li>There is a <a href="https://github.com/UoMResearchIT/RSE-Repository-Template" class="external-link">departmental
-repository template</a> which should be used as the basis of all GitHub
-Repositories.</li>
-<li>There is a <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">departmental
-project template</a> which should be used as the basis of all GitHub
-Projects.</li>
-<li>There are existing repo templates for your team’s tech stack which
-should be the basis of the repo for this training course.</li>
-<li>Some additional setup is required to new repos and projects,
-specifically the importing of rulesets and the addition of workflows
-respectively.</li>
-<li>Your newly created project can be linked to your repos via their
-“Projects” tab.</li>
-</ul>
-</div>
-</div>
-</div>
-<!--
-Place links that you need to refer to multiple times across pages here. Delete
-any links that you are not going to use.
- -->
-</div>
 </section></section><section id="aio-requirements"><p>Content from <a href="requirements.html">Getting a Scrum Project Started</a></p>
 <hr>
 <p>Last updated on 2025-10-20 |
@@ -2576,7 +2321,7 @@ any links that you are not going to use.
 	
         | <a href="https://github.com/UoMResearchIT/agile-training-workshop/blob/main/CONTRIBUTING.md" class="external-link">Contributing</a>
         | <a href="https://github.com/UoMResearchIT/agile-training-workshop/" class="external-link">Source</a></p>
-				<p><a href="https://github.com/UoMResearchIT/agile-training-workshop/blob/main/CITATION" class="external-link">Cite</a> | <a href="mailto:ann.gledson@manchester.ac.uk">Contact</a> | <a href="https://carpentries.org/about/" class="external-link">About</a></p>
+				<p><a href="https://github.com/UoMResearchIT/agile-training-workshop/blob/main/CITATION" class="external-link">Cite</a> | <a href="mailto:adina.rahim@manchester.ac.uk">Contact</a> | <a href="https://carpentries.org/about/" class="external-link">About</a></p>
 			</div>
 			<div class="col-md-6">
 
