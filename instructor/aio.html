@@ -260,7 +260,7 @@
 <div class="accordion accordion-flush" id="accordionFlush4">
   <div class="accordion-item">
     <div class="accordion-header" id="flush-heading4">
-        <a href="requirements.html">3. Requirements Gathering</a>
+        <a href="requirements.html">3. Getting a Scrum Project Started</a>
     </div>
 <!--/div.accordion-header-->
 
@@ -841,188 +841,181 @@ Place links that you need to refer to multiple times across pages here. Delete
 any links that you are not going to use.
  -->
 </div>
-</section></section><section id="aio-requirements"><p>Content from <a href="requirements.html">Requirements Gathering</a></p>
+</section></section><section id="aio-requirements"><p>Content from <a href="requirements.html">Getting a Scrum Project Started</a></p>
 <hr>
-<p>Last updated on 2025-08-22 |
+<p>Last updated on 2025-10-20 |
 
         <a href="https://github.com/UoMResearchIT/agile-training-workshop/edit/main/episodes/requirements.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
-<p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 10 minutes</p>
+<p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 60 minutes</p>
 <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
         </div>
-<section><h2 class="section-heading" id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a>
-</h2>
-<hr class="half-width">
-<p>The initial scope of a project, along with high-level stakeholder
-needs, is captured in an RSE Request Document completed at the beginning
-of the demand process. This document is used by us to communicate a
-likely scope for the project to reserachers and includes the initial
-costing for the service. After a project kicks off, this scoping
-document forms the basis of the initial population of the backlog with
-more granular <a href="reference.html#issue-github">Issues</a>, (see the
-<a href="handbook.html#requirements-capture-and-development">Requirements
-Capture and Development section in the Handbook</a>).</p>
-<p>The <a href="reference.html#product-owner">Product Owner</a> (P.O.)
-represents the needs of the stakeholders and owns and defines end-user
-requirements. These are divided into <a href="reference.html#functional-requirements">Functional</a> and <a href="reference.html#non-functional-requirements">Non-Functional</a>
-which are described below. The P.O. will then break these requirements
-down into a set of high-level, prioritised <a href="reference.html#user-story">User Stories</a> and <a href="reference.html#task">Tasks</a> which are entered as new items in
-the <a href="reference.html#github-project">GitHub Project</a>. These
-items (called <a href="reference.html#issue-github">Issues</a> in GitHub
-terminology) can also be linked to larger bodies of work called <a href="reference.html#epic">Epics</a>, which may span multiple
-repositories (see the <a href="handbook.html#issue-hierarchies">Issue
-Hierarchies section in the handbook</a>.) The departmental <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">GitHub project
-template</a> provides custom fields for assigning <a href="reference.html#issue-github">Issues</a> to <a href="reference.html#epic">Epics</a>.</p>
-<p>As part of <a href="sprint_planning.html">Sprint Planning</a>, the <a href="reference.html#development-team">Development Team</a> will use the
-<a href="reference.html#issue-github">Issues</a> developed by the <a href="reference.html#product-owner">Product Owner</a> to generate more
-granular tasks for them to complete during a Sprint.</p>
-</section><section><h2 class="section-heading" id="types-of-requirements">Types of Requirements<a class="anchor" aria-label="anchor" href="#types-of-requirements"></a>
+<section><h2 class="section-heading" id="defining-the-product">1. Defining the Product<a class="anchor" aria-label="anchor" href="#defining-the-product"></a>
 </h2>
 <hr class="half-width">
 <div class="section level3">
-<h3 id="functional-requirements">Functional Requirements<a class="anchor" aria-label="anchor" href="#functional-requirements"></a>
+<h3 id="product-visioning">1.2. Product Visioning<a class="anchor" aria-label="anchor" href="#product-visioning"></a>
 </h3>
-<p><a href="reference.html#functional-requirements">Functional
-Requirements</a> are based on the functionality that the user wants to
-see, in order for the product to fulfil their specific needs.</p>
-</div>
-<div class="section level3">
-<h3 id="non-functional-requirements">Non-Functional Requirements<a class="anchor" aria-label="anchor" href="#non-functional-requirements"></a>
-</h3>
-<p><a href="reference.html#non-functional-requirements">Non-Functional
-Requirements</a> are based on expectations of the system, rather than
-specific tasks that the user wants to perform. They related to things
-like usability, scalability and performance. They are usually defined by
-the developers, rather than by the user.</p>
-<p>The following table shows the main differences between the two types
-of requirements: <img src=".././fig/Requirements_func_nonfunc.png" alt="Table of functional vs non-functional requirements." class="figure"><a href="https://www.altexsoft.com/blog/functional-and-non-functional-requirements-specification-and-types/" class="external-link">Figure
-source:
-www.altexsoft.com/blog/functional-and-non-functional-requirements-specification-and-types/</a></p>
-</div>
-</section><section><h2 class="section-heading" id="requirements-prioritisation-using-muscow">Requirements Prioritisation using MuSCoW<a class="anchor" aria-label="anchor" href="#requirements-prioritisation-using-muscow"></a>
-</h2>
-<hr class="half-width">
-<p>A list of requirements (both <a href="reference.html#functional-requirements">Functional</a> and <a href="reference.html#non-functional-requirements">Non-Functional</a>)
-can be ellicited from the stakeholder needs by the <a href="reference.html#product-owner">Product Owner</a> (the <a href="reference.html#scrum-master">Scrum Master</a> and <a href="reference.html#development-team">Development Team</a> in today’s
-set-up). These can each be assigned one of the following categories:</p>
-<ul>
-<li>
-<strong>Mu</strong>st have</li>
-<li>
-<strong>S</strong>hould have</li>
-<li>
-<strong>Co</strong>uld have</li>
-<li>
-<strong>W</strong>on’t have</li>
-</ul>
-<p>When the time comes to translate these into GitHub <a href="reference.html#issue-github">Issues</a>, the departmental <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">GitHub project
-template</a> provides a custom field for categorising the Issues by
-MuSCoW.</p>
-<div id="challenge-1-can-you-do-it" class="callout challenge">
+<p>In Agile, projects don’t start with long requirement documents.
+Instead, they begin with a Product Vision. The Product Vision explains
+the purpose of the product, the value it should deliver, and the people
+it is intended to serve.</p>
+<p>The Product Vision is usually introduced by the Product Owner at the
+start of a project to give everyone a shared sense of direction. It is
+owned by the Product Owner, but shaped together with stakeholders,
+customers, and business goals. The vision then acts as a guiding “north
+star”, helping the team stay focused throughout development.</p>
+<p>A good Product Vision is built incrementally, with plenty of
+opportunities for inspection and adaptation as the product evolves. It
+is a stand-alone, transparent reference point that allows both
+stakeholders and the Scrum Team to clearly understand the product’s
+overall intention.</p>
+<div id="challenge-1-understanding-the-product-15-minutes" class="callout discussion">
 <div class="callout-square">
-<i class="callout-icon" data-feather="zap"></i>
+<i class="callout-icon" data-feather="message-circle"></i>
 </div>
-<span class="callout-header">Challenge</span>
-<div id="challenge-1-can-you-do-it" class="callout-inner">
-<h3 class="callout-title">Challenge 1: Can you do it?</h3>
+<span class="callout-header">Discussion</span>
+<div id="challenge-1-understanding-the-product-15-minutes" class="callout-inner">
+<h3 class="callout-title">Challenge 1: Understanding the Product (15
+minutes)</h3>
 <div class="callout-content">
+<p><strong>Step 1: Facilitator/PO Briefing (5 minutes)</strong></p>
 <ul>
-<li>In your teams, have a go at the P.O. role and draw up a list of <a href="reference.html#functional-requirements">Functional</a> and <a href="reference.html#non-functional-requirements">Non-Functional</a>
-requirements, using the <a href="reference.html#rse-request-document-for-micro-project">RSE Request
-Document</a> as a guide.</li>
-<li>Assign MuSCoW categories to each one based on your interpretation of
-the stakeholder needs.</li>
-<li>Scrum Masters: Ensure that all members of the team are
-involved.</li>
-<li>Do this on a whiteboard or sheet of paper.</li>
+<li>The Product Owner (PO) presents the <strong>Product Vision</strong>
+(using the product vision document provided by the organisers).</li>
+</ul>
+<p><strong>Team Listening Task</strong> While the PO shares the vision,
+the rest of the team listens actively and notes down:</p>
+<ol style="list-style-type: decimal">
+<li>What they think the <em>purpose of the product</em> is.</li>
+<li>What they think the <em>core value</em> the product will deliver
+is.</li>
+<li>Who the <em>end users</em> are (people the product is intended to
+serve). Identify user types (personas).</li>
+</ol>
+<p><strong>Step 2: Reflection &amp; Discussion (10 minutes)</strong></p>
+<ul>
+<li>Each team member shares their notes with the group and engages in a
+group discussion.</li>
+<li>The group discusses:
+<ul>
+<li>Whether the vision was clear.</li>
+<li>Whether they can correctly identify the purpose, core value, and all
+user types/end users.</li>
+</ul>
+</li>
+<li>At the end of the discussion, the team should commonly agree on what
+they understood from the PO’s briefing about:
+<ul>
+<li>Purpose of the product</li>
+<li>Core value it will deliver</li>
+<li>End users</li>
+</ul>
+</li>
+<li>Team members can ask questions to the Facilitator acting as PO to
+clarify anything.</li>
 </ul>
 </div>
 </div>
 </div>
-<div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
-<div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
-  <h4 class="accordion-header" id="headingSolution1">
-  Output
-  </h4>
-</button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
-<div class="accordion-body">
-<p>A document or whiteboard with identified high-level requirements:</p>
-<div class="codewrapper">
-<h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</div>
+</section><section><h2 class="section-heading" id="product-backlog-creation-as-user-story-mapping">2. Product Backlog Creation as User Story Mapping<a class="anchor" aria-label="anchor" href="#product-backlog-creation-as-user-story-mapping"></a>
+</h2>
+<hr class="half-width">
+<p>At this point, the Product Vision is clear — the why and who of the
+product — the next step is to move towards the what. We need a
+structured way of capturing the key insights about:</p>
+<ul>
+<li>the people who will use the product,</li>
+<li>their needs,</li>
+<li>the possible solutions to meet those needs, and</li>
+<li>the minimum viable product (MVP).</li>
+</ul>
+<p>To do this, we use User Story Mapping.</p>
+<p>User Story Mapping is a visual representation of the steps a customer
+takes when interacting with a product, from start to finish. It captures
+all the tasks a user would typically complete as part of their
+journey.</p>
+<p>Through User Story Mapping, we translate our understanding of users
+and their journeys into tangible backlog items. Each step in the user
+journey becomes a potential user story that describes how the product
+should support the user’s goals. This forms the foundation of the
+Product Backlog — a prioritised, value-focused collection of work items
+derived directly from the customer experience.</p>
+<p>It also serves as a collaborative backlog creation tool, enabling the
+Scrum Team and stakeholders to jointly build the initial Product
+Backlog. In this way, rather than beginning with a long, disjointed list
+of tasks, the backlog starts as a shared visual map that illustrates how
+the product will deliver value, guide release planning, and lead the
+team towards the first release or Minimum Viable Product (MVP).</p>
+<p>In Agile, the responsibility for creating the Product Backlog and
+writing user stories primarily lies with the Product Owner (PO). It is
+not necessary for a PO to create the backlog personally – he or she may
+instruct the development team and/or the Scrum Master to help him/her in
+defining the backlog items and in estimating them.</p>
+<p>Here, we want to make backlog creation a joint effort. This approach
+ensures genuine collaboration between the business, domain experts, and
+engineering, allowing the team to leverage the knowledge and expertise
+of all parties involved.</p>
+<p>Now that we’ve established the importance of a collaborative
+approach, it’s time to put it into action. In the next section, we’ll
+explore how a User Story Map is structured. Through practical exercises,
+you’ll identify user activities, map user stories, and see how these
+form the foundation of the Product Backlog.</p>
+<div class="section level3">
+<h3 id="structure-of-user-story-map">2.1. Structure of User Story Map<a class="anchor" aria-label="anchor" href="#structure-of-user-story-map"></a>
 </h3>
-<pre class="output" tabindex="0"><code> E.g. functional requirement:
- 'A map should be displayed showing customer/pet locations and venues'
- [Should Have]
-
- E.g. [Non-Functional Requirement](../learners/reference.md#non-functional-requirements):
- 'The GUI map loading should be quick enough to avoid timeouts' [Must Have]</code></pre>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section><section><h2 class="section-heading" id="breaking-requirements-down-into-user-stories-and-tasks">Breaking Requirements Down into User Stories and Tasks<a class="anchor" aria-label="anchor" href="#breaking-requirements-down-into-user-stories-and-tasks"></a>
-</h2>
-<hr class="half-width">
-<figure><img src=".././fig/epics_stories_tasks.png" alt="Epics, stories and Tasks hierarchy." class="figure mx-auto d-block"><div class="figcaption">Epics, Stories and Tasks</div>
-</figure><p>Figure source: <a href="https://www.atlassian.com/agile/project-management/epics-stories-themes" class="external-link">https://www.atlassian.com/agile/project-management/epics-stories-themes</a></p>
-<p>Next we can begin to consider how these high-level requirements can
-be translated into <a href="reference.html#issue-github">Issues</a>
-residing in our <a href="reference.html#github-project">GitHub
-Project</a>. In <a href="reference.html#scrum">Scrum</a>, <a href="reference.html#functional-requirements">Functional
-Requirements</a> are expressed as <a href="reference.html#user-story">User Stories</a>, requirements written
-from the perspective of an end-user.</p>
-<div class="section level4">
-<h4 id="a-user-story-template-and-some-examples">A User Story Template and Some Examples<a class="anchor" aria-label="anchor" href="#a-user-story-template-and-some-examples"></a>
-</h4>
-<p>What defines a user story is how it is expressed. It uses a sentence
-template:</p>
-<p><em>“As a [persona], I [want to], [so that].”</em></p>
+<p>User story map consists of two main layers. The top layer (backbone)
+displays main user actions, while the bottom layer contains detailed
+breakdowns of these actions.</p>
+<figure><img src=".././fig/USM-Structure.png" alt="Structure of User Story Map." class="figure mx-auto d-block"><div class="figcaption">Structure of User Story Map</div>
+</figure><p><strong>1. The Backbone</strong></p>
+<p>The backbone forms the foundation with two key elements:</p>
 <ul>
-<li>As a postgrad, I want to collaborate with fellow students on the
-system to run analyses on the data.</li>
-<li>As a researcher, I want to calibrate our model by uploading existing
-data sets as text files. </li>
-<li>As a manager, I want to be able to view my colleagues progress
-graphically, so I can better report our success and failures.</li>
+<li>
+<strong>User Activities</strong>: Main user actions.<br>
+</li>
+<li>
+<strong>Steps (Epics)</strong>: Major feature groups supporting
+activities.</li>
 </ul>
-<p>Where possible, <a href="reference.html#functional-requirements">Functional
-Requirements</a> must be written as user stories and recorded in the <a href="reference.html#issue-github">Issue</a> tracker of the relevant
-repository. These should be marked as a user story using the label
-provided in the <a href="https://github.com/UoMResearchIT/RSE-Repository-Template" class="external-link">department
-repo template</a>. As well as user stories, all tasks (things that need
-to be done that cannot be expressed as a user story) must be recorded on
-<a href="reference.html#product-backlog-backlog">Backlog</a> on the
-GitHub <a href="reference.html#issue-github">Issue</a> tracker
-associated with the project. Issues must have clear titles and enough
-detail in their descriptions to make it clear what the <a href="reference.html#definition-of-done">Definition of Done</a> looks
-like.</p>
-<p><a href="reference.html#non-functional-requirements">Non-Functional
-Requirements</a> can be simply stated without any particular syntax.</p>
-</div>
-</section><section><h2 class="section-heading" id="epics">Epics<a class="anchor" aria-label="anchor" href="#epics"></a>
-</h2>
-<hr class="half-width">
-<p>Epics are large bodies of work that take multiple sprints to complete
-(e.g. the application needs to have a low memory footprint, or it needs
-to run fast). They could be considered “meta-issues” but should not be
-represented as <a href="reference.html#issue-github">Issues</a> at all
-as they can span multiple repositories. (See the <a href="handbook.html#issue-hierarchies">Issue Hierarchies</a> section of
-the handbook for more details on Managing Epics.) The departmental <a href="https://github.com/orgs/UoMResearchIT/projects/33" class="external-link">GitHub project
-template</a> provides custom fields for assigning <a href="reference.html#issue-github">Issues</a> to <a href="reference.html#epic">Epics</a>.</p>
-</section><section><h2 class="section-heading" id="adding-stories-tasks-and-epics-to-our-github-project">Adding Stories, Tasks and Epics to our GitHub Project<a class="anchor" aria-label="anchor" href="#adding-stories-tasks-and-epics-to-our-github-project"></a>
-</h2>
-<hr class="half-width">
-<p>The new <a href="reference.html#github-project">GitHub Project</a>
-that you created during the <a href="github_setup.html">Set-Up</a> does
-not yet contain any <a href="reference.html#issue-github">Issues</a>.
-The next step is to add the high-level <a href="reference.html#user-story">User Stories</a> and <a href="reference.html#task">Tasks</a> that the <a href="reference.html#product-owner">Product Owner</a> has created, to
-the <a href="reference.html#product-backlog-backlog">Product
-Backlog</a>. In practice, they are added as <a href="reference.html#issue-github">Issues</a> to the new <a href="reference.html#github-project">GitHub Project</a>. These can also
-be assigned to larger <a href="reference.html#epic">Epics</a> if
-required using the custom field.</p>
+<p><strong>2. Release Slices</strong></p>
+<p>Release Slices represent complete, usable features and make releases
+manageable:</p>
+<ul>
+<li>First slice contains MVP features.<br>
+</li>
+<li>Later slices include additional features.<br>
+</li>
+<li>Each slice delivers user value.</li>
+</ul>
+<blockquote>
+<p>Your first slice (MVP) should focus on solving the <strong>user’s
+core problem</strong>.</p>
+</blockquote>
+<p><strong>3. Horizontal Organisation: Following the User’s
+Journey</strong></p>
+<p>The horizontal layout (‘width’) maps the user flow:</p>
+<ul>
+<li>Activities: High-level goals in the user journey, arranged left to
+right to show the sequence of steps.</li>
+<li>Epics: Detailed steps within each activity, also arranged left to
+right beneath their corresponding activity to show the order of
+work.</li>
+</ul>
+<p><strong>4. Vertical Organisation: Mapping Depth</strong></p>
+<p>The vertical layout represents the depth of each epic:</p>
+<ul>
+<li>User Stories: Detailed work required to complete an epic, stacked
+vertically beneath the corresponding epic in priority order, with
+higher-priority items near the top and lower-priority items below.</li>
+<li>Swimlanes: Horizontal bands that slice the story map vertically,
+representing planned product releases or iterations (you can see an
+example in the <a href="../fig/USM-Structure.png">USM Structure
+Diagram</a>). We will cover them in detail in the <a href="requirements.html#2115-prioritisation-of-user-stories--release-planning">2.1.1.5.
+Prioritisation of User Stories &amp; Release Planning</a> section later
+in this chapter.</li>
+</ul>
 <div id="callout1" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -1030,92 +1023,155 @@ required using the custom field.</p>
 <span class="callout-header">Callout</span>
 <div class="callout-inner">
 <div class="callout-content">
-<p>An <a href="reference.html#issue-github">Issue</a> in GitHub Projects
-is a generic term for <a href="reference.html#user-story">User
-Stories</a> and <a href="reference.html#task">Tasks</a> in the <a href="reference.html#product-backlog-backlog">Product Backlog</a>. In
-other words, a <a href="reference.html#task">Tasks</a> and a <a href="reference.html#user-story">User Story</a> are types of <a href="reference.html#issue-github">Issues</a>.</p>
+<p>Key Point: Width shows the sequence of the user journey on the User
+Story Map, while Depth shows the detailed work required at each
+step.</p>
 </div>
 </div>
 </div>
-<figure><img src=".././fig/product_backlog.png" alt="Product Backlog visualisation from slides" class="figure mx-auto d-block"><div class="figcaption">The Product Backlog</div>
-</figure><p>To add a new Issue, go to your <a href="reference.html#github-project">GitHub Project</a>, find the <a href="reference.html#product-backlog-backlog">Product Backlog</a> view
-and then click on the ‘+’ symbol next to “Add Item” text and click on
-“Create a New Issue”. If adding an Issue directly in the project view
-like this you will see that it is created as a “draft” or note to begin
-with. You must convert these drafts into Issues as soon as possible. In
-the side panel displayed when the Issue is clicked you can select
-“Convert to Issue” to assign the Issue to a repository and enabled all
-the options. It may be necessary to create an <a href="handbook.html#issue-only-repositories">Issue-Only Repository</a>
-to hold issues that wouldn’t make sense living alongside code. You can
-aggregate Issues from multiple repositories in the same project and even
-ducplicate the auto-add workflow to automatically add issues from
-multiple repositories.</p>
+</div>
 <div class="section level3">
-<h3 id="examples-of-user-stories-for-the-micro-project">Examples of User Stories for the Micro Project<a class="anchor" aria-label="anchor" href="#examples-of-user-stories-for-the-micro-project"></a>
+<h3 id="core-components-of-user-story-map-structure">2.1.1. Core Components of User Story Map Structure<a class="anchor" aria-label="anchor" href="#core-components-of-user-story-map-structure"></a>
 </h3>
-<p>Below is an example of some <a href="reference.html#user-story">User
-Stories</a> that have been generated from the request document. These
-are written in the User Story style and map directly onto one of the
-stakeholder needs in the request document. They may all be considered to
-be part of an <a href="reference.html#epic">Epic</a> called “Displaying
-Data on the UI”.</p>
-<table class="table">
-<colgroup>
-<col width="18%">
-<col width="81%">
-</colgroup>
-<thead><tr class="header">
-<th>Req. # (from request doc)</th>
-<th>Task Detail</th>
-</tr></thead>
-<tbody>
-<tr class="odd">
-<td>1</td>
-<td>As a user, I would like to see a list of venues in a table along
-with locations and capacities</td>
-</tr>
-<tr class="even">
-<td>1</td>
-<td>As a user, I would like to see a list of pet owner names in a table
-along with their location and the maximum distance they are prepared to
-travel</td>
-</tr>
-<tr class="odd">
-<td>1</td>
-<td>As a user, I would like to see a list of pet names, types and
-owners’ names in a table</td>
-</tr>
-</tbody>
-</table>
-<p>It is important to write clear titles and descriptions for all <a href="reference.html#issue-github">Issues</a> being added. If you need
-to add an Issue quickly, you can begin with just a title, but other
-details should be added as early as possible. For example a good
-description that makes it clear what the Issue is about and what its <a href="reference.html#definition-of-done">Definition of Done</a> is.</p>
-<div id="challenge-2" class="callout discussion">
+<p>The user story map is built on several key components that work
+together to create a comprehensive view of your product.</p>
+<ul>
+<li>User Personas</li>
+<li>User Activities</li>
+<li>Epics</li>
+<li>User Stories</li>
+<li>Release Slices</li>
+</ul>
+<p>We’re going to explore each part of the User Story Map and see how it
+helps us build a Product Backlog. To make things easier to follow, we’ll
+use a sample product — ‘The Rental Booking Product’ (similar to
+Booking.com or Airbnb) — just to show you how each step works. This is
+only for illustration. After each step, you’ll then practise by applying
+the same method to our real product, Smart City. By the end, you’ll have
+created your own initial Product Backlog as a User Story Map.</p>
+<div class="section level4">
+<h4 id="user-personas">2.1.1.1. User Personas<a class="anchor" aria-label="anchor" href="#user-personas"></a>
+</h4>
+<p>User personas are fictional representations of your actual users.
+They help teams deeply understand who they are building for.</p>
+<p><strong>Example:</strong> Consider a ‘Rental Booking’ product, e.g.,
+Booking.com/Airbnb:</p>
+<p>The possible personas for Rental Booking product are listed
+below:</p>
+<ul>
+<li>Traveler/Guest<br>
+</li>
+<li>Host<br>
+</li>
+<li>Admin</li>
+</ul>
+<blockquote>
+<p>The most important persona for The Rental Booking is usually the
+guest (the traveler) — because they are the primary driver of usage and
+revenue. Without guests booking, hosts and the platform itself don’t
+function.</p>
+</blockquote>
+<p>Now that you have identified the different users of the product <a href="requirements.html#challenge-1-understanding-the-product-15-minutes">(in
+Challenge 1)</a>, it’s time to make some tough decisions. In the real
+world, teams rarely have unlimited time, budget, or resources to satisfy
+everyone at once. Agile encourages us to focus on delivering the highest
+value first — which means deciding <em>whose needs matter most at the
+start.</em></p>
+<div id="challenge-2-ranking-the-user-types-personas-for-smart-city-product-5-minutes" class="callout discussion">
 <div class="callout-square">
 <i class="callout-icon" data-feather="message-circle"></i>
 </div>
 <span class="callout-header">Discussion</span>
-<div id="challenge-2" class="callout-inner">
-<h3 class="callout-title">Challenge 2:</h3>
+<div id="challenge-2-ranking-the-user-types-personas-for-smart-city-product-5-minutes" class="callout-inner">
+<h3 class="callout-title">Challenge 2: Ranking the User Types / Personas
+for Smart City Product (5 minutes)</h3>
 <div class="callout-content">
+<p>As a team, <strong>rank the identified users by
+importance</strong>.</p>
+<p>Decide:</p>
 <ul>
-<li>Acting as P.O. again, re-interpret your requirements from the
-previous challenge as user stories and add to your <a href="reference.html#github-project">GitHub Project</a> for the Pet Show
-Planning front-end product.</li>
-<li>In your new GitHub Projects repository, use the “Add Item” button to
-add your new Stories and Tasks to the <a href="reference.html#product-backlog-backlog">Product Backlog</a>. Be
-sure to add clear titles and descriptions, with a clear <a href="reference.html#definition-of-done">Definition of Done</a> for each
-one.</li>
-<li>There should already be a field, for each <a href="reference.html#issue-github">Issues</a> called MuSCoW, with the
-options: “Must have”, “Should have”, “Could have” and “Won’t have”.
-Assign the appropriate “MuSCoW” value to each Issue. Feel free to ask
-the Stakeholders (represented by the course organisers) their thoughts
-about the level of priority for each Issue if you are unsure.</li>
+<li>Which user must we satisfy first for the product to deliver
+<strong>real value</strong>?<br>
+</li>
+<li>Consider trade-offs: If resources are limited, whose needs could
+reasonably be postponed until later without undermining the product’s
+<strong>core purpose</strong>?<br>
+</li>
+<li>Discuss and agree on a <strong>shared ranking</strong> in your
+team.</li>
+</ul>
+<p><strong>Further Instructions</strong></p>
+<ul>
+<li>Scrum Masters: Ensure that all members of the team are
+involved.</li>
 </ul>
 </div>
 </div>
 </div>
+</div>
+<div class="section level4">
+<h4 id="define-user-activities">2.1.1.2. Define User Activities<a class="anchor" aria-label="anchor" href="#define-user-activities"></a>
+</h4>
+<p>As mentioned earlier, the backbone of the story map consists of the
+main things users do when interacting with the product. These high-level
+user activities form the structure. This is also called users’
+Goals.</p>
+<p>How to define effective user activities?</p>
+<ul>
+<li>Focus on the user’s goals, not just features</li>
+<li>Arrange activities horizontally in the order users would complete
+them</li>
+<li>Group related activities together for better organisation</li>
+</ul>
+<p>User activities create the “why” behind your development efforts,
+while the lower-level details fill in the “what” and “how.”</p>
+<p><strong>Example:</strong> User activities for the the ‘Rental
+Booking’ product are demonstrated in the picture below:</p>
+<figure><img src=".././fig/USM-Activities.png" alt="User Activities for Rental Booking product." class="figure mx-auto d-block"><div class="figcaption">User Activities for Rental Booking product</div>
+</figure>
+</div>
+<div class="section level4">
+<h4 id="identify-epics-steps-from-user-activities">2.1.1.3. Identify Epics (Steps) from User Activities<a class="anchor" aria-label="anchor" href="#identify-epics-steps-from-user-activities"></a>
+</h4>
+<p>Under each user activity, you’ll identify the specific features
+(epics) required to support that activity.</p>
+<ul>
+<li>Epics are large bodies of work that take multiple sprints to
+complete.</li>
+</ul>
+<p>By identifying epics, you can:</p>
+<ul>
+<li>Understand the full scope of work required</li>
+<li>Prioritise development based on user value</li>
+<li>Allocate resources more effectively</li>
+</ul>
+<p><strong>Example:</strong> Epics for the ‘Rental Booking’ product —
+see the row labeled “Epics” in diagram below</p>
+<figure><img src=".././fig/USM-ActivitiesAndEpics.png" alt="Epics for the Rental Booking product." class="figure mx-auto d-block"><div class="figcaption">Epics for the Rental Booking product</div>
+</figure>
+</div>
+<div class="section level4">
+<h4 id="break-down-epics-into-user-stories">2.1.1.4. Break Down Epics into User Stories<a class="anchor" aria-label="anchor" href="#break-down-epics-into-user-stories"></a>
+</h4>
+<p>User stories capture specific features or requirements from the
+user’s perspective. They describe the “who, what, and why” of each piece
+of functionality. Epics group related User Stories into higher-level
+feature areas. Breaking down an Epic into User Stories helps the team
+define smaller, actionable pieces of work that can be planned,
+developed, and delivered incrementally.</p>
+<p><strong>Example:</strong> Break down of Epics into User Stories for
+the ‘Rental Booking’ product</p>
+<figure><img src=".././fig/USM-ActivitiesAndEpicsAndUserStories.png" alt="Activities, Epics, and User Stories for Rental Booking product." class="figure mx-auto d-block"><div class="figcaption">Activities, Epics, and User Stories for Rental
+Booking product</div>
+</figure><p>The relationship between activities, epics, and user stories is the
+heart of your story map.</p>
+<p><strong>💡Tip:</strong></p>
+<ul>
+<li>Activities: Usually <em>noun</em> phrases describing phases.</li>
+<li>Epics: Usually <em>verb + object</em>, describing a goal.</li>
+<li>User Stories: Usually <em>verb + object</em>, describing an
+action.</li>
+</ul>
 <div id="callout2" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -1123,91 +1179,294 @@ about the level of priority for each Issue if you are unsure.</li>
 <span class="callout-header">Callout</span>
 <div class="callout-inner">
 <div class="callout-content">
-<p>It may be necessary to create an <a href="handbook.html#issue-only-repositories">Issue-Only Repository</a>
-and aggregate <a href="reference.html#issue-github">Issues</a> onto a
-single project backlog from multiple repositories to ensure the full
-scope of the project is visible. The <a href="reference.html#github-project">GitHub Project</a> must be created
-at the organisation level from the department template (see <a href="index.html#setup">Setup</a>) and linked to all relevant repositories.
-Auto-add workflows for each member repository can be configured by
-duplicating the default workflow provided in the project template.</p>
+<p>The text in each User Story box in the diagram shown above is a short
+User Story title capturing the main action (2–3 words). We will look
+into adding in the full details, including Description, Acceptance
+Criteria, and best practices, as we proceed below.</p>
 </div>
 </div>
 </div>
-</div>
-</section><section><h2 class="section-heading" id="further-prioritisation-and-categorisation-of-issues">Further Prioritisation and Categorisation of Issues<a class="anchor" aria-label="anchor" href="#further-prioritisation-and-categorisation-of-issues"></a>
-</h2>
-<hr class="half-width">
-<p>It is up to the <a href="reference.html#scrum-team">Scrum Team</a>
-how items in the <a href="reference.html#product-backlog-backlog">Product Backlog</a> are
-prioritised and what system is used, and the <a href="reference.html#product-owner">Product Owner</a> has the final say.
-Each <a href="reference.html#issue-github">Issue</a> could be assigned a
-“priority”, which shows its level of urgency and which can be a number,
-or text categories. The template project already has a “Priority” field
-with “High”, “Medium” and “Low” values included. To further categorise
-Issues, descriptors could also be added as new labels, to the “Labels”
-field.</p>
+<p>To ensure high-quality User Stories, it’s important to follow a few
+widely accepted rules:</p>
 <ul>
-<li><p><strong>To add further labels to the labels field</strong>: Visit
-the repository connected to your <a href="reference.html#github-project">GitHub Project</a>, and select
-either “Pull Requests” or “Issues”. In the top right-hand corner, select
-“Labels” to see a list of all existing labels, and then select “New
-Label”. Note that labels live in a repository and are not syncrhonised
-across repositories in a project.</p></li>
-<li><p><strong>To view a list of all available fields</strong>: Click on
-the “+” symbol at the right-hand end of the column headers, (in the
-“Product Backlog” view). This will show a drop-down menu of all “Visible
-fields” and “Hidden fields” and these can be toggled to change
-visibility.</p></li>
-<li><p><strong>To add a new field</strong>: The option to add a new
-field (“+ New Field”) is also included in the drop-down menu of
-available fields, described above.</p></li>
-<li><p><strong>To edit or delete fields</strong>: Click on the ellipse
-(“…”) symbol next to the field’s title, in the column header.</p></li>
+<li><strong>Use a consistent format User story structure</strong></li>
 </ul>
-<div class="section level3">
-<h3 id="how-can-we-add-epics-into-our-github-project">How can we add Epics into our GitHub Project?<a class="anchor" aria-label="anchor" href="#how-can-we-add-epics-into-our-github-project"></a>
-</h3>
-<p>An <a href="reference.html#epic">Epic</a> field already exists in the
-template project, but each <a href="reference.html#scrum-team">Scrum
-Team</a> must replace the placeholder values with the relevant titles
-and descriptions for that project. When editing the Epic field’s options
-in the <a href="reference.html#github-project">GitHub Project</a>
-settings, each individual option should be given a short title but the
-description of the option can be used to express the Epic (using a user
-story sentence structure if necessary) or simply to add detail to what
-the Epic is about e.g. Title: “Implement UI”; Description: “As a user, I
-would like to interact with a graphic user interface, so non-technical
-people can use the software”</p>
-<div id="challenge-3" class="callout discussion">
+<pre class="text"><code>As a &lt;user role&gt;,
+I want &lt;activity&gt;
+so that &lt;business value&gt;</code></pre>
+<p>see example given in figure below for the ‘Rental Booking
+product’</p>
+<ul>
+<li>
+<strong>Acceptance criteria</strong> - Acceptance Criteria are
+conditions that a product must satisfy to be accepted by a user,
+customer or other stakeholder. These are best written using the Cucumber
+language and Gherkin syntax.</li>
+</ul>
+<pre class="text"><code>Given &lt;condition&gt;
+When &lt;trigger&gt;
+Then &lt;result/outcome&gt;</code></pre>
+<p>see example of Acceptance Criteria given in figure below for the
+‘Rental Booking product’</p>
+<ul>
+<li>
+<strong>INVEST</strong> helps to remember a widely accepted set of
+criteria, or checklist, to assess the quality of a user story.
+<ul>
+<li>I (Independent)</li>
+<li>N (Negotiable)</li>
+<li>V (Valuable)</li>
+<li>E (Estimable)</li>
+<li>S (Small)</li>
+<li>T (Testable)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Example:</strong> User Stroies with the Acceptance Criteria
+for a ‘Rental Booking product’</p>
+<figure><img src=".././fig/USM-StoryTemplateAcceptanceCriteria.png" alt="Detailed User Stories for Rental Booking product." class="figure mx-auto d-block"><div class="figcaption">Detailed User Stories for Rental Booking
+product</div>
+</figure><p>Connecting user stories to the higher-level activities and epics on
+your map provides critical context.</p>
+<div id="challenge-3-create-user-story-map-for-smart-city-product-15-minutes" class="callout discussion">
 <div class="callout-square">
 <i class="callout-icon" data-feather="message-circle"></i>
 </div>
 <span class="callout-header">Discussion</span>
-<div id="challenge-3" class="callout-inner">
-<h3 class="callout-title">Challenge 3:</h3>
+<div id="challenge-3-create-user-story-map-for-smart-city-product-15-minutes" class="callout-inner">
+<h3 class="callout-title">Challenge 3: Create User Story Map for Smart
+City Product (15 minutes)</h3>
 <div class="callout-content">
+<p>In your teams, have a go at the P.O. role</p>
+<p><strong>Step 1: Brainstorm User Activities</strong></p>
 <ul>
-<li>Try adding more labels to the “Labels” field to group <a href="reference.html#issue-github">Issues</a>. For example, your team
-could add labels like: “Map Feature”, using the above instructions.</li>
-<li>Have a go at editing the “Epic” field and replacing the placeholder
-values with one or two Epics relating to your project.</li>
-<li>Mark each new Issue with the relevant options in the “Label” and
-“Priority” fields. (Feel free to ask the Stakeholders (represented by
-the course organisers) their thoughts about the level of priority for
-each Issue.)</li>
-<li>If any Issues belong to <a href="reference.html#epic">Epics</a>,
-have a go at assigning that Epic to the Issue.</li>
+<li>Focus on the <em>top-priority user persona</em> (from <a href="#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-mins">Challenge
+2</a>).<br>
+</li>
+<li>Identify the <em>big things</em> this user needs to do
+(Activities).<br>
+</li>
+<li>Arrange Activities <em>left-to-right</em> in chronological order ,
+this creates the <strong>“backbone”</strong> of the story map.</li>
+</ul>
+<p><strong>Step 2: Break Activities into Epics</strong></p>
+<ul>
+<li>For each <em>Activity</em>, define <em>Epics</em> (bigger goals
+within the Activity).</li>
+</ul>
+<p><strong>Step 3: Break Epics into User Stories</strong></p>
+<ul>
+<li>Write <em>User Stories</em> (specific actions to achieve the epic)
+under each <em>Epic</em>.<br>
+</li>
+<li>At this point just write the title of the User Story as depicted in
+Figure (placeholder) and Avoid technical details and Acceptance Criteria
+at this stage, we will write the details after priositisation and
+release plan (<a href="#id_2115-prioritisation-of-user-stories--release-planning">section
+2.1.1.5.</a>). This builds the vertical dimension of the map (from
+abstract goals to concrete actions).</li>
+</ul>
+<p><strong>Further Instructions</strong></p>
+<ul>
+<li>In-person participants: use Post-it notes on a wall/whiteboard.</li>
+<li>Online participants: use Trello (create “cards” to represent
+Post-its).</li>
+<li>Scrum Masters: Ensure that all members of the team are
+involved.</li>
 </ul>
 </div>
 </div>
 </div>
-<p>Our <a href="reference.html#product-backlog-backlog">Product
-Backlog</a> is now up to date with the latest set of requirements from
-the users broken down into “User Stories” and “Tasks” (and represented
-as <a href="reference.html#issue-github">Issues</a> in GitHub). The
-first sprint is almost ready to begin, but first we need a <a href="reference.html#sprint-planning">Sprint Planning</a> Meeting, to
-select a subset of these Issues to go into the <a href="reference.html#sprint-backlog">Sprint Backlog</a>, the set of
-items that will be worked on during this sprint.</p>
+</div>
+<div class="section level4">
+<h4 id="prioritisation-of-user-stories-release-planning">2.1.1.5. Prioritisation of User Stories &amp; Release Planning<a class="anchor" aria-label="anchor" href="#prioritisation-of-user-stories-release-planning"></a>
+</h4>
+<p>As so far we have created our User Story Map and identified our User
+Activities, Epics, and User Stories, in this section we will learn:</p>
+<ul>
+<li>how to prioritise our User Stories,</li>
+<li>create a release plan,</li>
+<li>and plan our first release, also known as the MVP.</li>
+</ul>
+<p>To support this, we use <strong>Swimlanes</strong>. Swimlanes are
+horizontal bands that represent planned product releases or iterations.
+They allow us to visually organise the backlog and decide what to build
+first. By slicing the story map into swimlanes, we can separate the MVP
+features from those that can be delivered in later releases.</p>
+<p><strong>1. Prioritise stories using MoSCoW</strong></p>
+<p>In order to identify which stories are most important and should be
+worked on first, we will prioritise them using MoSCoW labels.</p>
+<ul>
+<li>
+<strong>M (Must-have):</strong> These are the requirements needed
+for the project’s success.</li>
+<li>
+<strong>S (Should-have):</strong> These are important requirements
+for the project but not necessary.</li>
+<li>
+<strong>C (Could-have):</strong> These requirements are “nice to
+have.” But don’t have as much impact as the others.</li>
+<li>
+<strong>W (Won’t-have this time):</strong> These requirements aren’t
+a priority for the project.</li>
+</ul>
+<p><strong>Example:</strong> User Stories with MoSCoW labels for ‘Rental
+Booking product’</p>
+<figure><img src=".././fig/USM-MUSCOW-labelled.png" alt="Prioritised User Stories with MoSCoW labels for Rental Booking product." class="figure mx-auto d-block"><div class="figcaption">Prioritised User Stories with MoSCoW labels for
+Rental Booking product</div>
+</figure><p><strong>2. Organise User Stories from Top to Bottom</strong></p>
+<p>After prioritisng we will arrange the MoSCoW categories into
+swimlanes so each release delivers cohesive user value. The highest
+priority (Must-have labelled) stories will go into top lane.</p>
+<ul>
+<li>
+<strong>M (Must-have)</strong>: Essential stories go in top
+swimlane.</li>
+<li>
+<strong>S (Should-have)</strong>: Important stories go into next
+release.</li>
+<li>
+<strong>C (Could-have)</strong>: Nice-to-have stories for future
+iterations go into lower swimlanes.</li>
+<li>
+<strong>W (Won’t-have this time)</strong>: Out of scope for now, but
+may be revisited later</li>
+</ul>
+<p><strong>Example:</strong> Organised User Stories with MoSCoW labels
+for ‘Rental Booking product’</p>
+<figure><img src=".././fig/USM-MUSCOW-labelled-arranged.png" alt="Organised User Stories with MoSCoW labels for Rental Booking product." class="figure mx-auto d-block"><div class="figcaption">Organised User Stories with MoSCoW labels for
+Rental Booking product</div>
+</figure><p><strong>3. Plan Release</strong></p>
+<p>Now that we’ve prioritised our stories and organised them into
+swimlanes, the next step is to think about how we release value to our
+users. Release planning is not only about finding the MVP — it’s about
+shaping a roadmap of incremental deliveries that keep adding value over
+time.</p>
+<p>We’ll start by defining the MVP, which is the smallest set of stories
+that deliver the most critical functionality for our users. From there,
+we can layer in additional releases, each building on the last.</p>
+<p>When planning releases, keep in mind:</p>
+<ul>
+<li>Focus on the minimum set of stories that deliver meaningful value
+early.<br>
+</li>
+<li>Balance ambitions with available resources — aim for the smallest
+amount of work that still feels like a real product.<br>
+</li>
+<li>Remember that later releases should expand the product in ways that
+deepen value for users and broaden adoption.</li>
+</ul>
+<p>In short, release planning helps us make tough choices about what to
+deliver first, what to deliver next, and what can wait — ensuring the
+product grows in a way that’s both sustainable and valuable.</p>
+<p><strong>Example:</strong> Release plan for ‘Rental Booking’
+product</p>
+<figure><img src=".././fig/USM-Releases.png" alt="Release plan for Rental Booking product." class="figure mx-auto d-block"><div class="figcaption">Release plan for Rental Booking product</div>
+</figure><p>By combining swimlanes with MoSCoW prioritisation, you can clearly
+see what to build first (MVP), what comes next, and what can be deferred
+and by structuring your story map into swimlanes, you can better align
+development to your product roadmap.</p>
+<div id="challenge-4-prioritise-user-stories-and-plan-first-releasemvp-for-your-top-priority-persona-10-minutes" class="callout discussion">
+<div class="callout-square">
+<i class="callout-icon" data-feather="message-circle"></i>
+</div>
+<span class="callout-header">Discussion</span>
+<div id="challenge-4-prioritise-user-stories-and-plan-first-releasemvp-for-your-top-priority-persona-10-minutes" class="callout-inner">
+<h3 class="callout-title">Challenge 4: Prioritise User Stories and Plan
+First Release/MVP for Your Top-Priority Persona (10 minutes)</h3>
+<div class="callout-content">
+<p>In your teams, take on the P.O. role and:</p>
+<ul>
+<li>Prioritise User Stories with MoSCoW labels</li>
+<li>Organise the MoSCoW-labelled stories into horizontal swimlanes</li>
+<li>Plan the First Release / MVP</li>
+<li>Reprioritise as Needed (Adjust stories between swimlanes if
+necessary to ensure the first release delivers maximum user value)</li>
+<li>After planning the first release (MVP), take only the User Stories
+included in the MVP and add details to them:
+<ul>
+<li>Add <strong>Description</strong>, ensure each story clearly captures
+the <strong>who, what, and why</strong> from the user’s
+perspective.</li>
+<li>Add <strong>Acceptance Criteria</strong> using Gherkin syntax, as
+demonstrated in <a href="#id_2114-break-down-epics-into-user-stories">Section
+2.1.1.4</a>.</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p><strong>Note:</strong> Remeber that at this stage, we are only
+detailing the User Stories included in the MVP, since these are the
+stories that will be worked on in the first sprint. Detailing all
+stories at once is unnecessary, as lower-priority stories will be
+refined later when they become relevant.</p>
+</blockquote>
+<p><strong>Further Instructions</strong></p>
+<ul>
+<li>In-person participants: Use duct tape or markers on the wall/board
+to divide the sections to separate your releases.<br>
+</li>
+<li>Online participants: Use lists or labels to in Trello organise
+stories into releases.</li>
+<li>Scrum Masters: Ensure that all members of the team are
+involved.</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="readiness-for-the-first-sprint-planning" class="callout">
+<div class="callout-square">
+<i class="callout-icon" data-feather="bell"></i>
+</div>
+<span class="callout-header">Callout</span>
+<div id="readiness-for-the-first-sprint-planning" class="callout-inner">
+<h3 class="callout-title">Readiness for the First Sprint Planning</h3>
+<div class="callout-content">
+<p>By the end of this session, your team has created a ready Product
+Backlog as a User Story Map for the first sprint — you have prioritised
+the top-priority stories, written them clearly, with a description and
+acceptance criteria, making them ready for the first Sprint
+Planning.</p>
+<p>In Scrum, this preparation step is known as Backlog Refinement — a
+collaborative activity where the team reviews and clarifies backlog
+items to ensure they’re ready for Sprint Planning. You’ll learn more
+about this ongoing practice in a later chapter, but for now, what you’ve
+done here in <a href="requirements.html#challenge-4-prioritise-user-stories-and-plan-first-releasemvp-for-your-top-priority-persona-10-minutes">Challenge
+4</a> serves as your first refinement session, ensuring the team can
+smoothly conduct Sprint Planning, where effort is estimated, the sprint
+goal is defined, and work for Sprint 1 is selected.</p>
+</div>
+</div>
+</div>
+<div id="callout4" class="callout">
+<div class="callout-square">
+<i class="callout-icon" data-feather="bell"></i>
+</div>
+<span class="callout-header">Callout</span>
+<div class="callout-inner">
+<div class="callout-content">
+<p>During this lesson, you focused on discovering user journeys,
+planning releases, and defining the MVP for the top-priority persona —
+the smallest set of features that delivers real, usable, end-to-end
+value to that key user. Focusing on one user at a time allows you to
+deliver core functionality quickly, test assumptions, and ensure the
+product works fully for that user before expanding to support additional
+users.</p>
+<p>In real-world projects, teams rarely have unlimited time, budget, or
+resources to satisfy every user at once. By concentrating on the
+top-priority persona, you learn how to make strategic decisions under
+constraints, ensuring limited effort delivers the most value and
+insight.</p>
+<p>In the upcoming lessons, you’ll extend value to the additional
+essential personas identified in <a href="#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes">Challenge
+2</a>. This ensures the product evolves into a balanced, ecosystem-ready
+solution that supports all critical users.</p>
+<p>In short, release planning helps you make tough choices about what to
+deliver first, what to deliver next, and what can wait — ensuring the
+product grows in a sustainable and valuable way.</p>
+</div>
+</div>
+</div>
 <div id="keypoints1" class="callout keypoints">
 <div class="callout-square">
 <i class="callout-icon" data-feather="key"></i>
@@ -1216,19 +1475,18 @@ items that will be worked on during this sprint.</p>
 <div class="callout-inner">
 <div class="callout-content">
 <ul>
-<li>The RSE Request document forms the basis for gathering <a href="reference.html#functional-requirements">Functional</a> and <a href="reference.html#non-functional-requirements">Non-Functional</a>
-requirements.</li>
-<li>We can use the MuSCoW strategy to help Stakeholders to prioritise
-the list of requirements.</li>
-<li>Requirements are broken down into <a href="reference.html#user-story">User Stories</a> and <a href="reference.html#task">Tasks</a> which are added to the <a href="reference.html#github-project">GitHub Project</a> as <a href="reference.html#issue-github">Issues</a>.</li>
-<li>The new Issues added to the <a href="reference.html#product-backlog-backlog">Product Backlog</a> must
-to be prioritised, led by the <a href="reference.html#product-owner">Product Owner</a>.</li>
-<li>Issues can be categorised further by using a variety of fields, for
-example the “Labels” field.</li>
-<li>
-<a href="reference.html#epic">Epics</a> are larger bodies of work,
-spanning multiple sprints (possibly multiple projects). A custom “Epic”
-field exists to allow Issues to be assigned to an owning Epic.</li>
+<li>The Product Vision forms the basis for understanding the product’s
+purpose, value, and end users.</li>
+<li>User Story Mapping (USM) breaks down the product vision into User
+Activities, Epics, and User Stories, forming the basis of the Product
+Backlog.</li>
+<li>Epics are large bodies of work that take multiple sprints to
+complete.</li>
+<li>User Stories capture features from the user’s perspective.</li>
+<li>MoSCoW prioritisation and Swimlanes guide backlog organisation and
+MVP planning.</li>
+<li>The Product Owner leads backlog creation with team collaboration to
+plan incremental releases.</li>
 </ul>
 </div>
 </div>
@@ -1237,6 +1495,7 @@ field exists to allow Issues to be assigned to an owning Epic.</li>
 Place links that you need to refer to multiple times across pages here. Delete
 any links that you are not going to use.
  -->
+</div>
 </div>
 </section></section><section id="aio-sprint_planning"><p>Content from <a href="sprint_planning.html">Sprint Planning</a></p>
 <hr>
@@ -2285,8 +2544,8 @@ any links that you are not going to use.
   "url": "https://UoMResearchIT.github.io/agile-training-workshop/instructor/aio.html",
   "identifier": "https://UoMResearchIT.github.io/agile-training-workshop/instructor/aio.html",
   "dateCreated": "2024-01-23",
-  "dateModified": "2025-10-14",
-  "datePublished": "2025-10-14"
+  "dateModified": "2025-10-20",
+  "datePublished": "2025-10-20"
 }
 
   </script><script>
