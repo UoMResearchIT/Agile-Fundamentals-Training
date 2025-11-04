@@ -61,7 +61,7 @@ The main steps in the sprint planning process are:
 1.	Define the Sprint Goal
 2.	Identify candidate backlog items
 3.	Estimate Effort / Story Points
-4.	Create the Sprint Backlog
+4.	Create the Sprint Backlog & Commit for the Next Sprint
    
 We will explore each of these activities in detail below, with hands-on exercises to practice and understand them.
 
@@ -99,7 +99,7 @@ The concept of SMART plays an important role in setting sprint goals. SMART stan
 
 Following SMART ensures that you set attainable goals that provide measurable results and contribute to your larger organizational objectives.
 
-You can see the example for sprint gol below for the Rental Booking product.(**Pic to be add**) #########################
+You can see the example for sprint goal below for the Rental Booking product.(**Pic to be add**) #########################
 
 ### 2.	Identify Candidate Backlog Items
 
@@ -119,7 +119,7 @@ As a team, work with your Product Owner to define a clear Sprint Goal.
 - How will we measure whether the Sprint Goal has been achieved?
 - Is the goal realistic given the sprint duration?
 
-**Next Steps:**
+**Identify Candidate Backlog Items:**
 
 - Review the product backlog and identify the user stories that will contribute to achieving the Sprint Goal.
 - Discuss and agree on a shared Sprint Goal that everyone understands and supports.
@@ -127,7 +127,7 @@ As a team, work with your Product Owner to define a clear Sprint Goal.
 **Further Instructions:**
 
 - Scrum Masters: Ensure that all team members actively participate in the discussion.
-- Make sure the Sprint Goal follows SMART criteria
+- Make sure the Sprint Goal follows SMART criteria described above in section 1.
 
 ::::::::::::::::::::::::::::::::::::
 
@@ -135,7 +135,7 @@ As a team, work with your Product Owner to define a clear Sprint Goal.
    
 Sprint planning requires some level of estimation. The team needs to define what can or cannot be done in the sprint. Estimates are by their very nature forecasts based on the knowledge at hand. They are not, however, magical tools that can find out the truth when there is none to be found. Over time, this helps teams understand how much they can achieve in a period of time and builds consensus and commitment to the solution.
 
-Planning poker is a game used to obtain a consensus on how long each Issue will take to be completed. Each team member has a set of poker cards with a time estimation written on the back (e.g. ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’, or this game can be improvised with other measurements, e.g. T-Shirt sizes: ‘xs’, ‘s’, ‘m’, ‘l’, ‘xl’ or a subset of the numbers can be used to simplify and/or speed up the process).
+Planning poker is a game used to obtain a consensus on how long each User Story will take to be completed. Each team member has a set of poker cards with a time estimation written on the back (e.g. ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’, or this game can be improvised with other measurements, e.g. T-Shirt sizes: ‘xs’, ‘s’, ‘m’, ‘l’, ‘xl’ or a subset of the numbers can be used to simplify and/or speed up the process).
 
 ![A Typical set of Planning Poker cards](fig/poker.jpg){alt='Planning Poker cards.'}
 
@@ -144,7 +144,7 @@ To play Planning Poker, the following steps are repeated for each priority Issue
 1.	Each player estimates the relative time that the User Story will take and plays the respective card face-down, so nobody can see.
 2.	When every player has played a card, they are all turned over simultaneously and the answers compared. Team members are invited to explain why they chose their estimates, particularly those with very different answers to the rest of the team.
 3.	Steps 1 and 2 are repeated until a consensus is reached amongst the whole team.
-4.	The agreed time estimate (in days or story points) is added to the Issue under the “Story Point Estimate” field. If it is likely that a consensus is not going to be reached after a few rounds, then the Issue can be shelved as the uncertainty around it is just too high for it to be planned at that time. It is likely that a secondary task will need to be generated on the backlog to explore options that may bring greater clarity to the estimate.
+4.	The agreed time estimate (in days or story points) is added to the User Story. If it is likely that a consensus is not going to be reached after a few rounds, then the User Story can be shelved as the uncertainty around it is just too high for it to be planned at that time. It is likely that a secondary task will need to be generated on the product backlog to explore options that may bring greater clarity to the estimate.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
@@ -171,11 +171,11 @@ Follow the steps of the Planning Poker game outlined above (1–4).
 
 ## Challenge 4: Validate Sprint Goal & Sprint Scope (5 minutes)
 
-As a team, review the Sprint Goal and the selected backlog items in light of your effort estimates.
+As a team, review the Sprint Goal and the identified backlog items against the Sprint Goal in light of your effort estimates.
 
 **Decide:**
 
-- Based on your estimates, can all the identified tasks realistically be completed within the sprint duration?
+- Based on your estimates, can all the identified items/User Stories realistically be completed within the sprint duration?
 - If the sprint seems overloaded, discuss and negotiate with the Product Owner to:
   - Remove or defer some backlog items
   - Adjust the Sprint Goal if necessary
@@ -188,7 +188,7 @@ As a team, review the Sprint Goal and the selected backlog items in light of you
 ::::::::::::::::::::::::::::::::::::
 
 
-### 4.	Create Sprint Backlog
+### 4.	Create Sprint Backlog & Commit for the Next Sprint
 
 The Sprint Backlog is the set of user stories that the team commits to completing in the upcoming sprint. It is derived from the Sprint Goal and includes:
 
@@ -204,13 +204,13 @@ Recap from the introductory presentation you see kanban style sprint backlog sho
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 5: Create the Sprint Backlog (5 minutes)
+## Challenge 5: Create the Sprint Backlog & Commit for the Next Sprint (5 minutes)
 
 Now that the Sprint Goal is validated and effort estimates are known, it’s time to create your Kanban-style Sprint Backlog.
 
-1.	On a whiteboard or Flip chart (physical or digital), create three columns: To Do → In Progress → Done.
+1.	On a whiteboard or Flip chart (physical or digital), create four columns: _To Do, In Progress, Blocked, Done_.
 2.	Move all user stories and tasks that were validated against the Sprint Goal into the To Do column.
-3.	As the sprint progresses, team members will move tasks from To Do → In Progress → Done.
+3.	As the sprint progresses, team members will move tasks from _To Do → In Progress → Done_ or _Blocked_ if required.
    
 **Further Instructions:**
 
