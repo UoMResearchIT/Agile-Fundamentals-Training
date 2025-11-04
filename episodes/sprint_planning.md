@@ -216,6 +216,7 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
 
 - Scrum Masters: Ensure all team members agree on the items in the Sprint Backlog and understand each story.
 
+::::::::::::::::::::::::::::::::::::
 
 
 ![The Sprint Backlog](./fig/sprint_backlog.png){alt='Sprint Backlog visualisation from slides'}
