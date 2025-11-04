@@ -197,7 +197,10 @@ The Sprint Backlog is the set of user stories that the team commits to completin
 
 The sprint backlog is not static it is a plan that reflects the team’s current understanding of what can realistically be accomplished during the sprint. The process so far defining the Sprint Goal, selecting candidate backlog items, estimating effort, and validating scope has laid the foundation for creating a realistic, actionable sprint backlog.
 
-Recap from the introductory presentation we see kanban style sprint backlog shown below (**Pic to be add**) #########################
+Recap from the introductory presentation you see kanban style sprint backlog shown below:
+
+![The Sprint Backlog Kanban Board](./fig/sprint_backlog_kanban.png){alt='Kanban Style Sprint Backlog visualisation from slides'}
+
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
@@ -214,8 +217,6 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
 - Scrum Masters: Ensure all team members agree on the items in the Sprint Backlog and understand each story.
 
 
-
-(**Pic to be updated**) #########################
 
 ![The Sprint Backlog](./fig/sprint_backlog.png){alt='Sprint Backlog visualisation from slides'}
 
