@@ -75,7 +75,7 @@ We will explore each of these activities in detail below, with hands-on exercise
 
 
 
-### 1.	Define the Sprint Goal
+### 3.2.1.	Define the Sprint Goal
 
 During sprint planning, teams can easily get stuck discussing small details—like which task to do first, who should do it, and how long it will take.
 That’s where the sprint goal helps.
@@ -101,7 +101,7 @@ Following SMART ensures that you set attainable goals that provide measurable re
 
 You can see the example for sprint goal below for the Rental Booking product.(**Pic to be add**) #########################
 
-### 2.	Identify Candidate Backlog Items
+### 3.2.2.	Identify Candidate Backlog Items
 
 Once the goal is clear, the next step is to identify the work/user stories that will help reach it. The Product Owner presents the high-priority items from the product backlog,
 and the team discusses which ones best support the sprint goal. (**Pic to be add**) #########################
@@ -131,7 +131,7 @@ As a team, work with your Product Owner to define a clear Sprint Goal.
 
 ::::::::::::::::::::::::::::::::::::
 
-### 3.	Estimate Effort / Story Points
+### 3.2.3.	Estimate Effort / Story Points
    
 Sprint planning requires some level of estimation. The team needs to define what can or cannot be done in the sprint. Estimates are by their very nature forecasts based on the knowledge at hand. They are not, however, magical tools that can find out the truth when there is none to be found. Over time, this helps teams understand how much they can achieve in a period of time and builds consensus and commitment to the solution.
 
@@ -188,7 +188,7 @@ As a team, review the Sprint Goal and the identified backlog items against the S
 ::::::::::::::::::::::::::::::::::::
 
 
-### 4.	Create Sprint Backlog & Commit for the Next Sprint
+### 3.2.4. Create Sprint Backlog & Commit for the Next Sprint
 
 The Sprint Backlog is the set of user stories that the team commits to completing in the upcoming sprint. It is derived from the Sprint Goal and includes:
 
