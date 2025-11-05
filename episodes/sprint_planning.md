@@ -8,17 +8,22 @@ exercises: 0
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
-- How do we conduct Sprint Planning meetings?
+- How to conduct Sprint Planning meetings?
 - How is the Sprint Backlog created?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Learn how a new Sprint is created, using [GitHub Projects](..learners/reference.md#github-project)
-- Decompose Stories and [Epics](../learners/reference.md#epic) into Tasks and Sub-Tasks
-- Use Planning Poker to estimate the size of tasks
-- Learn to estimate how much work can be done in a sprint, as a team
+By the end of this chapter, you will be able to:
+
+- Understand the purpose and structure of a Sprint Planning meeting in Scrum.
+- Define a clear and achievable Sprint Goal using the SMART criteria.
+- Identify candidate backlog items that align with the Sprint Goal.
+- Estimate effort or complexity for each user story using Planning Poker or T-Shirt sizing.
+- Validate the Sprint Goal and sprint scope based on effort estimates.
+- Create a Sprint Backlog and commit to the sprint, including tasks and priorities.
+- Collaborate effectively as a Scrum Team to plan and commit to a realistic sprint.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
