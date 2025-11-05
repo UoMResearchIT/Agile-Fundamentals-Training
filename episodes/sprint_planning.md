@@ -26,16 +26,15 @@ exercises: 0
 
 ## 3.1. Introduction
 
-So far, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#1defining-the-product) to defining and organising stakeholder needs through the Product Backlog. You worked with the Product Owner (PO) to translate these insights into clear, prioritised User Stories. Through Backlog Refinement, you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
+So far, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#1defining-the-product) phase to defining and organising stakeholder needs through the Product Backlog. You worked with the Product Owner (PO) to translate these insights into clear, prioritised User Stories. Through Backlog Refinement, you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
 
 Now, it’s time to move forward. In this next chapter, you’ll learn how to take that refined Product Backlog and plan your Sprint. In Scrum, a sprint is a short, time-boxed period during which the Scrum Team works to complete a set of product backlog items. Sprints typically last two to four weeks. 
-
 
 Sprint planning is a Scrum event held at the beginning of a sprint to set expectations for upcoming work. The team collaborates to define sprint goals, determine what work can be accomplished within the sprint, and outline the steps for completing the necessary tasks. 
 
 The key participants of the Sprint planning meetings are product owner , the development team and Scrum Master. 
 
-- The product owner defines the sprint goal (we will cover in detail in section below) based on the value that they seek and what backlog items contribute to that goal.
+- The product owner defines the sprint goal (we will cover it in detail in the [section below](../episodes/sprint_planning.md#321define-the-sprint-goal)) based on the value that they seek and what backlog items contribute to that goal.
 - The development team needs to understand how they can or can't deliver that goal.
 - The Scrum Master chairs the meeting, and is responsible for making sure the meeting happens the timebox is understood.
 
