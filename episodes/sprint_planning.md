@@ -52,7 +52,7 @@ So far, you have refreshed the concepts from the introductory presentation, incl
 Here is a reminder of the slide that visualises the [Sprint Planning](../learners/reference.md#sprint-planning) meeting. 
 ![The Sprint Planning meeting](./fig/sprint_planning_from_slide.png){alt='Sprint Planning visualisation from slides'}
 
-## 3.2. Sprint Planning Process:
+## 3.2. Sprint Planning Process
 
 In this section, we will take a closer look at the Sprint Planning Process—how a Scrum team collaborates to plan a sprint, define what work will be done, and determine how it will be accomplished.
 
