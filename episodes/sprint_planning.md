@@ -26,7 +26,7 @@ exercises: 0
 
 ## 3.1. Introduction
 
-So far, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#1defining-the-product) phase to defining and organising stakeholder needs through the Product Backlog. You worked with the Product Owner (P.O.) to translate these insights into clear, prioritised User Stories. Through Backlog Refinement, you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
+To recap from previous Chapters, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#1defining-the-product) phase to defining and organising stakeholder needs through the Product Backlog. You worked with the Product Owner (P.O.) to translate these insights into clear, prioritised User Stories. Through [Backlog Refinement](../episodes/backlog_refinement.md), you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
 
 Now, it’s time to move forward. In this next chapter, you’ll learn how to take that refined Product Backlog and plan your Sprint. In Scrum, a sprint is a short, time-boxed period during which the Scrum Team works to complete a set of product backlog items. Sprints typically last two to four weeks. 
 
