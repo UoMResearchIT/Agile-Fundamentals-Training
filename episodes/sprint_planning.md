@@ -65,6 +65,7 @@ The main steps in the sprint planning process are:
 We will explore each of these activities in detail below, with hands-on exercises to practice and understand them. You will also see examples using the same Rental Booking product featured in [Chapter 1]((../episodes/requirements.md#1defining-the-product)) for demonstration purposes.
 
 ::::::::::::::::::::::::::::::::::::: callout
+
 **It is worth noting that:**
 
 - Steps 2, 3, and 4 in the Sprint Planning Process are iterative: after estimating effort, the team may need to adjust which backlog items are included.
