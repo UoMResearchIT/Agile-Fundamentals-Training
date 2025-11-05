@@ -62,7 +62,7 @@ The main steps in the sprint planning process are:
 3.	Estimate Effort / Story Points
 4.	Create the Sprint Backlog & Commit for the Next Sprint
    
-We will explore each of these activities in detail below, with hands-on exercises to practice and understand them. You will also see examples using the same Rental Booking product featured in [Chapter 1]((../episodes/requirements.md#1defining-the-product)) for demonstration purposes.
+We will explore each of these activities in detail below, with hands-on exercises to practice and understand them. You will also see examples using the same "Rental Booking" product featured in [Chapter 1]((../episodes/requirements.md#1defining-the-product)) for demonstration purposes.
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -100,13 +100,15 @@ The concept of SMART plays an important role in setting sprint goals. SMART stan
 
 Following SMART ensures that you set attainable goals that provide measurable results and contribute to your larger organizational objectives.
 
-**You can see examples of sprint goals for the Rental Booking product in image below:**
+**You can see examples of sprint goals for the "Rental Booking" product in image below:**
 
 ![Examples of Sprint Goals for Rental Booking product](./fig/USM-Just-Sprint-Goals.png){alt='Examples of Sprint Goals for Rental Booking product'}
 
 ### 3.2.2.	Identify Candidate Backlog Items
 
-Once the Sprint Goal is clear, the next step is to identify the user stories that will help achieve it. The P.O. presents the high-priority items from the product backlog, and the team discusses which ones best support the Sprint Goal. Examples of candidate backlog items for the Sprint Goals defined for the Rental Booking product are shown in the image below:
+Once the Sprint Goal is clear, the next step is to identify the user stories that will help achieve it. The P.O. presents the high-priority items from the product backlog, and the team discusses which ones best support the Sprint Goal. 
+
+**Examples of candidate backlog items for the Sprint Goals defined for the "Rental Booking" product are shown in the image below:**
 
 ![Candidate Backlog Items Supporting Rental Booking Sprint Goals](./fig/USM-Sprint-Goal-Identified-UserStories.png){alt='Candidate Backlog Items Supporting Rental Booking Sprint Goals'}
 
