@@ -1,6 +1,6 @@
 ---
 title: "Sprint Planning"
-teaching: 20
+teaching: 30
 exercises: 0
 ---
 
@@ -150,7 +150,7 @@ To play Planning Poker, the following steps are repeated for each priority Issue
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 3: Estimating Effort / Story Points (10 minutes)
+## Challenge 2: Estimating Effort / Story Points (10 minutes)
 
 As a team, estimate the effort required for the selected user stories in your sprint backlog.
 
@@ -171,7 +171,7 @@ Follow the steps of the Planning Poker game outlined above (1–4).
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 4: Validate Sprint Goal & Sprint Scope (5 minutes)
+## Challenge 3: Validate Sprint Goal & Sprint Scope (5 minutes)
 
 As a team, review the Sprint Goal and the identified backlog items against the Sprint Goal in light of your effort estimates.
 
@@ -206,7 +206,7 @@ Recap from the introductory presentation you see kanban style sprint backlog sho
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 5: Create the Sprint Backlog & Commit for the Next Sprint (5 minutes)
+## Challenge 4: Create the Sprint Backlog & Commit for the Next Sprint (5 minutes)
 
 Now that the Sprint Goal is validated and effort estimates are known, it’s time to create your Kanban-style Sprint Backlog.
 
