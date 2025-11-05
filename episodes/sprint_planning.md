@@ -26,16 +26,16 @@ exercises: 0
 
 ## 3.1. Introduction
 
-So far, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#1defining-the-product) phase to defining and organising stakeholder needs through the Product Backlog. You worked with the Product Owner (PO) to translate these insights into clear, prioritised User Stories. Through Backlog Refinement, you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
+So far, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#1defining-the-product) phase to defining and organising stakeholder needs through the Product Backlog. You worked with the Product Owner (P.O.) to translate these insights into clear, prioritised User Stories. Through Backlog Refinement, you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
 
 Now, it’s time to move forward. In this next chapter, you’ll learn how to take that refined Product Backlog and plan your Sprint. In Scrum, a sprint is a short, time-boxed period during which the Scrum Team works to complete a set of product backlog items. Sprints typically last two to four weeks. 
 
 Sprint planning is a Scrum event held at the beginning of a sprint to set expectations for upcoming work. The team collaborates to define sprint goals, determine what work can be accomplished within the sprint, and outline the steps for completing the necessary tasks. 
 
-The key participants of the Sprint planning meetings are product owner , the development team and Scrum Master. 
+The key participants of the Sprint planning meetings are P.O., the Development Team and Scrum Master. 
 
-- The product owner defines the sprint goal (we will cover it in detail in the [section below](../episodes/sprint_planning.md#321define-the-sprint-goal)) based on the value that they seek and what backlog items contribute to that goal.
-- The development team needs to understand how they can or can't deliver that goal.
+- The P.O. defines the sprint goal (we will cover it in detail in the [section below](../episodes/sprint_planning.md#321define-the-sprint-goal)) based on the value that they seek and what backlog items contribute to that goal.
+- The Development Team needs to understand how they can or can't deliver that goal.
 - The Scrum Master chairs the meeting, and is responsible for making sure the meeting happens the timebox is understood.
 
 Sprint planning should be constrained no more than two hours for each week of the sprint. So, for example, the sprint planning meeting for a two-week sprint would be no longer than four hours.
@@ -53,7 +53,7 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 ## 3.2. Sprint Planning Process
 
-In this section, we will take a closer look at the Sprint Planning Process—how a Scrum team collaborates to plan a sprint, define what work will be done, and determine how it will be accomplished.
+In this section, we will take a closer look at the Sprint Planning Process, how a Scrum team collaborates to plan a sprint, define what work will be done, and determine how it will be accomplished.
 
 The main steps in the sprint planning process are:
 
@@ -62,12 +62,13 @@ The main steps in the sprint planning process are:
 3.	Estimate Effort / Story Points
 4.	Create the Sprint Backlog & Commit for the Next Sprint
    
-We will explore each of these activities in detail below, with hands-on exercises to practice and understand them.
+We will explore each of these activities in detail below, with hands-on exercises to practice and understand them. You will also see examples using the same Rental Booking product featured in [Chapter 1]((../episodes/requirements.md#1defining-the-product)) for demonstration purposes.
 
 ::::::::::::::::::::::::::::::::::::: callout
+**It is worth noting that:**
 
-- Steps 2, 3, and 4 are iterative: after estimating effort, the team may need to adjust which backlog items are included.
-- Sometimes iteration may loop back to Step 1 if major adjustments affect what can realistically be achieved.
+- Steps 2, 3, and 4 in the Sprint Planning Process are iterative: after estimating effort, the team may need to adjust which backlog items are included.
+- Sometimes iteration may loop back to Step 1 (Define the Sprint Goal) if major adjustments affect what can realistically be achieved.
 - The Sprint Goal is not fixed; it should be validated and updated if necessary before the sprint begins.
 
 ::::::::::::::::::::::::::::::::::::: 
@@ -81,7 +82,7 @@ That’s where the sprint goal helps.
 
 A sprint goal explains the purpose of the sprint. It gives the team a shared objective and reminds everyone why the sprint is worth doing.
 
-As in this course, our focus is on designing a Minimum Viable Product (MVP) or first release. Remember:
+As in this course, your goal has been to work toward a Minimum Viable Product (MVP) or first release. Remember that:
 
 - You don’t have to finish all the MVP user stories in one sprint.
 - A release can include multiple sprints, depending on how much work is needed.
@@ -98,19 +99,19 @@ The concept of SMART plays an important role in setting sprint goals. SMART stan
 
 Following SMART ensures that you set attainable goals that provide measurable results and contribute to your larger organizational objectives.
 
-You can see examples of sprint goals for the Rental Booking product in image below:
+**You can see examples of sprint goals for the Rental Booking product in image below:**
 
 ![Examples of Sprint Goals for Rental Booking product](./fig/USM-Just-Sprint-Goals.png){alt='Examples of Sprint Goals for Rental Booking product'}
 
 ### 3.2.2.	Identify Candidate Backlog Items
 
-Once the Sprint Goal is clear, the next step is to identify the user stories that will help achieve it. The Product Owner presents the high-priority items from the product backlog, and the team discusses which ones best support the Sprint Goal. Examples of candidate backlog items for the Sprint Goals defined for the Rental Booking product are shown in the image below:
+Once the Sprint Goal is clear, the next step is to identify the user stories that will help achieve it. The P.O. presents the high-priority items from the product backlog, and the team discusses which ones best support the Sprint Goal. Examples of candidate backlog items for the Sprint Goals defined for the Rental Booking product are shown in the image below:
 
 ![Candidate Backlog Items Supporting Rental Booking Sprint Goals](./fig/USM-Sprint-Goal-Identified-UserStories.png){alt='Candidate Backlog Items Supporting Rental Booking Sprint Goals'}
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1: Define the Sprint Goal (7 minutes)
+## Challenge 1: Define the Sprint Goal & Identify Candidate Backlog Items (7 minutes)
 
 As a team, work with your Product Owner to define a clear Sprint Goal.
 
@@ -136,7 +137,9 @@ As a team, work with your Product Owner to define a clear Sprint Goal.
    
 Sprint planning requires some level of estimation. The team needs to define what can or cannot be done in the sprint. Estimates are by their very nature forecasts based on the knowledge at hand. They are not, however, magical tools that can find out the truth when there is none to be found. Over time, this helps teams understand how much they can achieve in a period of time and builds consensus and commitment to the solution.
 
-Planning poker is a game used to obtain a consensus on how long each User Story will take to be completed. Each team member has a set of poker cards with a time estimation written on the back (e.g. ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’, or this game can be improvised with other measurements, e.g. T-Shirt sizes: ‘xs’, ‘s’, ‘m’, ‘l’, ‘xl’ or a subset of the numbers can be used to simplify and/or speed up the process).
+Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less time, while larger numbers (e.g., 20 or 50) indicate that the story will take more time.
+
+This game can also be improvised using other measurements, such as T-Shirt sizes: ‘XS’, ‘S’, ‘M’, ‘L’, ‘XL’. A subset of numbers can also be used to simplify or speed up the estimation process.
 
 ![A Typical set of Planning Poker cards](fig/poker.jpg){alt='Planning Poker cards.'}
 
@@ -151,7 +154,7 @@ To play Planning Poker, the following steps are repeated for each priority Issue
 
 ## Challenge 2: Estimating Effort / Story Points (10 minutes)
 
-As a team, estimate the effort required for the selected user stories in your sprint backlog.
+As a team, estimate the effort required for the selected candidate user stories in relation to your Sprint Goal from [Challenge 1](../episodes/sprint_planning.md#challenge-1-define-the-sprint-goal-7-minutes) above.
 
 **Decide**
 
@@ -177,7 +180,7 @@ As a team, review the Sprint Goal and the identified backlog items against the S
 **Decide:**
 
 - Based on your estimates, can all the identified items/User Stories realistically be completed within the sprint duration?
-- If the sprint seems overloaded, discuss and negotiate with the Product Owner to:
+- If the sprint seems overloaded, discuss and negotiate with the P.O. to:
   - Remove or defer some backlog items
   - Adjust the Sprint Goal if necessary
 
