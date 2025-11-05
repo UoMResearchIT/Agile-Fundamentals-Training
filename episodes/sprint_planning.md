@@ -99,13 +99,15 @@ The concept of SMART plays an important role in setting sprint goals. SMART stan
 
 Following SMART ensures that you set attainable goals that provide measurable results and contribute to your larger organizational objectives.
 
-You can see the example for sprint goal below for the Rental Booking product.(**Pic to be add**) #########################
+You can see examples of sprint goals for the Rental Booking product in image below:
+
+![Examples of Sprint Goals for Rental Booking product](./fig/USM-Just-Sprint-Goals.png){alt='Examples of Sprint Goals for Rental Booking product'}
 
 ### 3.2.2.	Identify Candidate Backlog Items
 
-Once the goal is clear, the next step is to identify the work/user stories that will help reach it. The Product Owner presents the high-priority items from the product backlog,
-and the team discusses which ones best support the sprint goal. (**Pic to be add**) #########################
+Once the Sprint Goal is clear, the next step is to identify the user stories that will help achieve it. The Product Owner presents the high-priority items from the product backlog, and the team discusses which ones best support the Sprint Goal. Examples of candidate backlog items for the Sprint Goals defined for the Rental Booking product are shown in the image below:
 
+![Candidate Backlog Items Supporting Rental Booking Sprint Goals](./fig/USM-Sprint-Goal-Identified-UserStories.png){alt='Candidate Backlog Items Supporting Rental Booking Sprint Goals'}
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
