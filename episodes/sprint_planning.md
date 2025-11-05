@@ -87,7 +87,7 @@ As in this course, your goal has been to work toward a Minimum Viable Product (M
 - You don’t have to finish all the MVP user stories in one sprint.
 - A release can include multiple sprints, depending on how much work is needed.
 
-Creating the sprint goal is the Product Owner’s responsibility, but it should be done together with the whole Scrum Team, including the Development Team, Scrum Master, and Product Owner.
+Creating the sprint goal is the P.O.’s responsibility, but it should be done together with the whole Scrum Team, including the Development Team, Scrum Master, and Product Owner.
 
 The concept of SMART plays an important role in setting sprint goals. SMART stands for
 
@@ -113,7 +113,7 @@ Once the Sprint Goal is clear, the next step is to identify the user stories tha
 
 ## Challenge 1: Define the Sprint Goal & Identify Candidate Backlog Items (7 minutes)
 
-As a team, work with your Product Owner to define a clear Sprint Goal.
+As a team, work with your P.O. to define a clear Sprint Goal.
 
 **Decide:**
 
