@@ -155,7 +155,7 @@ To play Planning Poker, the following steps are repeated for each priority Issue
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Estimating Effort / Story Points (10 minutes)
+## Challenge 2: Estimate Effort / Story Points (10 minutes)
 
 As a team, estimate the effort required for the selected candidate user stories in relation to your Sprint Goal from [Challenge 1](../episodes/sprint_planning.md#challenge-1-define-the-sprint-goal-7-minutes) above.
 
