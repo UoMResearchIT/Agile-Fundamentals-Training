@@ -173,8 +173,8 @@ Follow the steps of the Planning Poker game outlined above (1–4).
 
 **Further Instructions:**
 
-•	If a consensus cannot be reached after a few rounds, set the story aside and create a secondary task to clarify it later.
-•	Scrum Masters: Ensure all team members participate and explain their reasoning.
+- If a consensus cannot be reached after a few rounds, set the story aside and create a secondary task to clarify it later.
+- Scrum Masters: Ensure all team members participate and explain their reasoning.
 
 ::::::::::::::::::::::::::::::::::::
 
