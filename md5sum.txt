@@ -13,5 +13,5 @@
 "instructors/instructor-notes.md" "cae72b6712578d74a49fea7513099f8c" "site/built/instructor-notes.md" "2025-07-28"
 "learners/setup.md" "097c330ee6d734de074c7c3ca49c7a40" "site/built/setup.md" "2025-08-23"
 "learners/handbook.md" "22266339f5c0b3aad658083d5cfeacd2" "site/built/handbook.md" "2025-08-23"
-"learners/reference.md" "39cdadec2afbba4f72b1bd3dc51e0149" "site/built/reference.md" "2025-11-07"
+"learners/reference.md" "8f6737f2a54877cff9fd156e2b9ef345" "site/built/reference.md" "2025-11-07"
 "profiles/learner-profiles.md" "3243196b48c0afb36c754986e758267e" "site/built/learner-profiles.md" "2025-07-28"
