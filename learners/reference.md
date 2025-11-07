@@ -3,7 +3,7 @@ title: "Learner Reference"
 ---
 
 ## Glossary
-This glossary defines the key terms used in the handbook and also throughout this course.
+This glossary defines the key terms used throughout this course. These definitions come from primary sources including the [Scrum Guide](https://scrumguides.org/), [Scrum@Scale Guide](https://www.scrumatscale.com/scrum-at-scale-guide/), associated [essence cards](https://www.scruminc.com/this-book-captures-the-essence-of-scrum/), the [Scrum Patterns Community](https://sites.google.com/a/scrumplop.org/published-patterns/home), and [Scrum Inc. thought leadership](https://www.scruminc.com/scrum-blog/).
 
 # A
 
