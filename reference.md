@@ -37,14 +37,6 @@ A pattern for allowing emergent work or interrupts to be brought into the Sprint
 
 # C
 
-## Chief Product Owner (CPO)
-A role in Scrum@Scale. Coordinates priorities with the Product Owner Team. Together they align backlog priorities with stakeholder and customer needs. The CPO may be an individual team Product Owner who functions in this role also, or they may be a person specifically dedicated to it.
-
-## Common Sprint
-Used in Scrum@Scale, a time-box of one month or less during which a “Done”, usable and potentially shippable Shared Increment is created. This is a shared time-box that synchronizes all the teams in a Scrum of Scrums. A new Sprint starts immediately after the conclusion of the previous Sprint.
-
-## Common Sprint Goal
-Used in Scrum@Scale, an objective set for the Scrum of Scrums that can be met through the implementation of the Shared Product Backlog. It provides guidance on why the Shared Increment is being built and helps the teams to align and collaborate. A Common Sprint Goal may take more than one Sprint to achieve.
 
 ## Cross-Functional Team
 A team with all the competencies needed to accomplish work they are given without outside help. Cross-functional teams are proven to be more flexible, creative, and productive than teams that specialize in only one of the competencies needed to get the work done.
@@ -82,23 +74,9 @@ Also known simply as the Team, it is comprised of people who work on Sprint Back
 ## Empiricism
 A foundation of Scrum. The belief that knowledge comes from experience and making decisions based on what is known. Scrum employs an iterative, incremental approach to optimize predictability and control risk. Three pillars uphold every implementation of empirical process control: transparency, inspection, and adaptation.
 
-## Enterprise Backlog
-Used in Scrum@Scale, a shared backlog that feeds an enterprise, creates clear priorities across the teams and avoids the duplication of work. The items in the Enterprise Backlog are known as Enterprise Backlog Items. They are typically large in size and broad in scope affecting many, if not all, the teams in the enterprise.
-
-## Enterprise Backlog Item
-Used in Scrum@Scale, an item of significant value to the enterprise that will typically involve many teams, cross many products, and take many sprints (for example a new initiative, business capability, product line or service).
-
-## Enterprise Goal
-Used in Scrum@Scale, an objective set for an Enterprise that can be met through the implementation of the Enterprise Backlog. It provides guidance on what the enterprise is trying to achieve next, focuses the work of the Executive MetaScrum Team, and helps the teams to align and collaborate.
-
 ## Estimation
 The act of predicting how much effort will be needed to complete work on a Product Backlog Item. Without it, Product Owners and Scrum Masters will struggle with securing a release date and showing velocity improvement. There are many methods. Most commonly occurs during Product Backlog Refinement.
 
-## Executive Action Team (EAT)
-Used in Scrum@Scale, the EAT is the final stop for impediments that cannot be removed by the Scrum of Scrums. It must be comprised of individuals who are empowered, politically, and financially, to remove them. They are also responsible for the quality of Scrum in the organization and the Transformation Backlog.
-
-## Executive MetaScrum (EMS)
-Used in Scrum@Scale, the MetaScrum for the entire organization. It owns the organizational vision and sets the strategic priorities for the whole company, aligning all the teams around common goals.
 
 # F
 
@@ -112,9 +90,6 @@ One of the five Scrum Values. Everyone focuses on the work of the Sprint and the
 
 ## Impediment
 Anything that slows the Team down or prevents them from completing work. The key is to identify and remove impediments as quickly and systematically as possible. The Scrum Master helps the team remove impediments and is accountable for surfacing impediments the team can’t remove on their own.
-
-## Improvement Backlog
-Used in Scrum@Scale, an ordered list of everything to be done to improve the way of working, including the removal of everything known to be hindering or blocking the work of a Scrum of Scrums. Drives continuous improvement.
 
 ## Improvement Backlog Item
 Individual backlog items of impediments that are hindering or blocking the work of a Scrum of Scrums and their associated Scrum Teams. These Backlog Items can also address opportunities and drive change.
@@ -171,9 +146,6 @@ A change to be made to the product in a future release (for example a feature, f
 ## Product Backlog Refinement
 A whole team activity led by the Product Owner. The on-going process of adding detail, estimates, and order to the items in the Product Backlog. Not an official Scrum Event, but a highly recommended practice. Usually consumes no more than 10% of the capacity of the Team.
 
-## Product Envisioning
-Used in Scrum@Scale, the on-going process of aligning a Scrum of Scrums along a shared path forward whilst responding to rapidly changing market conditions. A Product Owner Team activity led by the Chief Product Owner.
-
 ## Product Feedback
 Stakeholder input that is analyzed to inform the next iteration, and path of a product or service. Goals of the feedback are to:
 - Validate & Understand how customers interact with the product  
@@ -216,20 +188,12 @@ Scrum is a lightweight framework that helps people, teams, and organizations gen
 ## Scrum Artifacts
 There are three artifacts in Scrum: Product Backlog, Sprint Backlog, and Increment. Each artifact contains a commitment to enhancing transparency, focus, and understanding how to measure progress. The commitments for each artifact are: Product Goal for the Product Backlog, Sprint Goal for the Sprint Backlog, and Definition of Done for the Increment.
 
-## Scrum@Scale
-A framework in which a network of teams operating consistently with the Scrum Guide can address complex adaptive problems, while creatively delivering products of the highest possible value. These “products” may be physical, digital, complex integrated systems, processes, services, etc.
-
-## Scrum of Scrums Team
-Used in Scrum@Scale, a set of Scrum Teams that need to deliver a product (or integrated set of products). Act as a ‘release team’ and must have all the skills to deliver a fully integrated potentially shippable product increment at the end of every Sprint. Operate under a Chief Product Owner and Scrum of Scrums Master.
-
 ## Sprint Board
 A tool that makes visible a Scrum Team’s Sprint Backlog and progress during a Sprint. Can take many forms ranging from a digital tool to a three-column board labeled ‘Do’, ‘Doing’, ‘Done’. The board is updated by the Team and shows all items that need to be completed, are in progress, or are finished in the Sprint.
 
 ## Scrum Master
 The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide by helping everyone understand Scrum theory and practice, both within the Scrum Team and the organization. They are accountable for the Scrum Team’s effectiveness by enabling the Scrum Team to improve its practices within the Scrum framework. Scrum Masters are true leaders who serve the Scrum Team and the broader organization.
 
-## Scrum of Scrums Master
-Used in Scrum@Scale, the Scrum of Scrums Master is responsible for ensuring that Scrum@Scale is understood and enacted within a team of teams. They also help facilitate scaled events, coach the Scrum of Scrum Team on the proper use of Scrum@Scale, and remove impediments.
 
 ## Scrum Pillars
 Scrum is founded on empirical process control theory, or empiricism. Three pillars uphold every implementation of empirical process control:
@@ -244,17 +208,6 @@ The fundamental unit of Scrum is a small team of people, a Scrum Team. A Scrum T
 ## Scrum Values
 There are five Scrum Values: commitment, courage, focus, openness, and respect. When these values are embodied and lived by the Scrum Team, the Scrum pillars of transparency, inspection, and adaptation come to life and build trust for everyone.
 
-## Shared Definition of Done
-Used in Scrum@Scale, a uniform “Definition of Done” that applies to everything produced by the teams in the Scrum of Scrums. It complements and aligns any more specific Definitions of Done used by the teams. All teams working on the same Product or System should share the same Definition of Done.
-
-## Shared Product Backlog
-Used in Scrum@Scale, a shared backlog that feeds a network of teams working on the same Product or Product Family. It creates clear priorities across the teams and avoids duplication of work. Comprised of Shared Product Backlog Items which are typically larger than those held in the teams’ backlogs.
-
-## Shared Product Backlog Item
-Used in Scrum@Scale, an item of significant value to be delivered by a Scrum of Scrums (for example a new capability, feature, or service). Typically a larger, more complex backlog item than those found in individual teams’ backlogs.
-
-## Shared Increment
-Used in Scrum@Scale, the sum of all the Increments completed by the teams in a Scrum of Scrums during a Sprint and the value of the Increments of all previous Sprints. The Shared Increment must be “Done” and integrate all the work done by all the teams and meet the Shared Definition of Done.
 
 ## Sprint
 One of the five Scrum Events. It is a short, consistent cycle no longer than four weeks. The goal is to have an iteration short enough to keep the team focused but long enough to deliver a meaningful increment of work. All other Scrum Events take place during a Sprint. Once a Sprint is finished, the next begins.
