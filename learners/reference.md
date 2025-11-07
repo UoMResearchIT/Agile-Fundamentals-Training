@@ -5,147 +5,303 @@ title: "Learner Reference"
 ## Glossary
 This glossary defines the key terms used in the handbook and also throughout this course.
 
-### Agile Methodology
-A methodology for project / product management built on a set of values:    
-- Individuals and interactions over processes and tools.    
-- Working software over comprehensive documentation.    
-- Customer collaboration over contract negotiation.    
-- Responding to change over following a plan.    
-Two implementations of the agile manifesto are [Scrum](#scrum) (the most popular) and [Extreme Programming (XP)](#extreme-programming-xp).
+# A
 
-### Backlog Refinement
-Also known as backlog grooming or backlog enhancement, this is a regular session where backlog items are discussed, reviewed, and prioritised by product managers, [Product Owners](#product-owner), and the rest of the team. it generally consists of:    
-- Deciding which user stories to pursue in the next sprint.    
-- Pruning the backlog of stories that aren't relevant to the team's current objectives.    
-- Adding stories based on current or changing customer needs.    
-- Estimating timelines and deliverables.    
-- Dividing user stories that are too large to tackle into smaller tasks.    
+## Adaptation
+One of the three Scrum Pillars. If an inspector determines that one or more aspects of a product or process deviate outside acceptable limits and that the resulting product will be unacceptable, the process or the work being done must be adjusted.
 
-### Definition of Done
-Typically the definition of done defines a set of criteria, agreed by the whole team, for when an [Increment](#increment) is complete. However, it can also be used to define a set of criteria for when individual [Issues](#issue-github) are regarded as complete.
+- Sprint Planning
+- Daily Scrum
+- Sprint Review
+- Sprint Retrospective
 
-### Developer
-A member of the team responsible for completing [Issues](#issue-github). This is typically a software engineer in our context.
+## Acceptance Criteria
+Details just what needs to be done for the Product Backlog Item to be considered complete. This helps teams estimate, test, and accomplish the work. The concepts of Acceptance Criteria and Definition of Done sound very similar, but they are quite distinct.
 
-### Development Team
-A subset of the members of the [Scrum Team](#scrum-team) that consists solely of [Developers](#developer).
+## Artifacts
+Items which represent work or value. There are 3 Artifacts in Scrum; Product Backlog, Sprint Backlog, and Product Increment.
 
-### Epic
-A body of work that can be broken down into individual [Issues](#issue-github) (tasks or stories).
+# B
 
-### Extreme Programming (XP)
-An agile methodology that, like [Scrum](#scrum), targets speed and simplicity with short development cycles and less documentation. The process structure is determined by five guiding values, five rules, and 12 XP practices.
+## Backlog
+An ordered, prioritized list of work to be done by the Scrum Team. The Product Owner curates the Backlog.
 
-### Functional Requirements
-Define required functions of a system (i.e. what the system does) in terms of inputs and outputs. E.g. The system shall wash my socks.
+## Backlog Item
+An item that represents a piece of work to be done by the Scrum Team.
 
-### GitHub Project
-A project is an adaptable spreadsheet, task-board, and road map that integrates with [Issues](#issue-github) and pull requests on GitHub to help you plan and track your work effectively. You can create and customise multiple views by filtering, sorting, grouping your Issues and pull requests, visualise work with configurable charts, and add custom fields to track metadata.
+## Backlog Refinement
+The ongoing process of adding detail, estimates, and order to items in the Backlog. Refinement usually consumes no more than 10% of the capacity of the Team. However, Backlog Items can be updated at any time by the Product Owner or at the Product Owner’s discretion.
 
-### Increment
-An increment is a step towards the final product in an agile project. A sprint may create multiple increments but each increment is additive and builds on the previous one. The increment must be a usable, value-adding step and can typically result in a new demo release of the software being produced depending on the project type.
+## Buffer
+A pattern for allowing emergent work or interrupts to be brought into the Sprint and worked on as it comes in. The Scrum Team allocates a set amount of story points or capacity to a buffer. This allows flexibility and responsiveness to service. An example is an Interrupt Buffer.
 
-### Issue (GitHub)
-GitHub Issues are items you can create in a repository to plan, discuss and track work. Issues are simple to create and flexible to suit a variety of scenarios. You can use Issues to track work, give or receive feedback, collaborate on ideas or tasks, and efficiently communicate with others. They can attached to a [GitHub Project](#github-project), linked to pull requests and referenced by each other to keep information related to the work being done on a project joined up and coherent.
+# C
 
-### Iteration
-See [Sprint](#sprint).
+## Chief Product Owner (CPO)
+A role in Scrum@Scale. Coordinates priorities with the Product Owner Team. Together they align backlog priorities with stakeholder and customer needs. The CPO may be an individual team Product Owner who functions in this role also, or they may be a person specifically dedicated to it.
 
-### Jira
-Jira (also called Jira Software) is a proprietary product developed by Atlassian that allows bug tracking, Issue tracking and agile project management.
+## Common Sprint
+Used in Scrum@Scale, a time-box of one month or less during which a “Done”, usable and potentially shippable Shared Increment is created. This is a shared time-box that synchronizes all the teams in a Scrum of Scrums. A new Sprint starts immediately after the conclusion of the previous Sprint.
 
-### Kanban
-Kanban is a popular framework used to implement agile software development. It requires real-time communication of capacity and full transparency of work. Work items are represented visually on a kanban board, allowing team members to see the state of every piece of work at any time.
+## Common Sprint Goal
+Used in Scrum@Scale, an objective set for the Scrum of Scrums that can be met through the implementation of the Shared Product Backlog. It provides guidance on why the Shared Increment is being built and helps the teams to align and collaborate. A Common Sprint Goal may take more than one Sprint to achieve.
 
-### Kick-Off Meeting
-A project kick-off meeting is the first meeting between the [Development Team](#development-team) and the [Product Owner](#product-owner) and/or [Stakeholders](#stakeholder) after a project starts as defined by the "RSE Department Project Demand and Monitoring Process". At this meeting, the RSE Request Document outlining the agreed scope of the project is revisited and the [Product Backlog](#product-backlog-backlog) populated for the first time. The kick-off meeting is often a good time to ensure Product Owners prioritise user stories to facilitate the planning of the first sprint.
+## Cross-Functional Team
+A team with all the competencies needed to accomplish work they are given without outside help. Cross-functional teams are proven to be more flexible, creative, and productive than teams that specialize in only one of the competencies needed to get the work done.
 
-### Non-Functional Requirements
-Define required attributes of qualities of a system (i.e. how the system does what it does). E.g. The system washing my socks shall use less than 10p of electricity.
+## Commitment
+One of the five Scrum Values. People personally commit to achieving the goals of the Scrum Team.
 
-### Product Backlog (Backlog)
-A prioritised list of all work that could be done for the product being developed. It is managed by the Product Owner. Items in the list can be new features, enhancements or bug fixes and they are added as stories or tasks. The list is live, in that items can be added, removed, re-ordered and evolved at any time.
+## Courage
+One of the five Scrum Values. The Scrum Team members have the courage to do the right thing and work on tough problems.
 
-### Product Owner
-The role of a Product Owner is to work with [Stakeholders](#stakeholder) to create a vision of the product they wish to create and communicate that product vision to the [Development Team](#development-team). The Product Owner is considered part of the [Scrum Team](#scrum-team) and owns the [Product Backlog](#product-backlog-backlog).
+# D
 
-### Product Release
-For software projects, a release of the product is any compiled version of the software that is distributed or deployed. This includes the creation of demonstrators. When producing a release, there is [a process](./handbook.md#release-management-and-tagging) that developers must follow so it is properly recorded.
+## Daily Scrum
+One of the 5 Scrum Events, this meeting lasts no more than fifteen minutes and happens every workday at the same appointed time and place. Everyone on the team attends. At this meeting, the information needed to assess progress is presented, and any impediments are noted. This information may result in re-planning of the Sprint.
 
-### Project Manager
-This refers to the G7 RSE who owns the project from an RSE department operational perspective. They are responsible for the engagement and to make sure the project is delivering as expected and the relationship with our customers is sound. In some instances, the term "project manager" may also refer to a project manager employed by the researchers to manage project delivery. In these cases, they do not replace the project manage from our side, rather, the project manager on our side simply focusses on scrum mastery and relationship management.
+## Dependency Board
+A visualization of any dependencies, collaborations and events that will impact the teams during the Sprint (or Sprint of Sprints) especially those that go outside the control of the Scrum of Scrums. It provides a way to manage the flow of work within a Scrum of Scrums and should be reviewed and updated at least daily.
 
-### Requirements Engineer
-A requirements engineer is responsible for defining, documenting, and maintaining requirements in the engineering design process.
+## Definition of Done
+The moment a Product Backlog item meets the Definition of Done, an Increment is born. The Definition of Done (DoD) represents the organization's formal definition of quality for all Product Backlog Items (PBIs). If an organization does not have one, the Scrum team should set its own. The Definition of Done is the commitment contained within the Increment artifact.
 
-### Scrum
-An agile methodology that targets speed and simplicity with short development cycles and less documentation. The process structure is determined by a set of values, principles and practices.
+## Definition of Ready
+Information needed by the team in order to understand and complete a Product Backlog Item (PBI). Examples include the I.N.V.E.S.T. Criteria. There should be no further conversation or exploration of what is needed for the team to complete the PBI.
 
-### Scrum Artefacts
-Information that the [Scrum Team](#scrum-team) and [Stakeholders](#stakeholder) use to describe the product being developed, actions to produce it, and the actions performed during development. The main ones are the [Product Backlog](#product-backlog-backlog), [Sprint Backlog](#sprint-backlog), and [Increments](#increment).
+## Development Team
+Also known simply as the Team, it is comprised of people who work on Sprint Backlog Items. It acts as 'one team' and has all the skills needed to produce a working tested increment each Sprint. The development team is:
 
-### Scrum Ceremonies
-A fancy name for meetings really and are also called scrum events. They are essentially activities undertaken by the scrum team and the stakeholders with a strict cadence and agenda for each one.
+- Self-Organizing
+- Cross-Functional
+- Accountable
+- Small with 3 - 9 team members
 
-### Scrum Master
-The facilitator of scrum. In the RSE department, the G7 RSE, in their project manager role and owner of the project from the RSE side of the engagement, will carry out the scrum master role.
+# E
 
-### Scrum Pillars
-These pillars lay the foundation for the scrum framework and are:    
-- **Transparency:** Giving visiblity of the relevant parts of the process to those responsible for its outcome.    
-- **Inspection:** Timely checks on progress towards the sprint goal to stay on top of variance.    
-- **Adaptation:** Continously adjust and adapt to minimise issues and deviation.    
+## Empiricism
+A foundation of Scrum. The belief that knowledge comes from experience and making decisions based on what is known. Scrum employs an iterative, incremental approach to optimize predictability and control risk. Three pillars uphold every implementation of empirical process control: transparency, inspection, and adaptation.
 
-### Scrum Roles
-A set of role definitions (product owner, scrum master, development team) that play a part in the scrum process.
+## Enterprise Backlog
+Used in Scrum@Scale, a shared backlog that feeds an enterprise, creates clear priorities across the teams and avoids the duplication of work. The items in the Enterprise Backlog are known as Enterprise Backlog Items. They are typically large in size and broad in scope affecting many, if not all, the teams in the enterprise.
 
-### Scrum Team
-The [Product Owner](#product-owner), [Development Team](#development-team) and [Scrum Master](#scrum-master).
+## Enterprise Backlog Item
+Used in Scrum@Scale, an item of significant value to the enterprise that will typically involve many teams, cross many products, and take many sprints (for example a new initiative, business capability, product line or service).
 
-### Scrum Values
-Taken from Scrum.org, the scrum values are:    
-- **Courage:** Scrum team members need courage to do the right thing and face tough problems. For example, they should exhibit courage to explore the unknown, to change direction, to share information and to engage in courteous disagreements.    
-- **Focus:** The scrum team focuses on the work of the sprint and its goals. Examples of this include focusing on: creating value, what's currently most important and getting to done.    
-- **Commitment:** Each scrum team member commits to achieving the team's goals and to support each other. This involves commitment or dedication to delivering value, quality, working toward the sprint and product goals,using empiricism.    
-- **Respect:** It's necessary for scrum team members to respect each other as skilled professionals. Scrum team members should respect each other's differing expertise and perspectives and be respectful when they disagree.    
-- **Openness:** The scrum team and its stakeholders agree to be open about all of the work and the challenges with performing the work. Scrum team members should be open about the struggles they face. They should share feedback and learn from each other and from their stakeholders.    
+## Enterprise Goal
+Used in Scrum@Scale, an objective set for an Enterprise that can be met through the implementation of the Enterprise Backlog. It provides guidance on what the enterprise is trying to achieve next, focuses the work of the Executive MetaScrum Team, and helps the teams to align and collaborate.
 
-### Sprint
-A short, time-boxed period when a scrum team works to complete a set amount of work.
+## Estimation
+The act of predicting how much effort will be needed to complete work on a Product Backlog Item. Without it, Product Owners and Scrum Masters will struggle with securing a release date and showing velocity improvement. There are many methods. Most commonly occurs during Product Backlog Refinement.
 
-### Sprint Backlog
-A list of work items your team plans to complete during a project sprint
+## Executive Action Team (EAT)
+Used in Scrum@Scale, the EAT is the final stop for impediments that cannot be removed by the Scrum of Scrums. It must be comprised of individuals who are empowered, politically, and financially, to remove them. They are also responsible for the quality of Scrum in the organization and the Transformation Backlog.
 
-### Sprint Goal
-A brief explanation of what the team plans to achieve during the course of a Sprint. An example sprint goal might be: “Create a dashboard with basic widgets for the most common two platforms." 
+## Executive MetaScrum (EMS)
+Used in Scrum@Scale, the MetaScrum for the entire organization. It owns the organizational vision and sets the strategic priorities for the whole company, aligning all the teams around common goals.
 
-### Sprint Planning
-Sprint planning is an event in scrum that kicks off the sprint. The purpose of sprint planning is to define what can be delivered in the sprint and how that work will be achieved. Sprint planning is done in collaboration with the whole scrum team.
+# F
 
-### Sprint Retrospective
-The Scrum Team inspects how the last sprint went with regards to individuals, interactions, processes, tools, and their definition of done. The team identify changes that can be made to improve their effectiveness and put them into action for the next sprint.
+## Fibonacci Sequence
+A series of numbers starting with 0 and 1 where each subsequent number is the sum of the prior two numbers. Fibonacci numbers are often used as a way for Scrum Teams to estimate the effort required to complete each Product Backlog Item.
 
-### Sprint Review
-A meeting that happens at the end of every sprint. This is when the team runs through work items they completed during the sprint. A sprint review ensures key stakeholders are up to date, and it enables them to provide feedback. It may feature a demo of the software if applicable.
+## Focus
+One of the five Scrum Values. Everyone focuses on the work of the Sprint and the goals of the Scrum Team.
 
-### Stakeholder
-Anyone with a vested interest in the product who is not part of the scrum team. In the RSE department, academics can often fit into this role if they do not engage actively with the technical side of the project or assume a product owner role in the process.
+# I
 
-### Stand-Up 
-Formally a daily meeting to update on progress and tackle any blockers. However, in the RSE department, this typically takes the form of a weekly or fortnightly check-in between the RSEs and the project manager owning the engagement.
+## Impediment
+Anything that slows the Team down or prevents them from completing work. The key is to identify and remove impediments as quickly and systematically as possible. The Scrum Master helps the team remove impediments and is accountable for surfacing impediments the team can’t remove on their own.
 
-### Task 
-A type of issue which can be a non-functional requirement or some item of work that needs to be done that cannot be described in the form of a user story.
+## Improvement Backlog
+Used in Scrum@Scale, an ordered list of everything to be done to improve the way of working, including the removal of everything known to be hindering or blocking the work of a Scrum of Scrums. Drives continuous improvement.
 
-### User Story
-Sometimes just called a story, this is a type of issue which expresses a functional requirement written from the perspective of the user using a specific sentence template. E.g. As a <customer> I want to be able to <do something> so I can <achieve something>.
+## Improvement Backlog Item
+Individual backlog items of impediments that are hindering or blocking the work of a Scrum of Scrums and their associated Scrum Teams. These Backlog Items can also address opportunities and drive change.
 
-### Waterfall Development Model
-A breakdown of development activities into linear sequential phases, meaning they are passed down onto each other, where each phase depends on the deliverables of the previous one and corresponds to a specialisation of tasks.
+## Improvement Backlog Refinement
+The ongoing process of adding detail, estimates, and order to the items in the Improvement Backlog, and transforming opportunities and impediments into actionable improvements. A Scrum of Scrums level activity led by the Scrum of Scrums Master.
 
-### CRUD
-An acronym for **Create, Read, Update, Delete**, representing the four basic operations for managing data in databases and applications.  
-- **Create:** Adds new data or records.  
-- **Read:** Retrieves or displays existing data.  
-- **Update:** Modifies or edits existing data.  
-- **Delete:** Removes data or records.  
+## Increment
+An Increment (sometimes referred to as a 'Potentially Shippable Product') is the value delivered for the customer via the Product Backlog Items completed during a Sprint. Each Increment should interface seamlessly with all prior Increments and stand alone as a distinct addition of value to the Product.
+
+## Inspection
+One of the three Scrum Pillars. Scrum users must frequently inspect Scrum artifacts and progress toward a Sprint Goal to detect undesirable variances. Inspections are most beneficial when diligently performed at the point of work and at Scrum events.
+
+## Interrupt Buffer
+A Scrum pattern. A method of allowing emergent work or interrupts to be brought into the Sprint and worked on as it comes in. The Scrum Team allocates a set amount of Sprint capacity to a buffer.
+
+## I.N.V.E.S.T. Criteria
+An acronym detailing elements a Product Backlog Item needs to meet the Definition of Ready:
+
+- **I** - Immediately Actionable  
+- **N** - Negotiable  
+- **V** - Value  
+- **E** - Estimable  
+- **S** - Small  
+- **T** - Testable
+
+# M
+
+## MetaScrum
+An event where the Chief Product Owner shares the Scaled Backlog with the business owners who control funding, personnel and customer commitments so they can express their preferences and, sometimes, urgent demands.
+
+## Minimum Viable Bureaucracy
+Having the least amount of governing bodies and processes needed to carry out the function(s) of an organization without impeding the delivery of customer value. It helps to achieve business agility by reducing decision latency (time to make a decision).
+
+## Minimum Viable Product
+A version of a product which allows a team to collect the maximum amount of validated learning about customers with the least amount of effort.
+
+# O
+
+## Openness
+The principle that process, work, and progress should be transparent and visible to all involved.  
+
+# P
+
+## Parking Lot
+An unofficial extension of a meeting that often follows The Daily Scrum where the members of the Scrum Team discuss in-depth issues, impediments, or topics that go beyond the scope of the Daily Scrum.
+
+## Product Backlog
+A priority ordered list of everything that is known to be needed in the product. It is the single source of requirements for any changes to be made to the product. The Product Owner is responsible for the Product Backlog, including its content, availability, and ordering.
+
+## Product Backlog Item (PBI)
+A change to be made to the product in a future release (for example a feature, function, requirement, enhancement, or fix). Higher ordered Product Backlog items are usually clearer and more detailed than lower ordered ones.
+
+## Product Backlog Refinement
+A whole team activity led by the Product Owner. The on-going process of adding detail, estimates, and order to the items in the Product Backlog. Not an official Scrum Event, but a highly recommended practice. Usually consumes no more than 10% of the capacity of the Team.
+
+## Product Envisioning
+Used in Scrum@Scale, the on-going process of aligning a Scrum of Scrums along a shared path forward whilst responding to rapidly changing market conditions. A Product Owner Team activity led by the Chief Product Owner.
+
+## Product Feedback
+Stakeholder input that is analyzed to inform the next iteration, and path of a product or service. Goals of the feedback are to:
+- Validate & Understand how customers interact with the product  
+- Capture ideas and emerging requirements for functionality
+
+## Product Owner
+One of three Scrum Roles. Responsible for creating a compelling product vision that is executable. Other responsibilities include curating and prioritizing a Product Backlog, spending 50% of their time with customers and stakeholders, and 50% working closely with the team.
+
+# R
+
+## Refinement
+The act of adding detail, estimates, and order to items in a Backlog. The on-going process of adding detail, estimates, and order to the items in the Product Backlog. Not an official Scrum Event, but a highly recommended practice. Usually consumes no more than 10% of the capacity of the Team.
+
+## Release Planning
+Collaboratively agree what is to be achieved by a Scrum of Scrums Team using a longer planning horizon than a single Sprint (usually 1-6 months). A Product Owner Team led event used to acquire funding, drive marketing, and align stakeholder/team expectations. A timeboxed event of no more than 4 hours for a one-month period.
+
+## Respect
+One of the five Scrum Values. Scrum Team members respect each other to be capable, independent people.
+
+## Roles
+A specialized function in a particular situation. In Scrum there are three roles: Product Owner, Scrum Master, and Team Member. This simple structure creates clear accountability and efficient communication while removing unneeded bureaucracy.
+
+# S
+
+## Scaled Daily Scrum
+Used in Scrum@Scale, an event used to plan and replan the work for the next 24 hours or so; to resolve emergent dependencies and issues, to optimize team collaboration, and to get things to Done. Normally held daily after the teams’ Daily Scrum, this is a 15-minute time-boxed scaled event.
+
+## Scaled Product Backlog Refinement
+Used in Scrum@Scale, the ongoing process of adding detail, estimates, and order to the items in the Shared Product Backlog and decomposing complex items so they can be pulled by the individual teams. A Product Owner Team activity led by the Chief Product Owner and held at least once a Sprint.
+
+## Scaled Sprint Review
+Used in Scrum@Scale, an informal meeting held at the end of the Common Sprint to inspect the Shared Increment and adapt the Shared Product Backlog. A timeboxed event of no more than 4 hours for a one-month Sprint (shorter for shorter Sprints), which can remove the need for individual team Sprint Reviews.
+
+## Scrum of Scrums Retrospective
+Used in Scrum@Scale, an opportunity for the Scrum of Scrums to inspect itself and create a plan for Improvements to be enacted across the teams. A time-boxed event of no more than 3 hours for a one-month Sprint (shorter for shorter Sprints). It is not necessarily done every Sprint but must be done at least once every 3 months.
+
+## Scrum
+Scrum is a lightweight framework that helps people, teams, and organizations generate value through adaptive solutions for complex problems.
+
+## Scrum Artifacts
+There are three artifacts in Scrum: Product Backlog, Sprint Backlog, and Increment. Each artifact contains a commitment to enhancing transparency, focus, and understanding how to measure progress. The commitments for each artifact are: Product Goal for the Product Backlog, Sprint Goal for the Sprint Backlog, and Definition of Done for the Increment.
+
+## Scrum@Scale
+A framework in which a network of teams operating consistently with the Scrum Guide can address complex adaptive problems, while creatively delivering products of the highest possible value. These “products” may be physical, digital, complex integrated systems, processes, services, etc.
+
+## Scrum of Scrums Team
+Used in Scrum@Scale, a set of Scrum Teams that need to deliver a product (or integrated set of products). Act as a ‘release team’ and must have all the skills to deliver a fully integrated potentially shippable product increment at the end of every Sprint. Operate under a Chief Product Owner and Scrum of Scrums Master.
+
+## Sprint Board
+A tool that makes visible a Scrum Team’s Sprint Backlog and progress during a Sprint. Can take many forms ranging from a digital tool to a three-column board labeled ‘Do’, ‘Doing’, ‘Done’. The board is updated by the Team and shows all items that need to be completed, are in progress, or are finished in the Sprint.
+
+## Scrum Master
+The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide by helping everyone understand Scrum theory and practice, both within the Scrum Team and the organization. They are accountable for the Scrum Team’s effectiveness by enabling the Scrum Team to improve its practices within the Scrum framework. Scrum Masters are true leaders who serve the Scrum Team and the broader organization.
+
+## Scrum of Scrums Master
+Used in Scrum@Scale, the Scrum of Scrums Master is responsible for ensuring that Scrum@Scale is understood and enacted within a team of teams. They also help facilitate scaled events, coach the Scrum of Scrum Team on the proper use of Scrum@Scale, and remove impediments.
+
+## Scrum Pillars
+Scrum is founded on empirical process control theory, or empiricism. Three pillars uphold every implementation of empirical process control:
+
+- Transparency
+- Inspection
+- Adaptation
+
+## Scrum Team
+The fundamental unit of Scrum is a small team of people, a Scrum Team. A Scrum Team consists of one Scrum Master, one Product Owner, and Developers (anyone working on the Sprint Increment). Within a Scrum Team, there are no sub-teams or hierarchies. It is a cohesive unit focused on one objective at a time, the Product Goal.
+
+## Scrum Values
+There are five Scrum Values: commitment, courage, focus, openness, and respect. When these values are embodied and lived by the Scrum Team, the Scrum pillars of transparency, inspection, and adaptation come to life and build trust for everyone.
+
+## Shared Definition of Done
+Used in Scrum@Scale, a uniform “Definition of Done” that applies to everything produced by the teams in the Scrum of Scrums. It complements and aligns any more specific Definitions of Done used by the teams. All teams working on the same Product or System should share the same Definition of Done.
+
+## Shared Product Backlog
+Used in Scrum@Scale, a shared backlog that feeds a network of teams working on the same Product or Product Family. It creates clear priorities across the teams and avoids duplication of work. Comprised of Shared Product Backlog Items which are typically larger than those held in the teams’ backlogs.
+
+## Shared Product Backlog Item
+Used in Scrum@Scale, an item of significant value to be delivered by a Scrum of Scrums (for example a new capability, feature, or service). Typically a larger, more complex backlog item than those found in individual teams’ backlogs.
+
+## Shared Increment
+Used in Scrum@Scale, the sum of all the Increments completed by the teams in a Scrum of Scrums during a Sprint and the value of the Increments of all previous Sprints. The Shared Increment must be “Done” and integrate all the work done by all the teams and meet the Shared Definition of Done.
+
+## Sprint
+One of the five Scrum Events. It is a short, consistent cycle no longer than four weeks. The goal is to have an iteration short enough to keep the team focused but long enough to deliver a meaningful increment of work. All other Scrum Events take place during a Sprint. Once a Sprint is finished, the next begins.
+
+## Sprint Backlog
+The set of Product Backlog Items selected for the Sprint, plus a plan for delivering the Increment and realizing the Sprint Goal. It includes at least one Improvement identified at the last Sprint Retrospective. It makes visible all of the work the Team identifies as necessary to meet the Sprint Goal.
+
+## Sprint Cadence
+The length of a Sprint and set time and date for all events contained in the Sprint.
+
+## Sprint Goal
+The Sprint Goal is the singular objective for the Sprint. It is the COMMITMENT of everyone working on the Sprint Increment, providing clarity to understand what is needed, who needs it, why it is needed, and how it will provide value. It helps create focus and alignment, encouraging the Scrum Team to work together to produce value rather than individual efforts.
+
+## Sprint Planning
+One of the five Scrum Events. Where the work to be performed in the Sprint is planned. This event is time-boxed to a maximum of eight hours for a one-month Sprint. For shorter Sprints, the event is usually shorter. The Scrum Master ensures that the event takes place and that attendants understand its purpose.
+
+## Sprint Retrospective
+One of the five Scrum Events. An opportunity for the Scrum Team to inspect itself and create a plan for improvements to be enacted during the next Sprint. This event occurs after the Sprint Review and prior to the next Sprint Planning. At most a three-hour meeting for one-month Sprints.
+
+## Sprint Review
+One of the five Scrum Events. Held at the end of the Sprint to allow customers and stakeholders to inspect the Increment, give feedback, and for the Scrum Team to adapt the Product Backlog if needed. This is at most a four-hour meeting for one-month Sprints.
+
+## Stakeholder
+A source of feedback for vision, requirements, and Increments. Often are a part of the organization.
+
+## Story Points
+Used by Scrum Teams in estimation, an abstract measure of the relative effort required to complete a given Product Backlog Item (PBI). A commonly used type of estimation uses story points and the Fibonacci sequence to quickly generate accurate estimates for PBIs.
+
+# T
+
+## Timebox
+A fixed, maximum length of time for an activity or event. Scrum uses timeboxing for all Scrum events and as a tool for concretely defining open-ended or ambiguous tasks.
+
+## Transparency
+One of the three Scrum Pillars. Significant aspects of the process and product must be visible to those responsible for the outcome. Transparency requires those aspects be defined by a common standard so observers share a common understanding of what is being seen.
+
+# V
+
+## Velocity
+A measure of the amount of work a Scrum Team can accomplish during a single Sprint. Velocity is calculated at the end of the Sprint by totaling the points for all fully completed Sprint Backlog Items.
+
+# W
+
+## Working Agreement
+An agreed upon set of norms, practices, and policies that establish how team members work together.
+
+# Y
+
+## Yesterday’s Weather
+A pattern in Scrum. A method to help Scrum Teams quickly calculate how many points they will likely complete in the upcoming Sprint. Usually calculated by using a rolling average of the total number of completed points over the past three Sprints.
