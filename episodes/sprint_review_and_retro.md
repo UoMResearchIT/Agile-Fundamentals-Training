@@ -3,7 +3,14 @@ title: "Sprint Review and Retrospective"
 teaching: 20
 exercises: 0
 ---
-<!---
+
+::::::::::::::::::::::::::::::::::::::: objectives
+
+- Use Sprint Review meetings to demonstrate the Sprint [Increment](../learners/reference.md#increment) to the Stakeholders
+- Have experience of and understand the task of [Backlog Refinement](../learners/reference.md#backlog-refinement).
+- Demonstrate how positive and negative retrospective feedback can be used to improve the Scrum process.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
@@ -13,13 +20,7 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::::: objectives
 
-- Use Sprint Review meetings to demonstrate the Sprint [Increment](../learners/reference.md#increment) to the Stakeholders
-- Have experience of and understand the task of [Backlog Refinement](../learners/reference.md#backlog-refinement).
-- Demonstrate how positive and negative retrospective feedback can be used to improve the Scrum process.
-
-::::::::::::::::::::::::::::::::::::::::::::::::
 
 --->
 
