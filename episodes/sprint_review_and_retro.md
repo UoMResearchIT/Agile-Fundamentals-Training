@@ -105,6 +105,8 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
    
 **Important:** Do not prioritise or plan bugs or enchantments in the sprint review; this happens during backlog refinement.
 
+::::::::::::::::::::::::::::::::::::
+
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 **Scenario 1: Bug because Acceptance Criteria Not Met**
@@ -155,6 +157,8 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 - Log a new bug: “Tower topples if table is bumped”
 - Add bug as a separate backlog item for future prioritisation by the Product Owner
   
+::::::::::::::::::::::::::::::::::::
+
 ### 5.3.3. Alignment with product vision
 
 The sprint review ensures the work completed aligns with the overall product vision and objectives. It helps validate that the development efforts and sprint goals are moving in the right direction.
