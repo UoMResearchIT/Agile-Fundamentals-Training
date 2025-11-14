@@ -22,8 +22,6 @@ exercises: 0
 
 
 
---->
-
 ## 5.1. Introduction
 In this episode, you will learn how to prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review), and then how to conduct a [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective) meeting, in order to improve the process for future Sprints.
 
