@@ -23,26 +23,152 @@ exercises: 0
 
 --->
 
-## Introduction
+## 5.1. Introduction
 In this episode, you will learn how to prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review), and then how to conduct a [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective) meeting, in order to improve the process for future Sprints.
 
 
-## Sprint Review Meetings
-As stated in the [handbook](../learners/handbook.md#sprint-review) under the "_Sprint Review_" section, at the end of every sprint the [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team) will attend a [Sprint Review Meeting](../learners/reference.md#sprint-review-meeting) with the [Product Owner](../learners/reference.md#product-owner) (P.O.). The P.O. may wish to also bring [Stakeholders](../learners/reference.md#stakeholder) with them (e.g. members of their research team). This meeting is an opportunity for the [Development Team](../learners/reference.md#development-team) to demonstrate software, discuss developer output and deliverables and gather feedback from the Product Owner and Stakeholders. If a demonstration is presented, a release of the software should be prepared in accordance with the release process defined in [the section on Release Management and Tagging in the handbook](../learners/handbook.md#release-management-and-tagging). Alternatively, the development branch can be demonstrated instead, and a tag must be added to the commit used to conduct the demonstration so there is traceability. It is essential to track what versions of the software have been shown to the Product Owners as part of our terms of engagement. For this training course, you may wish to demo your software to a course [Facilitator](../profiles/profiles.html#facilitator)!
+## 5.2. Sprint Review Meetings
+
+A sprint review meeting is a fundamental ceremony in Agile development, specifically within the Scrum framework. It marks the end of a sprint typically a time-boxed period of two to four weeks, during which the development team delivers a potentially shippable increment of product functionality.
+
+In a sprint review, the Scrum Team and stakeholders gather to review and demonstrate the work completed during the sprint. This provides an opportunity to showcase the features developed, gather feedback, and ensure alignment with the product vision and requirements.
+Anyone can be the facilitator of the Sprint Review; they can be a member of the Scrum Team, one of the stakeholders, or someone not involved in the project at all. Often, the Product Owner facilitates the Sprint Review since they are the stakeholder representatives for the Scrum Team during the Sprint and they are often best at speaking the customer’s language
+
 
 ![The Sprint Review meeting](./fig/sprint_review_meeting.png){alt='Sprint Review Meeting visualisation from slides'}
 
+## 5.3. Conducting a sprint review
+Before conducting a sprint review meeting, you need to plan the review in advance. For example, decide which items will be reviewed and discussed. Remember: only work that has met the Definition of Done can be included in the sprint review.
 
-### Preparing the "Product [Increment](../learners/reference.md#increment)" for the Sprint Review
+::::::::::::::::::::::::::::::::::::: challenge 
 
-#### Creating a Labelled Software Release
-If you have a code-base that contains sufficient functionality to perform a demonstration for Stakeholders, at the [Sprint Review Meeting](../learners/reference.md#sprint-review), then you can produce a software release. There is a process for creating a software release using Git and GitHub as [detailed in the handbook](./handbook.md#release-management-and-tagging) under the "_Release Management and Tagging_" section and summarised below.
+## Challenge - Prepare for a Sprint Review
 
-#### Version and Build Numbering
-Version and build numbering conventions may be dictated by the software being developed. However, if no existing convention exists, it is recommended to use a 3-digit (major.minor.fix) [version number](https://semver.org/) (for labelling releases of the software) and a single integer build number (representing builds of the software, released or otherwise). Pre-production releases should use a major digit of 0. Build numbers must always increase from one build to the next. The first production release of a piece of software should always be 1.0.0. Release candidates may be suffixed appropriately, e.g. v1.0.0-rc. 
+In your teams,
 
-#### Release Management and Tagging 
-When producing a release, the "draft release" feature of GitHub should be used to ensure releases are correctly recorded. Once the PR merging the "develop" branch into the "main" branch is merged, the merge commit can be tagged appropriately e.g. Demo_v0.2.0_build9, UAT_v1.0.2_build20, Prod_v1.0.2_build24 via the release drafting process with the release referencing the new tag, and release notes automatically generated. 
+1.	Review Sprint Backlog
+   
+   - Look at all stories or features completed during the sprint.
+   - Identify which ones meet the Definition of Done and are ready for review.
+
+2.	Select Stories for the Review
+   
+   - Choose stories to showcase in the meeting.
+
+3.	Plan the Demo Sequence
+   
+   - Decide the order in which stories will be presented.
+   - Assign team members to demonstrate each story.
+
+::::::::::::::::::::::::::::::::::::
+
+
+Now that you have planned your sprint review meeting, the next step is to understand the key activities involved. A typical sprint review includes:
+
+1.	Demonstration of completed work
+2.	Feedback collection
+3.	Alignment with the sprint goal
+4.	Alignment with the product vision
+5.	Celebration of achievements
+6.	Identification of improvements
+
+We will explore each of these steps in detail and guide you through practical exercises where necessary to experience the sprint review process firsthand.
+
+### 5.3.1.	Demonstration of completed work 
+
+The development team demonstrates the features completed during the sprint to key stakeholders, including the product owner, customers, and other relevant parties.
+
+### 5.3.2.	Feedback collection 
+
+Stakeholders provide feedback on the demonstrated features, enabling the team to adjust and prioritise work effectively in subsequent sprints.
+
+::::::::::::::::::::::::::::::::::::: challenge 
+
+## Challenge: “Demo & Feedback Verification”
+
+**Note:** Entire team you are in the Sprint Review Meeting now!!
+
+**Step 1:** Demonstrate Completed Work
+
+- Present the increment built during the sprint.
+- For each story in the sprint backlog:
+  
+    i.	State the sprint goal it fulfils
+    ii.	Demonstrate the designed features
+    iii.	Refer to the existing acceptance criteria from the backlog to show how the story is done
+
+**Step 2:** Verify, Collect, and Process Feedback
+
+- Stakeholders (Product Owner in this training) check whether each story meets its acceptance criteria:  
+ - All criteria met → success confirmed
+ - Some criteria not met → note bugs
+ - New ideas or enhancements
+- The team records any bugs or enhancements on Post-its.
+- Enhancements are added directly to the Product Backlog / USM.
+- Bugs are handled as follows:
+ - If the bug arises because the story did not meet its acceptance criteria, write it on the same Post-it if there is space, or use a new Post-it attached to the original story, labeled as “bug,” and move the story back to the Product Backlog.
+ - If the story met its acceptance criteria, but a new bug is discovered, the story can still be marked as done. The bug should be added as a separate item in the Product Backlog for prioritisation during backlog refinement by the Product Owner.
+   
+**Important:** Do not prioritise or plan bugs or enchantments in the sprint review; this happens during backlog refinement.
+
+
+Scenario 1: Bug because Acceptance Criteria Not Met
+Story:
+•	“Build a LEGO bridge that can hold 2 minifigures.”
+Acceptance Criteria / DoD:
+1.	Bridge holds 2 minifigures
+2.	Bridge is stable and does not collapse
+Sprint Review:
+•	The team places 2 minifigures, and the bridge collapses.
+Action:
+•	Story is not done.
+•	Log a bug: “Bridge collapses under 2 minifigures”
+•	Attach bug Post-it to the original story and move it to the Product Backlog.
+ 
+Scenario 2: Bug after Story Meets Acceptance Criteria
+Story:
+•	“Build a LEGO tower 10 bricks tall and stable.”
+Acceptance Criteria:
+1.	Tower is 10 bricks tall
+2.	Tower stands without wobbling
+3.	Tower can withstand a gentle tap
+Sprint Review:
+•	Story meets all criteria → story done
+•	While demonstrating, a stakeholder bumps the table and the tower topples.
+Action:
+•	Story remains done
+•	Log a new bug: “Tower topples if table is bumped”
+•	Add bug as a separate backlog item for future prioritisation by the Product Owner
+6.	Sprint Goal Achievement
+7.	Alignment with product vision: The sprint review ensures the work completed aligns with the overall product vision and objectives. It helps validate that the development efforts and sprint goals are moving in the right direction.
+Objective: Evaluate the sprint goal progress and alignment with product vision.
+Instructions:
+1.	Review all completed stories in the sprint review.
+2.	Decide the overall sprint goal status:
+o	Fully achieved: All stories related to the sprint goal are complete and meet their acceptance criteria.
+o	Partially achieved: Some stories are complete, but one or more stories related to the sprint goal are incomplete or have unresolved bugs.
+o	Not achieved: Most or all stories for the sprint goal are incomplete or fail to meet acceptance criteria.
+3.	Check if the completed work supports the product vision.
+4.	Note any gaps for discussion and future backlog refinement/Sprint Planning.
+
+### 5.3.3. Celebration of achievements: 
+
+It provides an opportunity to celebrate the development team's accomplishments and acknowledge their hard work and dedication.
+
+CHALLENGE: “Spotlight Moment”
+Each team member must point out one thing another teammate built that they think is impressive (big or small).
+Rules:
+•	You may only appreciate someone else
+•	You must be specific: “I liked how you designed the door hinge” instead of “good job”
+
+### 5.3.4. Identification of improvements: 
+
+Through discussions and observations during the sprint review, areas for improvement in the development process can be identified and addressed in future iterations.
+
+In short, the sprint review promotes collaboration, transparency, and continuous improvement within the Agile development framework. It fosters a culture of open communication, collaborative working sessions, and shared responsibility for the product's success.
+
+
+
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 1: Prepare for the Sprint Review
@@ -55,45 +181,6 @@ When producing a release, the "draft release" feature of GitHub should be used t
 ::::::::::::::::::::::::::::::::::::
 
 
-### Conducting the "Sprint Review" Meeting
-
-The key question at this meeting is whether the latest Product [Increment](../learners/reference.md#increment) meets the current requirements? It also gives the P.O. a chance to capture any feedback so they can use it to enhance the [Product Backlog](../learners/reference.md#product-backlog-backlog) and keep the requirements up-to-date. (We will do more work on [Backlog Refinement](../learners/reference.md#backlog-refinement) in the next episode.)
-
-
-::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 2: Conduct a "Sprint Review" meeting
-
-- Demonstrate the Product [Increment](../learners/reference.md#increment) to the Stakeholders (course [Facilitator](../profiles/profiles.html#facilitator)) and ask for feedback.
-- If an application is being demonstrated, add any bugs found as items in the [Product Backlog](../learners/reference.md#product-backlog-backlog).
-- In early sprints, a 'demo' might be more of a presentation of decisions made or designs, rather than working applications.
-
-::::::::::::::::::::::::::::::::::::
-
-::::::::::::::::::::::::::::::::::::: callout
-Relax: Don't forget, your team only had limited time to do the Sprint work. You are learning about the process rather than how to write an amazing application for pet show event planners.
-::::::::::::::::::::::::::::::::::::: 
-
-## "Sprint Retrospective" Meeting
-[Sprint Retrospective](../learners/reference.md#sprint-retrospective) meetings (described in [the handbook](../learners/handbook.md#sprint-retrospective) under the "_Sprint Retrospective_" section) are the last meeting of each sprint cycle. They are often chaired by the [Scrum Master](../learners/reference.md#scrum-master), but can also be organised by the [Development Team](../learners/reference.md#development-team). They should provide a safe space for the [Development Team](../learners/reference.md#development-team) to reflect on the latest sprint: What went well and what needs improving? A degree of anonymity could be introduced, by using Miro boards or similar and getting people to pin up post-it notes.
-
-It should be an assessment of the process and NOT of individuals. The output should be agreed recommendations to improve ways of working and could even result in related Tasks being added to the next Sprint.
-
-![The Sprint Retrospective meeting](./fig/sprint_retro_meeting.png){alt='Sprint Retrospective Meeting visualisation from slides'}
-
-
-### Sprint Velocity and Insights
-During [Sprint Retrospective](../learners/reference.md#sprint-retrospective-meeting) or stand-up / check-in meetings, the [Scrum Master](../learners/reference.md#scrum-master) may wish to discuss various quantitative Scrum metrics. [GitHub Projects](../learners/reference.md#github-project) provides an "insights" page accessed via the project which can be used to create custom charts to quantify burn-up and sprint velocity. This can be useful to provide an indication to the [Development Team](../learners/reference.md#development-team) how much work they are able to complete in a given sprint and whether their estimation process is valid.
-
-### Smaller Projects
-On smaller projects, these meetings can be relatively short and placed just prior to the [Sprint Planning](../learners/reference.md#sprint-planning) meetings. These are often done via "project check-ins" with individuals too.
-
-::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 3: Conduct a Sprint Retrospective
-- As a team, get together and devise a list of what went well and what didn't go well.
-- Scrum Masters: make sure everyone is involved and gets a say and use metrics where appropriate.
-- Convert this into a list of actions to be done in the next sprint.
-- If you want to, possibly add improvement processes as [Issues](../learners/reference.md#issue-github) to the Backlog.
-::::::::::::::::::::::::::::::::::::
 
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
