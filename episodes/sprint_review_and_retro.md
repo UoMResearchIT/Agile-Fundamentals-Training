@@ -47,16 +47,13 @@ Before conducting a sprint review meeting, you need to plan the review in advanc
 In your teams,
 
 1.	Review Sprint Backlog
-   
    - Look at all stories or features completed during the sprint.
    - Identify which ones meet the Definition of Done and are ready for review.
 
 2.	Select Stories for the Review
-   
    - Choose stories to showcase in the meeting.
 
 3.	Plan the Demo Sequence
-   
    - Decide the order in which stories will be presented.
    - Assign team members to demonstrate each story.
 
@@ -89,25 +86,22 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 **Note:** Entire team you are in the Sprint Review Meeting now!!
 
 **Step 1:** Demonstrate Completed Work
-
 - Present the increment built during the sprint.
 - For each story in the sprint backlog:
-  
     i.	State the sprint goal it fulfils
     ii.	Demonstrate the designed features
     iii.	Refer to the existing acceptance criteria from the backlog to show how the story is done
 
 **Step 2:** Verify, Collect, and Process Feedback
-
 - Stakeholders (Product Owner in this training) check whether each story meets its acceptance criteria:  
- - All criteria met → success confirmed
- - Some criteria not met → note bugs
- - New ideas or enhancements
+    - All criteria met → success confirmed
+    - Some criteria not met → note bugs
+    - New ideas or enhancements
 - The team records any bugs or enhancements on Post-its.
 - Enhancements are added directly to the Product Backlog / USM.
 - Bugs are handled as follows:
- - If the bug arises because the story did not meet its acceptance criteria, write it on the same Post-it if there is space, or use a new Post-it attached to the original story, labeled as “bug,” and move the story back to the Product Backlog.
- - If the story met its acceptance criteria, but a new bug is discovered, the story can still be marked as done. The bug should be added as a separate item in the Product Backlog for prioritisation during backlog refinement by the Product Owner.
+    - If the bug arises because the story did not meet its acceptance criteria, write it on the same Post-it if there is space, or use a new Post-it attached to the original story, labeled as “bug,” and move the story back to the Product Backlog.
+    - If the story met its acceptance criteria, but a new bug is discovered, the story can still be marked as done. The bug should be added as a separate item in the Product Backlog for prioritisation during backlog refinement by the Product Owner.
    
 **Important:** Do not prioritise or plan bugs or enchantments in the sprint review; this happens during backlog refinement.
 
