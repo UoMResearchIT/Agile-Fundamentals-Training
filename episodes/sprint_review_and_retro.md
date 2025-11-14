@@ -32,12 +32,14 @@ In this episode, you will learn how to prepare for and conduct a [Sprint Review 
 A sprint review meeting is a fundamental ceremony in Agile development, specifically within the Scrum framework. It marks the end of a sprint typically a time-boxed period of two to four weeks, during which the development team delivers a potentially shippable increment of product functionality.
 
 In a sprint review, the Scrum Team and stakeholders gather to review and demonstrate the work completed during the sprint. This provides an opportunity to showcase the features developed, gather feedback, and ensure alignment with the product vision and requirements.
+
 Anyone can be the facilitator of the Sprint Review; they can be a member of the Scrum Team, one of the stakeholders, or someone not involved in the project at all. Often, the Product Owner facilitates the Sprint Review since they are the stakeholder representatives for the Scrum Team during the Sprint and they are often best at speaking the customer’s language
 
 
 ![The Sprint Review meeting](./fig/sprint_review_meeting.png){alt='Sprint Review Meeting visualisation from slides'}
 
-## 5.3. Conducting a sprint review
+## 5.3. Conduct a Sprint Review
+
 Before conducting a sprint review meeting, you need to plan the review in advance. For example, decide which items will be reviewed and discussed. Remember: only work that has met the Definition of Done can be included in the sprint review.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
@@ -46,16 +48,20 @@ Before conducting a sprint review meeting, you need to plan the review in advanc
 
 In your teams,
 
-1.	Review Sprint Backlog
+1. Review Sprint Backlog
+
    - Look at all stories or features completed during the sprint.
    - Identify which ones meet the Definition of Done and are ready for review.
 
-2.	Select Stories for the Review
+2. Select Stories for the Review
+
    - Choose stories to showcase in the meeting.
 
-3.	Plan the Demo Sequence
+3. Plan the Demo Sequence
+
    - Decide the order in which stories will be presented.
    - Assign team members to demonstrate each story.
+
 
 ::::::::::::::::::::::::::::::::::::
 
@@ -64,48 +70,54 @@ Now that you have planned your sprint review meeting, the next step is to unders
 
 1.	Demonstration of completed work
 2.	Feedback collection
-3.	Alignment with the sprint goal
-4.	Alignment with the product vision
-5.	Celebration of achievements
-6.	Identification of improvements
+3.	Alignment with the product vision
+4.	Celebration of achievements
+5.	Identification of improvements
 
 We will explore each of these steps in detail and guide you through practical exercises where necessary to experience the sprint review process firsthand.
 
-### 5.3.1.	Demonstration of completed work 
+### 5.3.1.	Demonstration of Completed Work 
 
 The development team demonstrates the features completed during the sprint to key stakeholders, including the product owner, customers, and other relevant parties.
 
-### 5.3.2.	Feedback collection 
+### 5.3.2.	Feedback Collection 
 
 Stakeholders provide feedback on the demonstrated features, enabling the team to adjust and prioritise work effectively in subsequent sprints.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge: “Demo & Feedback Verification”
+## Challenge: “Demo & Feedback Collection”
 
-**Note:** Entire team you are in the Sprint Review Meeting now!!
+**Note:** Entire team, you are in the Sprint Review Meeting now!!
 
 **Step 1:** Demonstrate Completed Work
+
 - Present the increment built during the sprint.
 - For each story in the sprint backlog:
-    i.	State the sprint goal it fulfils
-    ii.	Demonstrate the designed features
-    iii.	Refer to the existing acceptance criteria from the backlog to show how the story is done
+  
+  i. State the sprint goal it fulfils  
+  ii. Demonstrate the designed features  
+  iii. Refer to the existing acceptance criteria from the backlog to show how the story is done  
 
 **Step 2:** Verify, Collect, and Process Feedback
-- Stakeholders (Product Owner in this training) check whether each story meets its acceptance criteria:  
-    - All criteria met → success confirmed
-    - Some criteria not met → note bugs
-    - New ideas or enhancements
-- The team records any bugs or enhancements on Post-its.
-- Enhancements are added directly to the Product Backlog / USM.
-- Bugs are handled as follows:
-    - If the bug arises because the story did not meet its acceptance criteria, write it on the same Post-it if there is space, or use a new Post-it attached to the original story, labeled as “bug,” and move the story back to the Product Backlog.
-    - If the story met its acceptance criteria, but a new bug is discovered, the story can still be marked as done. The bug should be added as a separate item in the Product Backlog for prioritisation during backlog refinement by the Product Owner.
-   
-**Important:** Do not prioritise or plan bugs or enchantments in the sprint review; this happens during backlog refinement.
 
-::::::::::::::::::::::::::::::::::::
+- Stakeholders (Product Owner in this training) check whether each story meets its acceptance criteria:
+  
+  - All criteria met → success confirmed  
+  - Some criteria not met → note bugs  
+  - New ideas or enhancements  
+
+- The team records any bugs or enhancements on Post-its.  
+- Enhancements are added directly to the Product Backlog / USM.  
+- Bugs are handled as follows:
+  
+  - If the bug arises because the story did not meet its acceptance criteria, write it on the same Post-it if there is space, or use a new Post-it attached to the original story, labeled as “bug,” and move the story back to the Product Backlog.  
+  - If the story met its acceptance criteria, but a new bug is discovered, the story can still be marked as done. The bug should be added as a separate item in the Product Backlog for prioritisation during backlog refinement by the Product Owner.  
+
+**Important:** Do not prioritise or plan bugs or enhancements in the sprint review; this happens during backlog refinement.
+
+::::::::::::::::::::::::::::::::::::: 
+
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
@@ -130,9 +142,9 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 - **Log a bug:** “Bridge collapses under 2 minifigures”
 - Attach bug Post-it to the original story and move it to the Product Backlog.
 
- ::::::::::::::::::::::::::::::::::::: 
+::::::::::::::::::::::::::::::::::::: 
 
- ::::::::::::::::::::::::::::::::::::: challenge 
+::::::::::::::::::::::::::::::::::::: challenge 
  
 **Scenario 2: Bug after Story Meets Acceptance Criteria**
 
@@ -156,30 +168,33 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 - Story remains done
 - Log a new bug: “Tower topples if table is bumped”
 - Add bug as a separate backlog item for future prioritisation by the Product Owner
-  
-::::::::::::::::::::::::::::::::::::
 
-### 5.3.3. Alignment with product vision
+:::::::::::::::::::::::::::::::::::::
+  
+### 5.3.3. Alignment With Product Vision
 
 The sprint review ensures the work completed aligns with the overall product vision and objectives. It helps validate that the development efforts and sprint goals are moving in the right direction.
 
- ::::::::::::::::::::::::::::::::::::: challenge 
+::::::::::::::::::::::::::::::::::::: challenge 
  
-Objective: Evaluate the sprint goal progress and alignment with product vision.
+## Challenge: Evaluate the sprint goal progress and alignment with product vision.
 
 **Instructions:**
 
-1.	Review all completed stories in the sprint review.
-2.	Decide the overall sprint goal status:
-   - Fully achieved: All stories related to the sprint goal are complete and meet their acceptance criteria.
-   - Partially achieved: Some stories are complete, but one or more stories related to the sprint goal are incomplete or have unresolved bugs.
-   - Not achieved: Most or all stories for the sprint goal are incomplete or fail to meet acceptance criteria.
-3.	Check if the completed work supports the product vision.
-4.	Note any gaps for discussion and future backlog refinement/Sprint Planning.
+1. Review all completed stories in the sprint review.
+2. Decide the overall sprint goal status:
+  
+   - **Fully achieved:** All stories related to the sprint goal are complete and meet their acceptance criteria.
+   - **Partially achieved:** Some stories are complete, but one or more stories related to the sprint goal are incomplete or have unresolved bugs.
+   - **Not achieved:** Most or all stories for the sprint goal are incomplete or fail to meet acceptance criteria.
+     
+3. Check if the completed work supports the product vision.
+4. Note any gaps for discussion and future backlog refinement/Sprint Planning.
+
 
 :::::::::::::::::::::::::::::::::::::
 
-### 5.3.4. Celebration of achievements: 
+### 5.3.4. Celebration of Achievements
 
 It provides an opportunity to celebrate the development team's accomplishments and acknowledge their hard work and dedication.
 
@@ -196,7 +211,7 @@ Each team member must point out one thing another teammate built that they think
 
 :::::::::::::::::::::::::::::::::::::
 
-### 5.3.4. Identification of improvements: 
+### 5.3.5. Identification of Improvements
 
 Through discussions and observations during the sprint review, areas for improvement in the development process can be identified and addressed in future iterations.
 
