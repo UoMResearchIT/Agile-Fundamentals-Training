@@ -42,7 +42,14 @@ In a sprint review, the Scrum Team and stakeholders gather to review and demonst
 
 ## 5.3. Conduct a Sprint Review
 
-Before conducting a sprint review meeting, you need to plan the review in advance. For example, decide which items will be reviewed and discussed. Remember: only work that has met the Definition of Done can be included in the sprint review.
+Before conducting a sprint review meeting, you need to plan the review in advance. For example, decide which items will be reviewed and discussed. 
+
+::::::::::::::::::::::::::::::::::::: callout
+
+**Remember:** only work that has met the "_Definition of Done_" can be included in the sprint review.
+
+:::::::::::::::::::::::::::::::::::::
+
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
@@ -53,7 +60,7 @@ In your teams,
 1. Review Sprint Backlog
 
    - Look at all stories or features completed during the sprint.
-   - Identify which ones meet the Definition of Done and are ready for review.
+   - Identify which ones meet the "_Definition of Done_" and are ready for review.
 
 2. Select Stories for the Review
 
