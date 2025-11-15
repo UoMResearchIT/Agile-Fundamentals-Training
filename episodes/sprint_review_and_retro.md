@@ -114,7 +114,8 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 - **Bugs are handled as follows:**
   
   - If the bug arises because the story did not meet its acceptance criteria, write it on the same Post-it if there is space, or use a new Post-it attached to the original story, labeled as “bug” and move the story back to the Product Backlog.  
-  - If the story met its acceptance criteria, but a new bug is discovered, the story can still be marked as done. The bug should be added as a separate item in the Product Backlog for prioritisation during backlog refinement by the Product Owner.  
+  - If the story met its acceptance criteria, but a new bug is discovered, the story can still be marked as done. The bug should be added as a separate item in the Product Backlog for prioritisation during backlog refinement by the Product Owner.
+ - See the example scenarios demonstrated in figures given below for both types of bugs.
 
 ::::::::::::::::::::::::::::::::::::: 
 
@@ -125,57 +126,10 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 ::::::::::::::::::::::::::::::::::::: 
 
 
-::::::::::::::::::::::::::::::::::::: challenge 
+![Bug due to User Story does not Fully Not Meet "Acceptance Criteria"](./fig/USM-Example-Complete-unmet-acceptance-criteria-bug-example-scenario.png){alt='Bug due to User Story does not Fully Not Meet "Acceptance Criteria"'}
 
-**Scenario 1: Bug because Acceptance Criteria Not Met**
+![Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"](./fig/USM-Example-Complete-new-bug-example-scenario.png){alt='Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"'}
 
-**Story:**
-
--  “Build a LEGO bridge that can hold 2 minifigures.”
-  
-**Acceptance Criteria:**
-
-1.	Bridge holds 2 minifigures
-2.	Bridge is stable and does not collapse
-   
-**Sprint Review:**
-
-- The team places 2 minifigures, and the bridge collapses.
-  
-**Action:**
-
-- Story is not done.
-- **Log a bug:** “Bridge collapses under 2 minifigures”
-- Attach bug Post-it to the original story and move it to the Product Backlog.
-
-::::::::::::::::::::::::::::::::::::: 
-
-::::::::::::::::::::::::::::::::::::: challenge 
- 
-**Scenario 2: Bug after Story Meets Acceptance Criteria**
-
-**Story:**
-
-- “Build a LEGO tower 10 bricks tall and stable.”
-  
-**Acceptance Criteria:**
-
-1.	Tower is 10 bricks tall
-2.	Tower stands without wobbling
-3.	Tower can withstand a gentle tap
-   
-**Sprint Review:**
-
-- Story meets all criteria → story done
-- While demonstrating, a stakeholder bumps the table and the tower topples.
-  
-**Action:**
-
-- Story remains done
-- Log a new bug: “Tower topples if table is bumped”
-- Add bug as a separate backlog item for future prioritisation by the Product Owner
-
-:::::::::::::::::::::::::::::::::::::
   
 ### 5.3.3. Revisit Sprint Goal and Check the Alignment of the Completed Work With Product Vision
 
