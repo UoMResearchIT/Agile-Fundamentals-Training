@@ -170,18 +170,26 @@ It provides an opportunity to celebrate the development team's accomplishments a
 
 ::::::::::::::::::::::::::::::::::::: challenge 
  
-## CHALLENGE: “Spotlight Moment”
+## CHALLENGE 3: “Spotlight Moment”
 
-Each team member must point out one thing another teammate built that they think is impressive (big or small).
+Each team member including Scrum Master must point out one thing another teammate did that they find impressive, whether it’s a task, contribution, or positive behavior.
 
 **Rules:**
 
-- You only appreciate someone else
-- Be specific — e.g.,
+1. You only appreciate someone else
+2. Be specific — e.g.,
 
-   - “I appreciate how Alex designed the door hinge to reduce friction,”
-   instead of
-   - “Good job, Alex.”
+**Task-based recognition**
+
+- “I appreciate how Alex designed the door hinge to reduce friction.”
+
+**Behavior-based recognition (listening, empathy, collaboration, support)**
+ 
+- “I appreciate how Alex checked in with teammates regularly to see if anyone needed support.”
+- “I appreciate how Alex listened carefully to my concerns and asked thoughtful questions before suggesting a solution.”
+- “I appreciate how Alex encouraged quieter team members to share their ideas in the meeting.”   
+
+3. Avoid vague phrases like: **“Good job, Alex.”**
      
 **Scrum Master:**
 
@@ -190,6 +198,16 @@ Each team member must point out one thing another teammate built that they think
 * Encourages visibility for silent or behind-the-scenes contributions.
 * Models the behavior by giving an example first.
 * Helps the team practice consistent individual acknowledgment.
+
+:::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::: callout
+
+**Missed a Recognition?**
+
+If this is your first sprint and you didn’t spot someone to recognise, **don’t worry!** 
+
+Pay attention during the upcoming sprint. Notice positive contributions, helpful behaviors, or tasks as they happen, so you can share your appreciation in the next Spotlight Moment 😊
 
 :::::::::::::::::::::::::::::::::::::
 
