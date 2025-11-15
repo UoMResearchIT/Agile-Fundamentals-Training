@@ -4,7 +4,7 @@ teaching: 20
 exercises: 0
 ---
 
-::::::::::::::::::::::::::::::::::::::: objectives
+::::::::::::::::::::::::::::::::::::: objectives
 
 - Use Sprint Review meetings to demonstrate the Sprint [Increment](../learners/reference.md#increment) to the Stakeholders
 - Have experience of and understand the task of [Backlog Refinement](../learners/reference.md#backlog-refinement).
@@ -21,7 +21,6 @@ exercises: 0
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 
-
 ## 5.1. Introduction
 In this episode, you will learn how to prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review), and then how to conduct a [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective) meeting, in order to improve the process for future Sprints.
 
@@ -32,7 +31,11 @@ A sprint review meeting is a fundamental ceremony in Agile development, specific
 
 In a sprint review, the Scrum Team and stakeholders gather to review and demonstrate the work completed during the sprint. This provides an opportunity to showcase the features developed, gather feedback, and ensure alignment with the product vision and requirements.
 
-Anyone can be the facilitator of the Sprint Review; they can be a member of the Scrum Team, one of the stakeholders, or someone not involved in the project at all. Often, the Product Owner facilitates the Sprint Review since they are the stakeholder representatives for the Scrum Team during the Sprint and they are often best at speaking the customer’s language
+::::::::::::::::::::::::::::::::::::: callout
+
+**Important:** Anyone can be the facilitator of the Sprint Review; they can be a member of the Scrum Team, one of the stakeholders, or someone not involved in the project at all. Often, the Product Owner (P.O.) facilitates the Sprint Review since they are the stakeholder representatives for the Scrum Team during the Sprint and they are often best at speaking the customer’s language.
+
+::::::::::::::::::::::::::::::::::::: 
 
 
 ![The Sprint Review meeting](./fig/sprint_review_meeting.png){alt='Sprint Review Meeting visualisation from slides'}
@@ -107,11 +110,15 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
   - New ideas or enhancements  
 
 - The team records any bugs or enhancements on Post-its.  
-- Enhancements are added directly to the Product Backlog / USM.  
-- Bugs are handled as follows:
+- **Enhancements** are added directly to the Product Backlog exists as a User Story Map.  
+- **Bugs are handled as follows:**
   
-  - If the bug arises because the story did not meet its acceptance criteria, write it on the same Post-it if there is space, or use a new Post-it attached to the original story, labeled as “bug,” and move the story back to the Product Backlog.  
+  - If the bug arises because the story did not meet its acceptance criteria, write it on the same Post-it if there is space, or use a new Post-it attached to the original story, labeled as “bug” and move the story back to the Product Backlog.  
   - If the story met its acceptance criteria, but a new bug is discovered, the story can still be marked as done. The bug should be added as a separate item in the Product Backlog for prioritisation during backlog refinement by the Product Owner.  
+
+::::::::::::::::::::::::::::::::::::: 
+
+::::::::::::::::::::::::::::::::::::: callout
 
 **Important:** Do not prioritise or plan bugs or enhancements in the sprint review; this happens during backlog refinement.
 
@@ -170,9 +177,9 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 
 :::::::::::::::::::::::::::::::::::::
   
-### 5.3.3. Alignment With Product Vision
+### 5.3.3. Revisit Sprint Goal and Check the Alignment of the Completed Work With Product Vision
 
-The sprint review ensures the work completed aligns with the overall product vision and objectives. It helps validate that the development efforts and sprint goals are moving in the right direction.
+During the Sprint Review, the Scrum Team and stakeholders take a close look at how much progress was made toward the sprint goal. They also check whether the work completed fits with the overall product vision. This helps make sure the team is on the right track and that what’s being built is moving the product in the right direction.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
  
@@ -188,10 +195,13 @@ The sprint review ensures the work completed aligns with the overall product vis
    - **Not achieved:** Most or all stories for the sprint goal are incomplete or fail to meet acceptance criteria.
      
 3. Check if the completed work supports the product vision.
-4. Note any gaps for discussion and future backlog refinement/Sprint Planning.
+4. Note down any gaps for discussion related to product or process.
 
+**Scrum Master:**
+- Make sure product-related gaps should be discussed in the Sprint Review as a part of this Challenge, while process-related gaps should be saved for the Sprint Retrospective.
 
 :::::::::::::::::::::::::::::::::::::
+
 
 ### 5.3.4. Celebration of Achievements
 
@@ -205,10 +215,23 @@ Each team member must point out one thing another teammate built that they think
 
 **Rules:**
 
-- You may only appreciate someone else
-- You must be specific: “I liked how you designed the door hinge” instead of “good job”
+- You only appreciate someone else
+- Be specific — e.g.,
+
+   - “I appreciate how Alex designed the door hinge to reduce friction,”
+   instead of
+   - “Good job, Alex.”
+     
+**Scrum Master:**
+
+* Facilitates the appreciation round.
+* Ensures recognitions are specific and meaningful.
+* Encourages visibility for silent or behind-the-scenes contributions.
+* Models the behavior by giving an example first.
+* Helps the team practice consistent individual acknowledgment.
 
 :::::::::::::::::::::::::::::::::::::
+
 
 ### 5.3.5. Identification of Improvements
 
