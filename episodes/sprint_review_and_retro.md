@@ -46,7 +46,7 @@ Before conducting a sprint review meeting, you need to plan the review in advanc
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge - Prepare for a Sprint Review
+## Challenge 1: Prepare for a Sprint Review
 
 In your teams,
 
@@ -88,7 +88,7 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge: “Demo & Feedback Collection”
+## Challenge 2: “Demo & Feedback Collection”
 
 **Note:** Entire team, you are in the Sprint Review Meeting now!!
 
@@ -137,7 +137,7 @@ During the Sprint Review, the Scrum Team and stakeholders take a close look at h
 
 ::::::::::::::::::::::::::::::::::::: challenge 
  
-## Challenge: Evaluate the sprint goal progress and alignment with product vision.
+## Challenge 3: Evaluate the sprint goal progress and alignment with product vision.
 
 **Instructions:**
 
