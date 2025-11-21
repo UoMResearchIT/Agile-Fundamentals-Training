@@ -52,11 +52,28 @@ So far, you have refreshed the concepts from the introductory presentation, incl
 ::::::::::::::::::::::::::::::::::::: 
 
 
-
 Here is a reminder of the slide that visualises the [Sprint Planning](../learners/reference.md#sprint-planning) meeting. 
 ![The Sprint Planning meeting](./fig/sprint_planning_from_slide.png){alt='Sprint Planning visualisation from slides'}
 
-## 3.2. Sprint Planning Process
+::::::::::::::::::::::::::::::::::::: callout
+
+**Input** to the Sprint Planning is the refined Product Backlog. 
+
+**Outcome** to the Sprint Planning is that the team agrees on a clear Sprint Goal and understands how they will begin working toward it. This plan is written down in the Sprint Backlog, which shows what the team will work on during the Sprint.
+
+:::::::::::::::::::::::::::::::::::::
+
+## 3.2. Sprint Planning Process 
+
+::::::::::::::::::::::::::::::::::::: callout
+
+**Reminder:** Before jumping into Sprint Planning, keep lessons from the last sprint in mind.
+
+Ask yourself: “What did we learn from the Sprint Review and Retrospective?”
+
+Use these lessons to guide decisions and improvements for the new sprint.
+
+:::::::::::::::::::::::::::::::::::::
 
 In this section, we will take a closer look at the Sprint Planning Process, how a Scrum team collaborates to plan a sprint, define what work will be done, and determine how it will be accomplished.
 
