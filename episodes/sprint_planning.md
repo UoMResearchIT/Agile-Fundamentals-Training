@@ -175,6 +175,19 @@ To play Planning Poker, the following steps are repeated for each priority Issue
 3.	Steps 1 and 2 are repeated until a consensus is reached amongst the whole team.
 4.	The agreed time estimate (in days or story points) is added to the User Story. If it is likely that a consensus is not going to be reached after a few rounds, then the User Story can be shelved as the uncertainty around it is just too high for it to be planned at that time. It is likely that a secondary task will need to be generated on the product backlog to explore options that may bring greater clarity to the estimate.
 
+::::::::::::::::::::::::::::::::::::: callout
+
+**Important things about Story Points**
+
+- Story points measure effort, complexity, and uncertainty, not exact hours or days.
+- Estimates are relative — compare tasks to each other, not to a fixed time.
+- **Example:** If Story B is roughly twice as complex as Story A, it gets about twice the points.
+- Story points help teams plan, address uncertainty or risk, and commit to achievable work, without bias or emotional attachment.
+- Story points reward team members for solving problems based on difficulty, not time spent. This keeps team members focused on shipping value, not spending time. 
+
+::::::::::::::::::::::::::::::::::::: 
+
+
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Challenge 2: Estimate Effort / Story Points (10 minutes)
@@ -191,7 +204,7 @@ Follow the steps of the Planning Poker game outlined above (1–4).
 **Further Instructions:**
 
 - If a consensus cannot be reached after a few rounds, set the story aside and create a secondary task to clarify it later.
-- Scrum Masters: Ensure all team members participate and explain their reasoning.
+- **Scrum Masters:** Ensure all team members participate, explain their reasoning, identify any risks that could make the story complex, and work toward a collaborative decision after listening to everyone.
 
 ::::::::::::::::::::::::::::::::::::
 
