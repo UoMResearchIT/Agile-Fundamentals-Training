@@ -1,5 +1,5 @@
 ---
-title: "Sprint Review and Retrospective"
+title: "Sprint Review"
 teaching: 20
 exercises: 0
 ---
@@ -8,21 +8,19 @@ exercises: 0
 
 - Use Sprint Review meetings to demonstrate the Sprint [Increment](../learners/reference.md#increment) to the Stakeholders
 - Have experience of and understand the task of [Backlog Refinement](../learners/reference.md#backlog-refinement).
-- Demonstrate how positive and negative retrospective feedback can be used to improve the Scrum process.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
 - How do we conduct Sprint Review meetings?
-- How do we conduct Sprint Retrospective meetings?
-- What do these meetings achieve?
+- What do this meeting achieve?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 ## 5.1. Introduction
-In this episode, you will learn how to prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review), and then how to conduct a [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective) meeting, in order to improve the process for future Sprints.
+In this episode, you will learn how to prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review).
 
 
 ## 5.2. Sprint Review Meetings
@@ -53,7 +51,7 @@ Before conducting a sprint review meeting, you need to plan the review in advanc
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1: Prepare for a Sprint Review
+## Challenge 1: Prepare for a Sprint Review (4 minutes)
 
 In your teams,
 
@@ -95,7 +93,7 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: “Demo & Feedback Collection”
+## Challenge 2: “Demo & Feedback Collection” (5 minutes)
 
 **Note:** Entire team, you are in the Sprint Review Meeting now!!
 
@@ -144,7 +142,7 @@ During the Sprint Review, the Scrum Team and stakeholders take a close look at h
 
 ::::::::::::::::::::::::::::::::::::: challenge 
  
-## Challenge 3: Evaluate the sprint goal progress and alignment with product vision.
+## Challenge 3: Evaluate the sprint goal progress and alignment with product vision. (3 minutes)
 
 **Instructions:**
 
@@ -170,7 +168,7 @@ It provides an opportunity to celebrate the development team's accomplishments a
 
 ::::::::::::::::::::::::::::::::::::: challenge 
  
-## CHALLENGE 3: “Spotlight Moment”
+## CHALLENGE 3: “Spotlight Moment” (2 minutes)
 
 Each team member including Scrum Master must point out one thing another teammate did that they find impressive, whether it’s a task, contribution, or positive behavior.
 
@@ -223,6 +221,5 @@ In short, the sprint review promotes collaboration, transparency, and continuous
 
 - [Sprint Review Meetings](../learners/reference.md#sprint-review) give the [Scrum Team](../learners/reference.md#scrum-team) the chance to demonstrate the latest [Product Increment](../learners/reference.md#increment).
 - They are useful for checking the product is meeting the current requirements and to assist with refining the Backlog.
-- [Sprint Retrospective](../learners/reference.md#sprint-retrospective) meetings are a safe space for [Developers](../learners/reference.md#developer) to provide feedback on ways of working and improve the process.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
