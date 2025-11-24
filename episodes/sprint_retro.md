@@ -1,5 +1,5 @@
 ---
-title: "Sprint Review and Retrospective"
+title: "Sprint Retrospective"
 teaching: 20
 exercises: 0
 ---
