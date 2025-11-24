@@ -63,21 +63,32 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 :::::::::::::::::::::::::::::::::::::
 
-## 3.2. Sprint Planning Process 
 
-::::::::::::::::::::::::::::::::::::: callout
+## **3.2. Prepare for Sprint Planning Meeting**
 
-**Reminder:** Before jumping into Sprint Planning, keep lessons from the last sprint in mind.
+If you are about to plan your **first sprint**, you can skip this section.
 
-Ask yourself: “What did we learn from the Sprint Review and Retrospective?”
+Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during Srpint Retrospective Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
 
-Use these lessons to guide decisions and improvements for the new sprint.
+
+::::::::::::::::::::::::::::::::::::: challenge 
+
+## **Challenge 1: Review Retrospective Actions (1 minutes)**
+
+1. Look at your _Retrospective Wall_ created at the end of the last sprint.
+2. Review the action plan so you remember what the team agreed to start, stop, and continue doing.
+3. Keep these actions in mind throughout the upcoming sprint and actively work on them as a team.
+4. **Scrum Master:** It is your responsibility to remind the team of these commitments and help ensure improvements to team dynamics, processes, and tools are followed through.
 
 :::::::::::::::::::::::::::::::::::::
 
-In this section, we will take a closer look at the Sprint Planning Process, how a Scrum team collaborates to plan a sprint, define what work will be done, and determine how it will be accomplished.
 
-The main steps in the sprint planning process are:
+## 3.3. Condut a Sprint Planning 
+
+
+In this section, we will take a closer look at the Sprint Planning process, how a Scrum team collaborates to plan a sprint, define what work will be done, and determine how it will be accomplished.
+
+The main steps in the sprint planning meeting are:
 
 1.	Define the Sprint Goal
 2.	Identify candidate backlog items
@@ -98,7 +109,7 @@ We will explore each of these activities in detail below, with hands-on exercise
 
 
 
-### 3.2.1.	Define the Sprint Goal
+### 3.3.1.	Define the Sprint Goal
 
 During sprint planning, teams can easily get stuck discussing small details—like which task to do first, who should do it, and how long it will take.
 That’s where the sprint goal helps.
@@ -126,7 +137,7 @@ Following SMART ensures that you set attainable goals that provide measurable re
 
 ![Examples of Sprint Goals for Rental Booking product](./fig/USM-Just-Sprint-Goals.png){alt='Examples of Sprint Goals for Rental Booking product'}
 
-### 3.2.2.	Identify Candidate Backlog Items
+### 3.3.2.	Identify Candidate Backlog Items
 
 Once the Sprint Goal is clear, the next step is to identify the user stories that will help achieve it. The P.O. presents the high-priority items from the product backlog, and the team discusses which ones best support the Sprint Goal. 
 
@@ -136,7 +147,7 @@ Once the Sprint Goal is clear, the next step is to identify the user stories tha
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1: Define the Sprint Goal & Identify Candidate Backlog Items (7 minutes)
+## Challenge 2: Define the Sprint Goal & Identify Candidate Backlog Items (7 minutes)
 
 As a team, work with your P.O. to define a clear Sprint Goal.
 
@@ -158,7 +169,7 @@ As a team, work with your P.O. to define a clear Sprint Goal.
 
 ::::::::::::::::::::::::::::::::::::
 
-### 3.2.3.	Estimate Effort / Story Points
+### 3.3.3.	Estimate Effort / Story Points
    
 Sprint planning requires some level of estimation. The team needs to define what can or cannot be done in the sprint. Estimates are by their very nature forecasts based on the knowledge at hand. They are not, however, magical tools that can find out the truth when there is none to be found. Over time, this helps teams understand how much they can achieve in a period of time and builds consensus and commitment to the solution.
 
@@ -190,7 +201,7 @@ To play Planning Poker, the following steps are repeated for each priority Issue
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Estimate Effort / Story Points (10 minutes)
+## Challenge 3: Estimate Effort / Story Points (10 minutes)
 
 As a team, estimate the effort required for the selected candidate user stories in relation to your Sprint Goal from [Challenge 1](../episodes/sprint_planning.md#challenge-1-define-the-sprint-goal-7-minutes) above.
 
@@ -211,7 +222,7 @@ Follow the steps of the Planning Poker game outlined above (1–4).
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 3: Validate Sprint Goal & Sprint Scope (5 minutes)
+## Challenge 4: Validate Sprint Goal & Sprint Scope (5 minutes)
 
 As a team, review the Sprint Goal and the identified backlog items against the Sprint Goal in light of your effort estimates.
 
@@ -224,13 +235,13 @@ As a team, review the Sprint Goal and the identified backlog items against the S
 
 **Further Instructions:**
 
-- Scrum Masters: Facilitate the discussion to ensure everyone participates.
+- **Scrum Masters:** Facilitate the discussion to ensure everyone participates.
 - Focus on achieving a realistic, committed plan rather than trying to fit everything in.
 
 ::::::::::::::::::::::::::::::::::::
 
 
-### 3.2.4. Create Sprint Backlog & Commit for the Next Sprint
+### 3.3.4. Create Sprint Backlog & Commit for the Next Sprint
 
 The Sprint Backlog is the set of user stories that the team commits to completing in the upcoming sprint. It is derived from the Sprint Goal and includes:
 
@@ -246,7 +257,7 @@ Recap from the introductory presentation you see kanban style sprint backlog sho
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 4: Create the Sprint Backlog & Commit for the Next Sprint (5 minutes)
+## Challenge 5: Create the Sprint Backlog & Commit for the Next Sprint (5 minutes)
 
 Now that the Sprint Goal is validated and effort estimates are known, it’s time to create your Kanban-style Sprint Backlog.
 
