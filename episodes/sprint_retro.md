@@ -109,9 +109,7 @@ Before jumping into the conducting retrospective meeting for current sprint, the
 
 **Step 5. Carry any outstanding items into the new retrospective** only if the team agrees they remain valuable.
 
-**Note:** This ensures continuity, accountability, and honest reflection before starting the new retrospective challenge.
-
-::::::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::: 
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
@@ -169,10 +167,9 @@ Identify the **top three items** with the most votes and discuss each one, focus
 - Ensure every team member participates and has the opportunity to contribute.  
 - Prevent any individual from dominating the conversation — all voices should be heard equally.  
 - Manage time carefully for each activity and steer the discussion back on track if it begins to drift.  
-- Encourage a psychologically safe environment where honest reflection is welcomed.  
-
-::::::::::::::::::::::::::::::::::::
-
+- Encourage a psychologically safe environment where honest reflection is welcomed.
+  
+::::::::::::::::::::::::::::::::::::: 
 
 ::::::::::::::::::::::::::::::::::::: callout
 
