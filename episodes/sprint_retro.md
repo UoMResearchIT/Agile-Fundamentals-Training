@@ -60,12 +60,34 @@ Reflexivity is the extent to which team members collectively reflect upon the te
 
 :::::::::::::::::::::::::::::::::::::
 
+:::::::::::::::::::::::::::::::::::::::instructor
+
+# Instructor Notes: Practising Sprint Velocity Calculation
+
+Ensure that participants practise calculating their sprint velocity in at least **one sprint**. And derive their retro imporvement list during reto meeting in Challnege 2 around it.
+
+- **After the first sprint:**  
+  During the retrospective, the team can calculate sprint velocity by **summing the story points of all completed user stories**. The total represents the sprint velocity for that sprint.
+
+- **For subsequent sprints:**  
+  Sprint velocity should be calculated as the **average of all previous sprint velocities**.
+
+## Steps to Follow
+
+1. Create a list of all user stories that are fully completed. These are stories that have met all acceptance criteria and have been approved by both the Scrum Master and Product Owner.
+
+2. Exclude partially completed stories: If a user story is only 90% complete, it should **not** be considered finished. Move it to the next sprint and re-evaluate the story points based on the remaining work.
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
 
 ![The Sprint Retrospective meeting](./fig/sprint_retro_meeting.png){alt='Sprint Retrospective Meeting visualisation from slides'}
 
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
+
+**IMPORTANT:** Skip this challnege if you are in the first sprint. 
 
 ## Challenge 1: Review Previous Retrospective Actions (2 minutes)
 
@@ -89,8 +111,8 @@ Step 5. **Carry any outstanding items into the new retrospective** only if the t
 
 **Note:** This ensures continuity, accountability, and honest reflection before starting the new retrospective challenge.
 
-  
 ::::::::::::::::::::::::::::::::::::
+
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
