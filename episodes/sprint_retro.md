@@ -93,21 +93,21 @@ Ensure that participants practise calculating their sprint velocity in at least 
 
 Before jumping into the conducting retrospective meeting for current sprint, the Scrum Master should lead a short review of the action items agreed during the previous sprint’s retrospective.
 
-Step 1. **Display the previous retrospective’s action list** (from the *“What changes can we make?”* column).
+**Step 1. Display the previous retrospective’s action list** (from the *“What changes can we make?”* column).
 
-Step 2. **Review each action item briefly**, confirming:
+**Step 2. Review each action item briefly**, confirming:
    - Whether it has been completed  
    - Whether it is still in progress  
    - Whether it requires further discussion or new actions  
 
-Step 3. **Celebrate completed actions** and acknowledge improvements achieved.
+**Step 3. Celebrate completed actions** and acknowledge improvements achieved.
 
-Step 4. **Highlight any actions that were not completed** and discuss whether they should:
+**Step 4. Highlight any actions that were not completed** and discuss whether they should:
    - Be carried forward  
    - Be re-defined  
    - Be dropped if no longer relevant  
 
-Step 5. **Carry any outstanding items into the new retrospective** only if the team agrees they remain valuable.
+**Step 5. Carry any outstanding items into the new retrospective** only if the team agrees they remain valuable.
 
 **Note:** This ensures continuity, accountability, and honest reflection before starting the new retrospective challenge.
 
@@ -120,7 +120,7 @@ Step 5. **Carry any outstanding items into the new retrospective** only if the t
 
 **Scrum Master: Facilitate the Session**
 
-Step 1. **Set Up the Retrospective Wall**
+**Step 1. Set Up the Retrospective Wall**
    
 Prepare a Retrospective Wall, clearly labelled with the sprint name and four columns:
 
@@ -132,22 +132,22 @@ Prepare a Retrospective Wall, clearly labelled with the sprint name and four col
 **Note:** Use an online collaboration tool for remote teams or a physical board/wall for teams meeting in person.
 
 
-Step 2. **Gather Input from Team Members**
+**Step 2. Gather Input from Team Members**
    
 - Ask each team member to write their thoughts on Post-it notes in response to the four questions above.  
 - They should place each note under the appropriate column.
 
 
-Step 3. **Cluster Similar Ideas**
+**Step 3. Cluster Similar Ideas**
 
 - As a team, group similar notes together to create clear themes. (This helps focus the conversation and reduces duplication)
 
 
-Step 4. **Vote on Key Issues (Under “What went wrong?”)**
+**Step 4. Vote on Key Issues (Under “What went wrong?”)**
 
 - All participants vote on the notes in the **“What went wrong?”** column that they believe represent the biggest risks, blockers, or issues affecting team progress.  
 
-Step 5. **Discuss the Top Issues**
+**Step 5. Discuss the Top Issues**
 
 Identify the **top three items** with the most votes and discuss each one, focusing on:
 
@@ -157,7 +157,7 @@ Identify the **top three items** with the most votes and discuss each one, focus
 
 **Note:** Keep the discussion solution-focused and time-boxed.
 
-Step 6. **Select Key Actions and Create an Action Plan (2 minutes)**
+**Step 6. Select Key Actions and Create an Action Plan (2 minutes)**
 
 - Agree on clear and achievable action items that address the top issues.  
 - Add these to the **“What changes can we make?”** column and assign an owner for each.
@@ -176,7 +176,7 @@ Step 6. **Select Key Actions and Create an Action Plan (2 minutes)**
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-Step 7. **Review Action Items**
+**Step 7. Review Action Items**
 
 - The Scrum Master reviews the actions at the next Sprint Planning session to keep all action items visible before planning the sprint and to ensure accountability.
 - These actions should also be reviewed at the start of the next retrospective to confirm what has been completed and what still needs attention.  
