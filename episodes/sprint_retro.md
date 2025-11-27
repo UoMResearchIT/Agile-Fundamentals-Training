@@ -7,13 +7,14 @@ exercises: 0
 ::::::::::::::::::::::::::::::::::::: objectives
 
 - Demonstrate how positive and negative retrospective feedback can be used to improve the Scrum process.
-
+- Learn how to review previous action items and create actionable plans for continuous improvement.  
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
 - How do we conduct Sprint Retrospective meetings?
-- What do this meeting achieve?
+- What does this meeting achieve for the team and the Scrum process?  
+- How can previous retrospective actions and Sprint Velocity inform future sprints?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -185,6 +186,9 @@ Identify the **top three items** with the most votes and discuss each one, focus
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- [Sprint Retrospective](../learners/reference.md#sprint-retrospective) meetings are a safe space for [Developers](../learners/reference.md#developer) to provide feedback on ways of working and improve the process.
+- Sprint Retrospectives provide a structured opportunity for the team to reflect, learn, and improve processes.  
+- Reviewing past action items ensures continuity, accountability, and progress before planning the next sprint.  
+- Sprint Velocity is a supportive metric for planning achievable workloads and identifying trends in team performance.  
+- Effective retrospectives rely on facilitation, collaboration, prioritisation, and psychological safety to encourage honest reflection.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
