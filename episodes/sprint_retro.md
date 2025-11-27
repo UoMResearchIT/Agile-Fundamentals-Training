@@ -35,7 +35,7 @@ Their purpose is to help the team reflect, learn, and continuously improve.
 - Identify, articulate, and prioritise what went well and what didn’t.
 - Create and implement a plan for improving the way the team works.
 
-Every team member should attend the retrospective, with a facilitator leading the discussion. The facilitator can be the scrum master, product owner, or it can rotate throughout the team.
+**Important:** _Every team member should attend the retrospective, with a facilitator leading the discussion. The facilitator can be the scrum master, product owner, or it can rotate throughout the team._
 
 **Benefits of sprint retrospectives**
 
@@ -45,7 +45,7 @@ Building an action plan and following up on it in future meetings is critical fo
 
 2.	Improve team reflexivity
 
-Reflexivity is "the extent to which team members collectively reflect upon the team's objectives, strategies, and processes and adapt them to current or anticipated circumstances.”
+Reflexivity is the extent to which team members collectively reflect upon the team's objectives, strategies, and processes and adapt them to current or anticipated circumstances.
 
 
 
