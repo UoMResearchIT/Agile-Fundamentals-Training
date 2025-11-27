@@ -36,7 +36,7 @@ Their purpose is to help the team reflect, learn, and continuously improve.
 - Identify, articulate, and prioritise what went well and what didn’t.
 - Create and implement a plan for improving the way the team works.
 
-**Important:** _Every team member should attend the retrospective, with a facilitator leading the discussion. The facilitator can be the scrum master, product owner, or it can rotate throughout the team._
+> **Important:** _Every team member should attend the retrospective, with a facilitator leading the discussion. The facilitator can be the scrum master, product owner, or it can rotate throughout the team._
 
 **Benefits of sprint retrospectives**
 
@@ -56,7 +56,10 @@ Reflexivity is the extent to which team members collectively reflect upon the te
 
 - Encourage the team to regularly review their capacity at the end of each sprint. Understanding how much work was realistically completed helps teams set achievable goals and forecast future progress.
 - Introduce Sprint Velocity as a supportive metric. Sprint Velocity reflects the amount of work the team completed during the sprint and can help guide future sprint planning — not as a performance measure, but as a signal for improvement and predictability.
-- When planning upcoming sprints, the team should consider the average velocity from previous sprints along with other factors such as holidays, technical challenges, or external dependencies. **For example:** _If the team’s average velocity is 15 story points and there are no expected blockers, the team may commit to user stories totaling around 15 points for the next sprint._
+- When planning upcoming sprints, the team should consider the average velocity from previous sprints along with other factors such as holidays, technical challenges, or external dependencies.
+
+  > **For example:** _If the team’s average velocity is 15 story points and there are no expected blockers, the team may commit to user stories totaling around 15 points for the next sprint._
+  
 - Use velocity trends in the retrospective to identify what supported or slowed the team’s progress. This can highlight systemic issues, process improvements, or opportunities for better collaboration.
 
 :::::::::::::::::::::::::::::::::::::
@@ -128,7 +131,7 @@ Prepare a Retrospective Wall, clearly labelled with the sprint name and four col
 - **What did you learn?**
 - **What changes can we make?** (Actions)
 
-**Note:** Use an online collaboration tool for remote teams or a physical board/wall for teams meeting in person.
+> **Note:** Use an online collaboration tool for remote teams or a physical board/wall for teams meeting in person.
 
 
 **Step 2. Gather Input from Team Members**
@@ -154,14 +157,14 @@ Identify the **top three items** with the most votes and discuss each one, focus
 - How it affected the sprint  
 - What the team can do differently next time  
 
-**Note:** Keep the discussion solution-focused and time-boxed.
+> **Note:** Keep the discussion solution-focused and time-boxed.
 
 **Step 6. Select Key Actions and Create an Action Plan (2 minutes)**
 
 - Agree on clear and achievable action items that address the top issues.  
 - Add these to the **“What changes can we make?”** column and assign an owner for each.
 
-**Note:** If no owner is assigned, the _Scrum Master_ will take responsibility for ensuring the action is followed up.
+> **Note:** If no owner is assigned, the _Scrum Master_ will take responsibility for ensuring the action is followed up.
 
 **Further Guidance for Scrum Masters**
 
@@ -181,7 +184,6 @@ Identify the **top three items** with the most votes and discuss each one, focus
 - The Scrum Master is responsible for ensuring that priority items are progressed and ideally completed by the time the next retrospective is held.
 
 ::::::::::::::::::::::::::::::::::::: 
-
 
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
