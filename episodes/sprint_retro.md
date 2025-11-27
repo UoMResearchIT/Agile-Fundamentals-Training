@@ -71,21 +71,21 @@ Reflexivity is "the extent to which team members collectively reflect upon the t
 
 Before jumping into the conducting retrospective meeting for current sprint, the Scrum Master should lead a short review of the action items agreed during the previous sprint’s retrospective.
 
-1. **Display the previous retrospective’s action list** (from the *“What changes can we make?”* column).
+Step 1. **Display the previous retrospective’s action list** (from the *“What changes can we make?”* column).
 
-2. **Review each action item briefly**, confirming:
+Step 2. **Review each action item briefly**, confirming:
    - Whether it has been completed  
    - Whether it is still in progress  
    - Whether it requires further discussion or new actions  
 
-3. **Celebrate completed actions** and acknowledge improvements achieved.
+Step 3. **Celebrate completed actions** and acknowledge improvements achieved.
 
-4. **Highlight any actions that were not completed** and discuss whether they should:
+Step 4. **Highlight any actions that were not completed** and discuss whether they should:
    - Be carried forward  
    - Be re-defined  
    - Be dropped if no longer relevant  
 
-5. **Carry any outstanding items into the new retrospective** only if the team agrees they remain valuable.
+Step 5. **Carry any outstanding items into the new retrospective** only if the team agrees they remain valuable.
 
 **Note:** This ensures continuity, accountability, and honest reflection before starting the new retrospective challenge.
 
