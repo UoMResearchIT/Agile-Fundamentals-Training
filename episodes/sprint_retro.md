@@ -32,7 +32,7 @@ Their purpose is to help the team reflect, learn, and continuously improve.
 
 **A retrospective aims to:**
 
-- Evaluate how the previous sprint, iteration, or work item went — focusing on team dynamics, processes, and tools.
+- Evaluate how the previous sprint, iteration, or work item went — focusing on team dynamics (individuals, interactions), processes, tools, and their Definition of Done.
 - Identify, articulate, and prioritise what went well and what didn’t.
 - Create and implement a plan for improving the way the team works.
 
@@ -124,11 +124,10 @@ Before jumping into the conducting retrospective meeting for current sprint, the
 
 **Step 1. Set Up the Retrospective Wall**
    
-Prepare a Retrospective Wall, clearly labelled with the sprint name and four columns:
+Prepare a Retrospective Wall, clearly labelled with the sprint name and three columns:
 
 - **What went well?**
 - **What went wrong?**
-- **What did you learn?**
 - **What changes can we make?** (Actions)
 
 > **Note:** Use an online collaboration tool for remote teams or a physical board/wall for teams meeting in person.
@@ -136,7 +135,7 @@ Prepare a Retrospective Wall, clearly labelled with the sprint name and four col
 
 **Step 2. Gather Input from Team Members**
    
-- Ask each team member to write their thoughts on Post-it notes in response to the four questions above.  
+- Ask each team member to write their thoughts on Post-it notes in response to the first 2 questions above.  
 - They should place each note under the appropriate column.
 
 
