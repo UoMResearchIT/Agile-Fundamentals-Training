@@ -20,11 +20,11 @@ exercises: 0
 
 
 
-## 7.1. Introduction
+## 6.1. Introduction
 In this episode, you will learn how to prepare for and conduct [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective) meeting, in order to improve the process for future Sprints.
 
 
-## 7.2. Sprint Retrospective Meeting
+## 6.2. Sprint Retrospective Meeting
 
 Sprint retrospectives are regular meetings that take place at the end of every sprint.
 
