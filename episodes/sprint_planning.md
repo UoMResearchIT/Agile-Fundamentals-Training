@@ -171,11 +171,17 @@ As a team, work with your P.O. to define a clear Sprint Goal.
 
 ### 3.3.3.	Estimate Effort / Story Points
    
-Sprint planning requires some level of estimation. The team needs to define what can or cannot be done in the sprint. Estimates are by their very nature forecasts based on the knowledge at hand. They are not, however, magical tools that can find out the truth when there is none to be found. Over time, this helps teams understand how much they can achieve in a period of time and builds consensus and commitment to the solution.
-
-Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less time, while larger numbers (e.g., 20 or 50) indicate that the story will take more time.
+Sprint planning requires some level of estimation. Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less time, while larger numbers (e.g., 20 or 50) indicate that the story will take more time.
 
 This game can also be improvised using other measurements, such as T-Shirt sizes: ‘XS’, ‘S’, ‘M’, ‘L’, ‘XL’. A subset of numbers can also be used to simplify or speed up the estimation process.
+
+::::::::::::::::::::::::::::::::::::callout:
+
+A team can only make estimations based on what they have learnt so far. As more sprints are completed, the team's ability to predict and reach a consensus on how long tasks will take will improve.
+
+::::::::::::::::::::::::::::::::::::
+
+
 
 ![A Typical set of Planning Poker cards](fig/poker.jpg){alt='Planning Poker cards.'}
 
