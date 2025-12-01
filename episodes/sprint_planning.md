@@ -273,7 +273,7 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
    
 **Further Instructions:**
 
-- Scrum Masters: Ensure all team members agree on the items in the Sprint Backlog and understand each story.
+- Scrum Masters: Ensure all team members agree on the stories in the Sprint Backlog and understand each one.
 
 ::::::::::::::::::::::::::::::::::::
 
