@@ -190,7 +190,15 @@ To play Planning Poker, the following steps are repeated for each priority Issue
 1.	Each player estimates the relative time that the User Story will take and plays the respective card face-down, so nobody can see.
 2.	When every player has played a card, they are all turned over simultaneously and the answers compared. Team members are invited to explain why they chose their estimates, particularly those with very different answers to the rest of the team.
 3.	Steps 1 and 2 are repeated until a consensus is reached amongst the whole team.
-4.	The agreed time estimate (in days or story points) is added to the User Story. If it is likely that a consensus is not going to be reached after a few rounds, then the User Story can be shelved as the uncertainty around it is just too high for it to be planned at that time. It is likely that a secondary task will need to be generated on the product backlog to explore options that may bring greater clarity to the estimate.
+4.	The agreed time estimate (in days or story points) is added to the User Story. 
+
+::::::::::::::::::::::::::::::::::::: callout
+
+**When Consensus Cannot Be Reached**
+
+If it is likely that a consensus is not going to be reached after a few rounds, then the User Story can be shelved as the uncertainty around it is just too high for it to be planned at that time. It is likely that a secondary task will need to be generated on the product backlog to explore options that may bring greater clarity to the estimate.
+
+:::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: callout
 
