@@ -111,7 +111,7 @@ We will explore each of these activities in detail below, with hands-on exercise
 
 ### 3.3.1.	Define the Sprint Goal
 
-During sprint planning, teams can easily get stuck discussing small details—like which task to do first, who should do it, and how long it will take.
+During sprint planning, teams can easily get stuck discussing small details, like which task to do first, who should do it, and how long it will take.
 That’s where the sprint goal helps.
 
 A sprint goal explains the purpose of the sprint. It gives the team a shared objective and reminds everyone why the sprint is worth doing.
