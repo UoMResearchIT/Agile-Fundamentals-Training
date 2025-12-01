@@ -165,7 +165,7 @@ As a team, work with your P.O. to define a clear Sprint Goal.
 **Further Instructions:**
 
 - Scrum Masters: Ensure that all team members actively participate in the discussion.
-- Make sure the Sprint Goal follows SMART criteria described above in section 1.
+- Make sure the Sprint Goal follows the SMART criteria described above in section 1.
 
 ::::::::::::::::::::::::::::::::::::
 
