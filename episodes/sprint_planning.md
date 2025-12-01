@@ -103,7 +103,7 @@ We will explore each of these activities in detail below, with hands-on exercise
 
 - Steps 2, 3, and 4 in the Sprint Planning Process are iterative: after estimating effort, the team may need to adjust which backlog items are included.
 - Sometimes iteration may loop back to Step 1 (Define the Sprint Goal) if major adjustments affect what can realistically be achieved.
-- The Sprint Goal is not fixed; it should be validated and updated if necessary before the sprint begins.
+- During the Sprint Planning session, the Sprint Goal is not fixed; it should be validated and updated if necessary, before the sprint begins.
 
 ::::::::::::::::::::::::::::::::::::: 
 
