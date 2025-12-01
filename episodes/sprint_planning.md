@@ -4,7 +4,6 @@ teaching: 30
 exercises: 0
 ---
 
-<!---
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
@@ -27,7 +26,7 @@ By the end of this chapter, you will be able to:
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
---->
+
 
 ## 3.1. Introduction
 
