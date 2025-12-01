@@ -269,7 +269,7 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
 
 1.	On a whiteboard or Flip chart (physical or digital), create four columns: _To Do, In Progress, Blocked, Done_.
 2.	Move all user stories and tasks that were validated against the Sprint Goal into the To Do column.
-3.	As the sprint progresses, team members will move tasks from _To Do → In Progress → Done_ or _Blocked_ if required.
+3.	As the sprint progresses (in the following episode), team members will move tasks from _To Do → In Progress → Done_ or _Blocked_ if required.
    
 **Further Instructions:**
 
