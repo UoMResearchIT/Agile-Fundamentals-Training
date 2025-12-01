@@ -59,7 +59,7 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 **Input** to the Sprint Planning is the refined Product Backlog. 
 
-**Outcome** to the Sprint Planning is that the team agrees on a clear Sprint Goal and understands how they will begin working toward it. This plan is written down in the Sprint Backlog, which shows what the team will work on during the Sprint.
+**Outcome** to the Sprint Planning is that the team agrees on a clear Sprint Goal and understands how they will begin working toward it. 
 
 :::::::::::::::::::::::::::::::::::::
 
