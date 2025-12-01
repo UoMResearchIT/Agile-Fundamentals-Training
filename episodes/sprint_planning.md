@@ -68,7 +68,7 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 If you are about to plan your **first sprint**, you can skip this section.
 
-Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during Srpint Retrospective Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
+Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during Sprint Retrospective Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
