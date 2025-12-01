@@ -43,7 +43,7 @@ The key participants of the Sprint planning meetings are P.O., the Development T
 - The Development Team needs to understand how they can or can't deliver that goal.
 - The Scrum Master chairs the meeting, and is responsible for making sure the meeting happens the timebox is understood.
 
-Sprint planning should be constrained no more than two hours for each week of the sprint. So, for example, the sprint planning meeting for a two-week sprint would be no longer than four hours.
+Sprint planning should be constrained to no more than two hours for each week of the sprint. So, for example, the sprint planning meeting for a two-week sprint would be no longer than four hours.
 
 ::::::::::::::::::::::::::::::::::::: callout
 
