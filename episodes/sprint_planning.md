@@ -251,7 +251,7 @@ As a team, review the Sprint Goal and the identified backlog items against the S
 
 ### 3.3.4. Create Sprint Backlog & Commit for the Next Sprint
 
-The Sprint Backlog is the set of user stories that the team commits to completing in the upcoming sprint. It is derived from the Sprint Goal and includes:
+The Sprint Backlog is the set of user stories that the team commits to completing in the upcoming sprint and it includes:
 
 - The user stories or product backlog items selected to achieve the Sprint Goal.
 - The effort estimates and priorities agreed on by the team.
