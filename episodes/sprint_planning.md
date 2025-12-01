@@ -45,12 +45,6 @@ The key participants of the Sprint planning meetings are P.O., the Development T
 
 Sprint planning should be constrained to no more than two hours for each week of the sprint. So, for example, the sprint planning meeting for a two-week sprint would be no longer than four hours.
 
-::::::::::::::::::::::::::::::::::::: callout
-
-So far, you have refreshed the concepts from the introductory presentation, including what a sprint is, the purpose of the sprint planning meeting, and the key participants involved.
-
-::::::::::::::::::::::::::::::::::::: 
-
 
 Here is a reminder of the slide that visualises the [Sprint Planning](../learners/reference.md#sprint-planning) meeting. 
 ![The Sprint Planning meeting](./fig/sprint_planning_from_slide.png){alt='Sprint Planning visualisation from slides'}
