@@ -41,7 +41,7 @@ The key participants of the Sprint planning meetings are P.O., the Development T
 
 - The P.O. defines the sprint goal (we will cover it in detail in the [section below](../episodes/sprint_planning.md#321define-the-sprint-goal)) based on the value that they seek and what backlog items contribute to that goal.
 - The Development Team needs to understand how they can or can't deliver that goal.
-- The Scrum Master chairs the meeting, and is responsible for making sure the meeting happens the timebox is understood.
+- The Scrum Master chairs the meeting, ensuring that the planning process is followed and that everybody participates and understands.
 
 Sprint planning should be constrained to no more than two hours for each week of the sprint. So, for example, the sprint planning meeting for a two-week sprint would be no longer than four hours.
 
