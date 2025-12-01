@@ -73,7 +73,7 @@ Before you jump into Sprint Planning, take a moment to remember the lessons from
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## **Challenge 1: Review Retrospective Actions (1 minutes)**
+## **Challenge 1: Review Retrospective Actions (1 minute)**
 
 1. Look at your _Retrospective Wall_ created at the end of the last sprint.
 2. Review the action plan so you remember what the team agreed to start, stop, and continue doing.
