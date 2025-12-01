@@ -64,7 +64,7 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 :::::::::::::::::::::::::::::::::::::
 
 
-## **3.2. Prepare for Sprint Planning Meeting**
+## **3.2. Prepare for the Sprint Planning Meeting**
 
 > **Note:** _If you are about to plan your **first sprint**, you can skip this section._
 
