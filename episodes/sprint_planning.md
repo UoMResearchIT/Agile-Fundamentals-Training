@@ -200,7 +200,7 @@ To play Planning Poker, the following steps are repeated for each priority Issue
 - Estimates are relative — compare tasks to each other, not to a fixed time.
 - **Example:** If Story B is roughly twice as complex as Story A, it gets about twice the points.
 - Story points help teams plan, address uncertainty or risk, and commit to achievable work, without bias or emotional attachment.
-- Story points reward team members for solving problems based on difficulty, not time spent. This keeps team members focused on shipping value, not spending time. 
+- Story points reward team members for solving problems based on difficulty, not time spent. 
 
 ::::::::::::::::::::::::::::::::::::: 
 
