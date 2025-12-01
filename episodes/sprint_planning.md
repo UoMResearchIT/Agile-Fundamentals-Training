@@ -268,7 +268,7 @@ Referring back to the introductory presentation, we can see that we now have the
 Now that the Sprint Goal is validated and effort estimates are known, it’s time to create your Kanban-style Sprint Backlog.
 
 1.	On a whiteboard or Flip chart (physical or digital), create four columns: _To Do, In Progress, Blocked, Done_.
-2.	Move all user stories and tasks that were validated against the Sprint Goal into the To Do column.
+2.	Move all user stories and tasks that were selected to go into the Sprint Backlog, into the To Do column.
 3.	As the sprint progresses (in the following episode), team members will move tasks from _To Do → In Progress → Done_ or _Blocked_ if required.
    
 **Further Instructions:**
