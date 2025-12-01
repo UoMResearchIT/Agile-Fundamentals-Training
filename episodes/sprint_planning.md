@@ -116,7 +116,7 @@ That’s where the sprint goal helps.
 
 A sprint goal explains the purpose of the sprint. It gives the team a shared objective and reminds everyone why the sprint is worth doing.
 
-As in this course, your goal has been to work toward a Minimum Viable Product (MVP) or first release. Remember that:
+So far in this course, your goal has been to work toward a Minimum Viable Product (MVP) or first release. Remember that:
 
 - You don’t have to finish all the MVP user stories in one sprint.
 - A release can include multiple sprints, depending on how much work is needed.
