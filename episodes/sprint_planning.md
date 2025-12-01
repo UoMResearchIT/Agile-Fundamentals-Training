@@ -83,7 +83,7 @@ Before you jump into Sprint Planning, take a moment to remember the lessons from
 :::::::::::::::::::::::::::::::::::::
 
 
-## 3.3. Condut a Sprint Planning 
+## 3.3. Conduct the Sprint Planning Session 
 
 
 In this section, we will take a closer look at the Sprint Planning process, how a Scrum team collaborates to plan a sprint, define what work will be done, and determine how it will be accomplished.
