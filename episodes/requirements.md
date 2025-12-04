@@ -36,8 +36,8 @@ How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 ::::::::::::::::::::::::::::::::::::::::::::::::
 --->
 
-## 1.	Defining the Product
-### 1.2.	Product Visioning
+## 2.1.	Defining the Product
+### 2.1.1.	Product Visioning
 In Agile, projects don’t start with long requirement documents. Instead, they begin with a Product Vision. The Product Vision explains the purpose of the product, the value it should deliver, and the people it is intended to serve.
 
 The Product Vision is usually introduced by the Product Owner at the start of a project to give everyone a shared sense of direction. It is owned by the Product Owner, but shaped together with stakeholders, customers, and business goals. The vision then acts as a guiding “north star”, helping the team stay focused throughout development.
@@ -74,7 +74,7 @@ While the PO shares the vision, the rest of the team listens actively and notes 
 :::::::::::::::::::::::::::::::::::::
 
 
-## 2. Product Backlog Creation as User Story Mapping 
+## 2.2. Product Backlog Creation as User Story Mapping 
 
 At this point, the Product Vision is clear — the why and who of the product — the next step is to move towards the what. We need a structured way of capturing the key insights about:
 
@@ -98,7 +98,7 @@ Here, we want to make backlog creation a joint effort. This approach ensures gen
 Now that we’ve established the importance of a collaborative approach, it’s time to put it into action. In the next section, we’ll explore how a User Story Map is structured. Through practical exercises, you’ll identify user activities, map user stories, and see how these form the foundation of the Product Backlog.
 
 
-### 2.1. Structure of User Story Map
+### 2.2.1. Structure of User Story Map
 
 User story map consists of two main layers. The top layer (backbone) displays main user actions, while the bottom layer contains detailed breakdowns of these actions. 
 
@@ -146,7 +146,7 @@ Key Point: Width shows the sequence of the user journey on the User Story Map, w
 
 ::::::::::::::::::::::::::::::::::::: 
 
-### 2.1.1. Core Components of User Story Map Structure
+### 2.2.1.1. Core Components of User Story Map Structure
 
 The user story map is built on several key components that work together to create a comprehensive view of your product. 
 
@@ -158,7 +158,7 @@ The user story map is built on several key components that work together to crea
   
 We’re going to explore each part of the User Story Map and see how it helps us build a Product Backlog. To make things easier to follow, we’ll use a sample product — ‘The Rental Booking Product’ (similar to Booking.com or Airbnb) — just to show you how each step works. This is only for illustration. After each step, you’ll then practise by applying the same method to our real product, Smart City. By the end, you’ll have created your own initial Product Backlog as a User Story Map.
 
-#### 2.1.1.1. User Personas
+#### 2.2.1.1.1. User Personas
 
 User personas are fictional representations of your actual users. They help teams deeply understand who they are building for.
 
@@ -193,7 +193,7 @@ Decide:
 :::::::::::::::::::::::::::::::::::::
 
 
-#### 2.1.1.2. Define User Activities
+#### 2.2.1.1.2. Define User Activities
 
 As mentioned earlier, the backbone of the story map consists of the main things users do when interacting with the product. These high-level user activities form the structure. This is also called users’ Goals.
 
@@ -210,7 +210,7 @@ User activities create the “why” behind your development efforts, while the 
 ![User Activities for Rental Booking product](./fig/USM-Activities.png){alt='User Activities for Rental Booking product.'} 
 
 
-#### 2.1.1.3. Identify Epics (Steps) from User Activities
+#### 2.2.1.1.3. Identify Epics (Steps) from User Activities
 
 Under each user activity, you’ll identify the specific features (epics) required to support that activity.
 
@@ -227,7 +227,7 @@ By identifying epics, you can:
 ![Epics for the Rental Booking product](./fig/USM-ActivitiesAndEpics.png){alt='Epics for the Rental Booking product.'} 
 
 
-#### 2.1.1.4. Break Down Epics into User Stories
+#### 2.2.1.1.4. Break Down Epics into User Stories
 
 User stories capture specific features or requirements from the user’s perspective. They describe the “who, what, and why” of each piece of functionality. Epics group related User Stories into higher-level feature areas. Breaking down an Epic into User Stories helps the team define smaller, actionable pieces of work that can be planned, developed, and delivered incrementally.
 
@@ -313,7 +313,7 @@ In your teams, have a go at the P.O. role
 :::::::::::::::::::::::::::::::::::::
 
 
-#### 2.1.1.5. Prioritisation of User Stories & Release Planning 
+#### 2.2.1.1.5. Prioritisation of User Stories & Release Planning 
 
 As so far we have created our User Story Map and identified our User Activities, Epics, and User Stories, in this section we will learn:
 
