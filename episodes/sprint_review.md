@@ -25,7 +25,7 @@ In this episode, you will learn how to prepare for and conduct a [Sprint Review 
 
 ## 5.2. Sprint Review Meetings
 
-A sprint review meeting is a fundamental ceremony in Agile development, specifically within the Scrum framework. It marks the end of a sprint typically a time-boxed period of two to four weeks, during which the development team delivers a potentially shippable increment of product functionality.
+A sprint review meeting is a fundamental ceremony in Agile development, specifically within the Scrum framework. It marks the end of a sprint, during which the development team delivers a potentially shippable increment of product functionality.
 
 In a sprint review, the Scrum Team and stakeholders gather to review and demonstrate the work completed during the sprint. This provides an opportunity to showcase the features developed, gather feedback, and ensure alignment with the product vision and requirements.
 
