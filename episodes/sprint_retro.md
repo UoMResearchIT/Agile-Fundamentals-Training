@@ -95,7 +95,7 @@ Ensure that participants practise calculating their sprint velocity in at least 
 
 ## Challenge 1: Review Previous Retrospective Actions (2 minutes)
 
-Before jumping into the conducting retrospective meeting for current sprint, the Scrum Master should lead a short review of the action items agreed during the previous sprint’s retrospective.
+Before jumping into the retrospective meeting for the latest sprint, the Scrum Master should lead a short review of the action items agreed during the previous sprint retrospective.
 
 **Step 1. Display the previous retrospective’s action list** (from the *“What changes can we make?”* column).
 
