@@ -23,7 +23,7 @@ exercises: 0
 In this episode, you will learn how to prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review).
 
 
-## 5.2. Sprint Review Meetings
+## 5.2. Sprint Review Meeting
 
 A sprint review meeting is a fundamental ceremony in Agile development, specifically within the Scrum framework. It marks the end of a sprint, during which the development team delivers a potentially shippable increment of product functionality.
 
@@ -38,7 +38,7 @@ In a sprint review, the Scrum Team and stakeholders gather to review and demonst
 
 ![The Sprint Review meeting](./fig/sprint_review_meeting.png){alt='Sprint Review Meeting visualisation from slides'}
 
-## 5.3. Conduct a Sprint Review
+## 5.3. Conduct a Sprint Review Meeting
 
 Before conducting a sprint review meeting, you need to plan the review in advance. For example, decide which items will be reviewed and discussed. 
 
@@ -51,7 +51,7 @@ Before conducting a sprint review meeting, you need to plan the review in advanc
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1: Prepare for a Sprint Review (4 minutes)
+## Challenge 1: Prepare for a Sprint Review Meeting (4 minutes)
 
 In your teams,
 
@@ -168,7 +168,7 @@ This provides an opportunity to celebrate the development team's accomplishments
 
 ::::::::::::::::::::::::::::::::::::: challenge 
  
-## CHALLENGE 3: “Spotlight Moment” (2 minutes)
+## CHALLENGE 4: “Spotlight Moment” (2 minutes)
 
 Each team member including Scrum Master must point out one thing another teammate did that they find impressive, whether it’s a task, contribution, or positive behavior.
 
