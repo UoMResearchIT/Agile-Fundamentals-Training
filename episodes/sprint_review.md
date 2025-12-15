@@ -136,7 +136,7 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 ![Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"](./fig/USM-Example-Complete-new-bug-example-scenario.png){alt='Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"'}
 
   
-### 5.3.3. Revisit Sprint Goal and Check the Alignment of the Completed Work With Product Vision
+### 5.3.3. Revisit the Sprint Goal and Check the Alignment of the Completed Work With the Product Vision
 
 During the Sprint Review, the Scrum Team and stakeholders take a close look at how much progress was made toward the sprint goal. They also check whether the work completed fits with the overall product vision. This helps make sure the team is on the right track and that what’s being built is moving the product in the right direction.
 
