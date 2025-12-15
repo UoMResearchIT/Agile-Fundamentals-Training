@@ -76,11 +76,11 @@ Ensure that participants practise calculating their sprint velocity in at least 
 - **For subsequent sprints:**  
   Sprint velocity should be calculated as the **average of all previous sprint velocities**.
 
-## Steps to Follow
+## Ensure the following, as the team calculates velocity
 
-1. Create a list of all user stories that are fully completed. These are stories that have met all acceptance criteria and have been approved by both the Scrum Master and Product Owner.
-
-2. Exclude partially completed stories: If a user story is only 90% complete, it should **not** be considered finished. Move it to the next sprint and re-evaluate the story points based on the remaining work.
+1. The team should create a list of all user stories that are fully completed.
+2. These must be stories that have met all acceptance criteria and have been approved by both the Scrum Master and Product Owner.
+3. Exclude partially completed stories: If a user story is only 90% complete, it should **not** be considered finished. Move it to the next sprint and re-evaluate the story points based on the remaining work.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
