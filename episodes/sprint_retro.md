@@ -40,13 +40,9 @@ Their purpose is to help the team reflect, learn, and continuously improve.
 
 **Benefits of sprint retrospectives**
 
-1.	Achieve continuous improvement
+1.	Achieve continuous improvement: Building an action plan and following up on it in future meetings is critical for growth.
 
-Building an action plan and following up on it in future meetings is critical for growth.
-
-2.	Improve team reflexivity
-
-Reflexivity is the extent to which team members collectively reflect upon the team's objectives, strategies, and processes and adapt them to current or anticipated circumstances.
+2.	Improve team reflexivity: Reflexivity is the extent to which team members collectively reflect upon the team's objectives, strategies, and processes and adapt them to current or anticipated circumstances.
 
 
 
@@ -93,7 +89,7 @@ Ensure that participants practise calculating their sprint velocity in at least 
 
 **IMPORTANT:** Skip this challnege if you are in the first sprint. 
 
-## Challenge 1: Review Previous Retrospective Actions (2 minutes)
+# Challenge 1: Review Previous Retrospective Actions (2 minutes)
 
 Before jumping into the retrospective meeting for the latest sprint, the Scrum Master should lead a short review of the action items agreed during the previous sprint retrospective.
 
