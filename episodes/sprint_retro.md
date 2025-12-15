@@ -32,7 +32,7 @@ Their purpose is to help the team reflect, learn, and continuously improve.
 
 **A retrospective aims to:**
 
-- Evaluate how the previous sprint iteration or work item went — focusing on team dynamics (individuals, interactions), processes, tools, and their Definition of Done.
+- Evaluate how the previous sprint iteration or work item went — focusing on team dynamics, processes, tools, and their Definition of Done.
 - Identify, articulate, and prioritise what went well and what didn’t.
 - Create and implement a plan for improving the way the team works.
 
