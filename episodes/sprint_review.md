@@ -108,7 +108,7 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 
 **Step 2:** Verify, Collect, and Process Feedback
 
-- Stakeholders (Product Owner in this training) check whether each story meets its acceptance criteria:
+- Stakeholders (Product Owner in this training) check whether the work presented for each story meets the story's acceptance criteria:
   
   - All criteria met → success confirmed  
   - Some criteria not met → note bugs  
