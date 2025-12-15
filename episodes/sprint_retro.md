@@ -130,7 +130,7 @@ Prepare a Retrospective Wall, clearly labelled with the sprint name and three co
 - **What went wrong?**
 - **What changes can we make?** (Actions)
 
-> **Note:** Use an online collaboration tool for remote teams or a physical board/wall for teams meeting in person.
+> **Note:** For remote teams, use the agreed online collaboration tool. For in-person teams, use the physical board/wall provided.
 
 
 **Step 2. Gather Input from Team Members**
