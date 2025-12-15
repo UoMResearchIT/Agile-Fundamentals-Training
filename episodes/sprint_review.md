@@ -14,7 +14,7 @@ exercises: 0
 :::::::::::::::::::::::::::::::::::::: questions 
 
 - How do we conduct Sprint Review meetings?
-- What do this meeting achieve?
+- What does this meeting achieve?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
