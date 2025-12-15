@@ -178,8 +178,8 @@ Identify the **top three items** with the most votes and discuss each one, focus
 
 **Step 7. Review Action Items**
 
-- The Scrum Master reviews the actions at the next Sprint Planning session to keep all action items visible before planning the sprint and to ensure accountability.
-- These actions should also be reviewed at the start of the next retrospective to confirm what has been completed and what still needs attention.  
+- The Scrum Master will review the actions at the next Sprint Planning meeting to keep all action items visible during that session and to ensure they are addressed.
+- These actions should also be reviewed at the start of the next retrospective meeting to confirm what has been completed and what still needs attention.  
 - The Scrum Master is responsible for ensuring that priority items are progressed and ideally completed by the time the next retrospective is held.
 
 ::::::::::::::::::::::::::::::::::::: 
