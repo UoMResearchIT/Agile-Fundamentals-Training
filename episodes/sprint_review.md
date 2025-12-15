@@ -164,7 +164,7 @@ During the Sprint Review, the Scrum Team and stakeholders take a close look at h
 
 ### 5.3.4. Celebration of Achievements
 
-It provides an opportunity to celebrate the development team's accomplishments and acknowledge their hard work and dedication.
+This provides an opportunity to celebrate the development team's accomplishments and acknowledge their hard work and dedication.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
  
