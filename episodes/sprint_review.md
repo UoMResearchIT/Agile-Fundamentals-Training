@@ -31,7 +31,7 @@ In a sprint review, the Scrum Team and stakeholders gather to review and demonst
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-**Important:** Anyone can be the facilitator of the Sprint Review; they can be a member of the Scrum Team, one of the stakeholders, or someone not involved in the project at all. Often, the Product Owner (P.O.) facilitates the Sprint Review since they are the stakeholder representatives for the Scrum Team during the Sprint and they are often best at speaking the customer’s language.
+**Important:** Anyone can be the facilitator of the Sprint Review; they can be a member of the Scrum Team, one of the stakeholders, or someone not involved in the project at all. Often, the Product Owner (P.O.) facilitates the Sprint Review since they are the stakeholders' representatives for the Scrum Team during the Sprint and they are often best at speaking the customer’s language.
 
 ::::::::::::::::::::::::::::::::::::: 
 
