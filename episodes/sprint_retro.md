@@ -149,7 +149,7 @@ Prepare a Retrospective Wall, clearly labelled with the sprint name and three co
 
 **Step 5. Discuss the Top Issues**
 
-Identify the **top three items** with the most votes and discuss each one, focusing on:
+Identify the **top two items** with the most votes and discuss each one, focusing on:
 
 - Why it happened  
 - How it affected the sprint  
@@ -157,7 +157,7 @@ Identify the **top three items** with the most votes and discuss each one, focus
 
 > **Note:** Keep the discussion solution-focused and time-boxed.
 
-**Step 6. Select Key Actions and Create an Action Plan (2 minutes)**
+**Step 6. Select Key Actions and Create an Action Plan**
 
 - Agree on clear and achievable action items that address the top issues.  
 - Add these to the **“What changes can we make?”** column and assign an owner for each.
