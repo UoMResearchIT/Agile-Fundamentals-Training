@@ -73,7 +73,7 @@ Ensure that participants practise calculating their sprint velocity in at least 
 - **For subsequent sprints:**  
   Sprint velocity should be calculated as the **average of all previous sprint velocities**.
 
-## Ensure the following, as the team calculates velocity
+**Ensure the following, as the team calculates velocity**
 
 1. The team should create a list of all user stories that are fully completed.
 2. These must be stories that have met all acceptance criteria and have been approved by both the Scrum Master and Product Owner.
@@ -97,6 +97,7 @@ Before jumping into the retrospective meeting for the latest sprint, the Scrum M
 **Step 1. Display the previous retrospective’s action list** (from the *“What changes can we make?”* column).
 
 **Step 2. Review each action item briefly**, confirming:
+
    - Whether it has been completed  
    - Whether it is still in progress  
    - Whether it requires further discussion or new actions  
@@ -104,6 +105,7 @@ Before jumping into the retrospective meeting for the latest sprint, the Scrum M
 **Step 3. Celebrate completed actions** and acknowledge improvements achieved.
 
 **Step 4. Highlight any actions that were not completed** and discuss whether they should:
+
    - Be carried forward  
    - Be re-defined  
    - Be dropped if no longer relevant  
@@ -147,7 +149,7 @@ Prepare a Retrospective Wall, clearly labelled with the sprint name and three co
 
 **Step 5. Discuss the Top Issues**
 
-Identify the **top three items** with the most votes and discuss each one, focusing on:
+Identify the **top two items** with the most votes and discuss each one, focusing on:
 
 - Why it happened  
 - How it affected the sprint  
@@ -155,7 +157,7 @@ Identify the **top three items** with the most votes and discuss each one, focus
 
 > **Note:** Keep the discussion solution-focused and time-boxed.
 
-**Step 6. Select Key Actions and Create an Action Plan (2 minutes)**
+**Step 6. Select Key Actions and Create an Action Plan**
 
 - Agree on clear and achievable action items that address the top issues.  
 - Add these to the **“What changes can we make?”** column and assign an owner for each.
