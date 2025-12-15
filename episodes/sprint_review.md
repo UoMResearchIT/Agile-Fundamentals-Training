@@ -55,7 +55,7 @@ Before conducting a sprint review meeting, you need to plan the review in advanc
 
 In your teams,
 
-1. Review Sprint Backlog
+1. Review the Sprint Backlog
 
    - Look at all stories or features completed during the sprint.
    - Identify which ones meet the "_Definition of Done_" and are ready for review.
