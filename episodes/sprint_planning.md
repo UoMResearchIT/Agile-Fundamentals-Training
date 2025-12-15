@@ -1,103 +1,283 @@
 ---
 title: "Sprint Planning"
-teaching: 20
+teaching: 30
 exercises: 0
 ---
 
-<!---
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
-- How do we conduct Sprint Planning meetings?
+- How to conduct Sprint Planning meetings?
 - How is the Sprint Backlog created?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Learn how a new Sprint is created, using [GitHub Projects](..learners/reference.md#github-project)
-- Decompose Stories and [Epics](../learners/reference.md#epic) into Tasks and Sub-Tasks
-- Use Planning Poker to estimate the size of tasks
-- Learn to estimate how much work can be done in a sprint, as a team
+By the end of this chapter, you will be able to:
+
+- Understand the purpose and structure of a Sprint Planning meeting in Scrum.
+- Define a clear and achievable Sprint Goal using the SMART criteria.
+- Identify candidate backlog items that align with the Sprint Goal.
+- Estimate effort or complexity for each user story using Planning Poker or T-Shirt sizing.
+- Validate the Sprint Goal and sprint scope based on effort estimates.
+- Create a Sprint Backlog and commit to the sprint, including tasks and priorities.
+- Collaborate effectively as a Scrum Team to plan and commit to a realistic sprint.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
---->
 
-## Introduction
-At the beginning of each sprint cycle, the [Development Team](../learners/reference.md#development-team), Project Manager ([Scrum Master](../learners/reference.md#scrum-master)) and [Product Owner](../learners/reference.md#product-owner) will attend a [Sprint Planning](../learners/reference.md#sprint-planning) meeting, to agree the scope of the upcoming [Sprint](../learners/reference.md#sprint). More detail on this event can be found in the [Sprint Planning section of the handbook](../learners/handbook.md#sprint-planning).
 
-Where an RSE is working on a project at 40%, work must be planned in 4-week "Sprints" (equivelant to 8 days of 
-effort for one RSE). This ensures that the customer ([Product Owner](../learners/reference.md#product-owner)) is regularly engaged and progress is kept under review by the Project Manager ([Scrum Master](../learners/reference.md#scrum-master)). 
+## 3.1. Introduction
 
-- The [Product Owner](../learners/reference.md#product-owner) will share the highest priority [Issues](../learners/reference.md#issue-github) (Stories and Tasks) and possibly [Epics](../learners/reference.md#epic) too. 
-- The [Scrum Master](../learners/reference.md#scrum-master) (Project Manager G7 RSE) chairs the meeting, ensures the procedure is followed and gets everyone to agree the sprint's start and end dates. 
-- The [Development Team](../learners/reference.md#development-team) decompose the [Epics](../learners/reference.md#epic), [Stories](../learners/reference.md#user-story) and [Tasks](../learners/reference.md#task) into further Tasks and sub-tasks where required. They collectively assign story points (amount of effort required to complete) to each task. They then use the priority scores and story points to estimate what tasks will be added the upcoming sprint.
-- Collectively, the [Scrum Team](../learners/reference.md#scrum-team) decide on a [Sprint Goal](../learners/reference.md#sprint-goal) that embodies what is to be achieved during the sprint. 
+To recap from previous Chapters, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#1defining-the-product) phase to defining and organising stakeholder needs through the Product Backlog. You worked with the Product Owner (P.O.) to translate these insights into clear, prioritised User Stories. Through [Backlog Refinement](../episodes/backlog_refinement.md), you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
+
+Now, it’s time to move forward. In this next chapter, you’ll learn how to take that refined Product Backlog and plan your Sprint. In Scrum, a sprint is a short, time-boxed period during which the Scrum Team works to complete a set of product backlog items. Sprints typically last two to four weeks. 
+
+Sprint planning is a Scrum event held at the beginning of a sprint to set expectations for upcoming work. The team collaborates to define sprint goals, determine what work can be accomplished within the sprint, and outline the steps for completing the necessary tasks. 
+
+The key participants of the Sprint planning meetings are P.O., the Development Team and Scrum Master. 
+
+- The P.O. defines the sprint goal (we will cover it in detail in the [section below](../episodes/sprint_planning.md#321define-the-sprint-goal)) based on the value that they seek and what backlog items contribute to that goal.
+- The Development Team needs to understand how they can or can't deliver that goal.
+- The Scrum Master chairs the meeting, ensuring that the planning process is followed and that everybody participates and understands.
+
+Sprint planning should be constrained to no more than two hours for each week of the sprint. So, for example, the sprint planning meeting for a two-week sprint would be no longer than four hours.
+
 
 Here is a reminder of the slide that visualises the [Sprint Planning](../learners/reference.md#sprint-planning) meeting. 
 ![The Sprint Planning meeting](./fig/sprint_planning_from_slide.png){alt='Sprint Planning visualisation from slides'}
-The following challenges will walk us through this process.
 
-## Creating new Sprint Iterations in GitHub
-Each new sprint [Iteration](../learners/reference.md#iteration) needs to be added to the [GitHub Project](../learners/reference.md#github-project) manually, with the sprint's start and end dates added. To do this, in your [GitHub Project](../learners/reference.md#github-project)'s web-page, click on the ellipse ("...") on the top right-hand side. Select 'Settings' and then select 'Sprints' on the left-hand column of the 'Settings' page. On the 'Sprint Field Settings' page, select 'Add Iteration' and set the start and end dates of the new sprint. 
+::::::::::::::::::::::::::::::::::::: callout
 
-It's easy to edit the dates of a sprint by clicking directly on the start and end dates, in the 'Sprint Field Settings' page.
+**Input** to the Sprint Planning is the refined Product Backlog. 
+
+**Outcome** to the Sprint Planning is that the team agrees on a clear Sprint Goal and understands how they will begin working toward it. 
+
+:::::::::::::::::::::::::::::::::::::
+
+
+## **3.2. Prepare for the Sprint Planning Meeting**
+
+> **Note:** _If you are about to plan your **first sprint**, you can skip this section._
+
+Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during Sprint Retrospective Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 1: Create a Sprint in your GitHub Project.
 
-- Scrum Master: in your [GitHub Project](../learners/reference.md#github-project), create a new Sprint/[Iteration](../learners/reference.md#iteration). For this workshop, we will use today's date as the start and end dates in the Day-1 sprint, and for Day-2 we will use that days date for the morning sprint and the day after's date for the afternoon sprint. 
+## **Challenge 1: Review Retrospective Actions (1 minute)**
 
-Normally the sprint start and end dates would be 4 weeks apart starting on the day of the [Sprint Planning](../learners/reference.md#sprint-planning). 
+1. Look at your _Retrospective Wall_ created at the end of the last sprint.
+2. Review the action plan so you remember what the team agreed to start, stop, and continue doing.
+3. Keep these actions in mind throughout the upcoming sprint and actively work on them as a team.
+4. **Scrum Master:** It is your responsibility to remind the team of these commitments and help ensure improvements to team dynamics, processes, and tools are followed through.
 
-::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::
+
+
+## 3.3. Conduct the Sprint Planning Session 
+
+
+In this section, we will take a closer look at the Sprint Planning process, how a Scrum team collaborates to plan a sprint, define what work will be done, and determine how it will be accomplished.
+
+The main steps in the sprint planning meeting are:
+
+1.	Define the Sprint Goal
+2.	Identify candidate backlog items
+3.	Estimate Effort / Story Points
+4.	Create the Sprint Backlog & Commit for the Next Sprint
+   
+We will explore each of these activities in detail below, with hands-on exercises to practice and understand them. You will also see examples using the same "Rental Booking" product featured in [Chapter 1]((../episodes/requirements.md#1defining-the-product)) for demonstration purposes.
+
+::::::::::::::::::::::::::::::::::::: callout
+
+**It is worth noting that:**
+
+- Steps 2, 3, and 4 in the Sprint Planning Process are iterative: after estimating effort, the team may need to adjust which backlog items are included.
+- Sometimes iteration may loop back to Step 1 (Define the Sprint Goal) if major adjustments affect what can realistically be achieved.
+- During the Sprint Planning session, the Sprint Goal is not fixed; it should be validated and updated if necessary, before the sprint begins.
+
+::::::::::::::::::::::::::::::::::::: 
+
+
+
+### 3.3.1.	Define the Sprint Goal
+
+During sprint planning, teams can easily get stuck discussing small details, like which task to do first, who should do it, and how long it will take.
+That’s where the sprint goal helps.
+
+A sprint goal explains the purpose of the sprint. It gives the team a shared objective and reminds everyone why the sprint is worth doing.
+
+So far in this course, your goal has been to work toward a Minimum Viable Product (MVP) or first release. Remember that:
+
+- You don’t have to finish all the MVP user stories in one sprint.
+- A release can include multiple sprints, depending on how much work is needed.
+
+Creating the sprint goal is the P.O.’s responsibility, but it should be done together with the whole Scrum Team, including the Development Team, Scrum Master, and Product Owner.
+
+The concept of SMART plays an important role in setting sprint goals. SMART stands for
+
+- Specific
+- Measurable
+- Achievable
+- Relevant
+- Time-bound
+
+Following SMART ensures that you set attainable goals that provide measurable results and contribute to your larger organizational objectives.
+
+**You can see examples of sprint goals for the "Rental Booking" product in image below:**
+
+![Examples of Sprint Goals for Rental Booking product](./fig/USM-Just-Sprint-Goals.png){alt='Examples of Sprint Goals for Rental Booking product'}
+
+### 3.3.2.	Identify Candidate Backlog Items
+
+Once the Sprint Goal is clear, the next step is to identify the user stories that will help achieve it. The P.O. presents the high-priority items from the product backlog, and the team discusses which ones best support the Sprint Goal. 
+
+**Examples of candidate backlog items for the Sprint Goals defined for the "Rental Booking" product are shown in the image below:**
+
+![Candidate Backlog Items Supporting Rental Booking Sprint Goals](./fig/USM-Sprint-Goal-Identified-UserStories.png){alt='Candidate Backlog Items Supporting Rental Booking Sprint Goals'}
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 2: Decompose Issues into Tasks / Sub-tasks
-- Each team of [Developers](../learners/reference.md#developer) break down all of the [Epics](../learners/reference.md#epic), Stories and Tasks on your [GitHub Project](../learners/reference.md#github-project) backlog list into Tasks and Sub-tasks, where possible.
-- For the first sprint, include a task to update/develop the architectural design using C4 so you know what you are building before you build it!
-- Add any new Tasks and Sub-tasks to your [GitHub Project](../learners/reference.md#github-project).
-- Scrum Masters: Be sure to check that everyone on the [Development Team](../learners/reference.md#development-team) is involved in this process.
+
+## Challenge 2: Define the Sprint Goal & Identify Candidate Backlog Items (7 minutes)
+
+As a team, work with your P.O. to define a clear Sprint Goal.
+
+**Decide:**
+
+- What specific capability or outcome should be delivered by the end of this sprint?
+- How will we measure whether the Sprint Goal has been achieved?
+- Is the goal realistic given the sprint duration?
+
+**Identify Candidate Backlog Items:**
+
+- Review the product backlog and identify the user stories that will contribute to achieving the Sprint Goal.
+- Discuss and agree on a shared Sprint Goal that everyone understands and supports.
+
+**Further Instructions:**
+
+- Scrum Masters: Ensure that all team members actively participate in the discussion.
+- Make sure the Sprint Goal follows the SMART criteria described above in section 1.
+
 ::::::::::::::::::::::::::::::::::::
 
-## Using Planning Poker to assign Story Points
-Planning poker is a game used to obtain a consensus on how long each [Issue](../learners/reference.md#issue-github) will take to be completed. Each team member has a set of poker cards with a time estimation written on the back (e.g. 'don't know', 'infinity', 0, ½, 1, 3, 5, 10, 13, 20, 50, 100', or this game can be improvised with other measurements, e.g. T-Shirt sizes: 'xs', 's', 'm', 'l', 'xl' or a subset of the numbers can be used to simplify and/or speed up the process). 
+### 3.3.3.	Estimate Effort / Story Points
+   
+Sprint planning requires some level of estimation. Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less time, while larger numbers (e.g., 20 or 50) indicate that the story will take more time.
+
+This game can also be improvised using other measurements, such as T-Shirt sizes: ‘XS’, ‘S’, ‘M’, ‘L’, ‘XL’. A subset of numbers can also be used to simplify or speed up the estimation process.
+
+::::::::::::::::::::::::::::::::::::callout:
+
+A team can only make estimations based on what they have learnt so far. As more sprints are completed, the team's ability to predict and reach a consensus on how long tasks will take will improve.
+
+::::::::::::::::::::::::::::::::::::
+
+
 
 ![A Typical set of Planning Poker cards](fig/poker.jpg){alt='Planning Poker cards.'}
 
 To play Planning Poker, the following steps are repeated for each priority Issue:
 
-1.	Each player estimates the relative time that the task will take and plays the respective card face-down, so nobody can see. 
-1.	When every player has played a card, they are all turned over simultaneously and the answers compared. Team members are invited to explain why they chose their estimates, particularly those with very different answers to the rest of the team.
-1.	Steps 1 and 2 are repeated until a consensus is reached amongst the whole team.
-1.	The agreed time estimate (in days or story points) is added to the Issue under the "Story Point Estimate" field.
-If it is likely that a consensus is not going to be reached after a few rounds, then the Issue can be shelved as the uncertainty around it is just too high for it to be planned at that time. It is likely that a secondary task will need to be generated on the backlog to explore options that may bring greater clarity to the estimate.
+1.	Each player estimates the relative time that the User Story will take and plays the respective card face-down, so nobody can see.
+2.	When every player has played a card, they are all turned over simultaneously and the answers compared. Team members are invited to explain why they chose their estimates, particularly those with very different answers to the rest of the team.
+3.	Steps 1 and 2 are repeated until a consensus is reached amongst the whole team.
+4.	The agreed time estimate (in days or story points) is added to the User Story. 
+
+::::::::::::::::::::::::::::::::::::: callout
+
+**When Consensus Cannot Be Reached**
+
+If it is likely that a consensus is not going to be reached after a few rounds, then the User Story can be shelved as the uncertainty around it is just too high for it to be planned at that time. It is likely that a secondary task will need to be generated on the product backlog to explore options that may bring greater clarity to the estimate.
+
+:::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::: callout
+
+**Important things about Story Points**
+
+- Story points measure effort, complexity, and uncertainty, not exact hours or days.
+- Estimates are relative — compare tasks to each other, not to a fixed time.
+- **Example:** If Story B is roughly twice as complex as Story A, it gets about twice the points.
+- Story points help teams plan, address uncertainty or risk, and commit to achievable work, without bias or emotional attachment.
+- Story points reward team members for solving problems based on difficulty, not time spent. 
+
+::::::::::::::::::::::::::::::::::::: 
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 3: Use Planning Poker to estimate story points
-- Look for a field in your project backlog called "Effort Estimate". (It should already exist in the Project, but might not be visible on the default view.) 
-You can have this field as a number, or modify it to use a "Single select" option to pre-define which values users can enter.
-- Obtain a packet of Planning Poker cards for your team, and divide them out between each [Development Team](../learners/reference.md#development-team) member.
-(Each [Developer](../learners/reference.md#developer) should have a full set of agreed numbers.)
-- Then, for each [Issue](../learners/reference.md#issue-github) (starting with the high priority ones), decide on the required effort in story points, by performing the steps described above. 
-- Populate the "Effort Estimate" field with this value.
-- You can stop once you have estimated enough issues to fill a sprint.
+
+## Challenge 3: Estimate Effort / Story Points (10 minutes)
+
+As a team, estimate the effort required for the selected candidate user stories in relation to your Sprint Goal from [Challenge 1](../episodes/sprint_planning.md#challenge-1-define-the-sprint-goal-7-minutes) above.
+
+**Decide**
+
+- How much effort or complexity does each story represent?
+- Use Planning Poker (or T-Shirt sizing) to reach a team consensus on each story’s estimate.
+
+Follow the steps of the Planning Poker game outlined above (1–4).
+
+**Further Instructions:**
+
+- If a consensus cannot be reached after a few rounds, set the story aside and create a secondary task to clarify it later.
+- **Scrum Masters:** Ensure all team members participate, explain their reasoning, identify any risks that could make the story complex, and work toward a collaborative decision after listening to everyone.
+
 ::::::::::::::::::::::::::::::::::::
+
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 4: Select Issues for the next Sprint
 
-- Everyone: decide on a [Sprint Goal](../learners/reference.md#sprint-goal), that the [Scrum Team](../learners/reference.md#scrum-team) will work towards. Remember, the first sprint should include the creation of a design and a C4 diagram as part of the design of the product.
-- [Development Team](../learners/reference.md#development-team): decide together which [Issues](../learners/reference.md#issue-github) will be put into the next Sprint. It's better to overload the Sprint slightly, in case some Issues get blocked or they are completed quicker than expected. Any unfinished items can be moved into the following sprint at the next [Sprint Planning](../learners/reference.md#sprint-planning) session if they remain relevant.
-- Update the "Sprint" field for each Issue, in your [GitHub Project](../learners/reference.md#github-project) and set it to the new upcoming Sprint number (that your team added previously).
+## Challenge 4: Validate Sprint Goal & Sprint Scope (5 minutes)
 
+As a team, review the Sprint Goal and the identified backlog items against the Sprint Goal in light of your effort estimates.
+
+**Decide:**
+
+- Based on your estimates, can all the identified items/User Stories realistically be completed within the sprint duration?
+- If the sprint seems overloaded, discuss and negotiate with the P.O. to:
+  - Remove or defer some backlog items
+  - Adjust the Sprint Goal if necessary
+
+**Further Instructions:**
+
+- **Scrum Masters:** Facilitate the discussion to ensure everyone participates.
+- Focus on achieving a realistic, committed plan rather than trying to fit everything in.
 
 ::::::::::::::::::::::::::::::::::::
 
-We now have a current Sprint in the [GitHub Project](../learners/reference.md#github-project) with a populated [Sprint Backlog](../learners/reference.md#sprint-backlog) of stories and tasks. We have a [Sprint Goal](../learners/reference.md#sprint-goal) to aim for and the Sprint is now ready to begin.
+
+### 3.3.4. Create Sprint Backlog & Commit for the Next Sprint
+
+The Sprint Backlog is the set of user stories that the team commits to completing in the upcoming sprint and it includes:
+
+- The user stories or product backlog items selected to achieve the Sprint Goal.
+- The effort estimates and priorities agreed on by the team.
+
+The process so far defining the Sprint Goal, selecting candidate backlog items, estimating effort, and validating scope has laid the foundation for creating a realistic, actionable sprint backlog.
+
+Referring back to the introductory presentation, we can see that we now have the information required to create the kanban style sprint backlog, as shown below:
+
+![The Sprint Backlog Kanban Board](./fig/sprint_backlog_kanban.png){alt='Kanban Style Sprint Backlog visualisation from slides'}
+
+
+::::::::::::::::::::::::::::::::::::: challenge 
+
+## Challenge 5: Create the Sprint Backlog & Commit for the Next Sprint (5 minutes)
+
+Now that the Sprint Goal is validated and effort estimates are known, it’s time to create your Kanban-style Sprint Backlog.
+
+1.	On a whiteboard or Flip chart (physical or digital), create four columns: _To Do, In Progress, Blocked, Done_.
+2.	Move all user stories and tasks that were selected to go into the Sprint Backlog, into the To Do column.
+3.	As the sprint progresses (in the following episode), team members will move tasks from _To Do → In Progress → Done_ or _Blocked_ if required.
+   
+**Further Instructions:**
+
+- Scrum Masters: Ensure all team members agree on the stories in the Sprint Backlog and understand each one.
+
+::::::::::::::::::::::::::::::::::::
+
 
 ![The Sprint Backlog](./fig/sprint_backlog.png){alt='Sprint Backlog visualisation from slides'}
 
@@ -105,9 +285,9 @@ We now have a current Sprint in the [GitHub Project](../learners/reference.md#gi
 
 - At the start of each sprint, there is a [Sprint Planning](../learners/reference.md#sprint-planning) Meeting
 - The Sprint Planning Meeting is attended by the [Scrum Team](../learners/reference.md#scrum-team): The [Product Owner](../learners/reference.md#product-owner), [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team)
-- The [Product Owner](../learners/reference.md#product-owner) ensures that the highest priority [Issues](../learners/reference.md#issue-github) are highlighted.
-- The Development Team decide on the highest priority Issues, break them down into smaller tasks where necessary.
-- The Development Team add a story point estimate for each task. One way to do this is by playing Planning Poker.
-- The Development Team collectively decide on which tasks will go into the upcoming Sprint and agree to a [Sprint Goal](../learners/reference.md#sprint-goal).
+- The [Product Owner](../learners/reference.md#product-owner) ensures that the highest priority User Stories are highlighted.
+- The Development Team decide on the highest priority User Stories, break them down into smaller tasks where necessary.
+- The Development Team add a story point estimate for each User Story. One way to do this is by playing Planning Poker.
+- The Development Team collectively decide on which User Stories will go into the upcoming Sprint and agree to a [Sprint Goal](../learners/reference.md#sprint-goal).
 
 ::::::::::::::::::::::::::::::::::::::::::::::::

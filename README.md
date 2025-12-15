@@ -36,12 +36,11 @@ This indicates that the maintainers will welcome pull requests fixing such issue
 
 Current maintainers of this lesson (in alphabetical order) are:
 
-* [Ann Gledson](https://github.com/annannfryingpan)
-* [Adrian Harwood](https://github.com/aharwood2)
+* [Adina Rahim](https://github.com/Adina-Rahim)
 
 ## Contact
 
-If you have any questions, contact [@annannfryingpan](https://github.com/annannfryingpan)
+If you have any questions, contact [@Adina-Rahim](https://github.com/Adina-Rahim)
 
 
 
