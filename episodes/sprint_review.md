@@ -115,7 +115,7 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
   - New ideas or enhancements  
 
 - The team records any bugs or enhancements on Post-its.  
-- **Enhancements** are added directly to the Product Backlog exists as a User Story Map.  
+- **Enhancements** are added directly to the Product Backlog (User Story Map).  
 - **Bugs are handled as follows:**
   
   - If the bug arises because the story did not meet its acceptance criteria, write it on the same Post-it if there is space, or use a new Post-it attached to the original story, labeled as “bug” and move the story back to the Product Backlog.  
