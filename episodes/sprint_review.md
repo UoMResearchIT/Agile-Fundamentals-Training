@@ -168,7 +168,7 @@ This provides an opportunity to celebrate the development team's accomplishments
 
 ::::::::::::::::::::::::::::::::::::: challenge 
  
-## CHALLENGE 3: “Spotlight Moment” (2 minutes)
+## CHALLENGE 4: “Spotlight Moment” (2 minutes)
 
 Each team member including Scrum Master must point out one thing another teammate did that they find impressive, whether it’s a task, contribution, or positive behavior.
 
