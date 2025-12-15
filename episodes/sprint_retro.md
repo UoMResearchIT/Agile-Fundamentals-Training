@@ -68,7 +68,7 @@ Reflexivity is the extent to which team members collectively reflect upon the te
 
 # Instructor Notes: Practising Sprint Velocity Calculation
 
-Ensure that participants practise calculating their sprint velocity in at least **one sprint**. And derive their retro imporvement list during retro meeting in Challnege 2 around it.
+Ensure that participants practise calculating their sprint velocity in at least **one sprint**. Then encourage the team to think about velocity when creating the retro improvement list (during the retro meeting in Challenge 2).
 
 - **After the first sprint:**  
   During the retrospective, the team can calculate sprint velocity by **summing the story points of all completed user stories**. The total represents the sprint velocity for that sprint.
