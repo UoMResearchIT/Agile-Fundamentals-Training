@@ -88,9 +88,9 @@ Ensure that participants practise calculating their sprint velocity in at least 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-**IMPORTANT:** Skip this challnege if you are in the first sprint. 
-
 # Challenge 1: Review Previous Retrospective Actions (2 minutes)
+
+**IMPORTANT:** Skip this challnege if you are in the first sprint. 
 
 Before jumping into the retrospective meeting for the latest sprint, the Scrum Master should lead a short review of the action items agreed during the previous sprint retrospective.
 
