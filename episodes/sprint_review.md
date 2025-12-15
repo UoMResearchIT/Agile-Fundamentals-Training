@@ -183,18 +183,18 @@ Each team member including Scrum Master must point out one thing another teammat
 
 **Behavior-based recognition (listening, empathy, collaboration, support)**
  
-- “I appreciate how Alex checked in with teammates regularly to see if anyone needed support.”
-- “I appreciate how Alex listened carefully to my concerns and asked thoughtful questions before suggesting a solution.”
-- “I appreciate how Alex encouraged quieter team members to share their ideas in the meeting.”   
+- “I appreciate how Adina checked in with teammates regularly to see if anyone needed support.”
+- “I appreciate how Ann listened carefully to my concerns and asked thoughtful questions before suggesting a solution.”
+- “I appreciate how David encouraged quieter team members to share their ideas in the meeting.”   
 
 3. Avoid vague phrases like: **“Good job, Alex.”**
      
 **Scrum Master:**
 
 * Facilitates the appreciation round.
+* Models the behavior by giving an example first.
 * Ensures recognitions are specific and meaningful.
 * Encourages visibility for silent or behind-the-scenes contributions.
-* Models the behavior by giving an example first.
 * Helps the team practice consistent individual acknowledgment.
 
 :::::::::::::::::::::::::::::::::::::
