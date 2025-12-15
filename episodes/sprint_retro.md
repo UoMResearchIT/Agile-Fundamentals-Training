@@ -60,7 +60,8 @@ Their purpose is to help the team reflect, learn, and continuously improve.
 
 :::::::::::::::::::::::::::::::::::::
 
-:::::::::::::::::::::::::::::::::::::::instructor
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 
 # Instructor Notes: Practising Sprint Velocity Calculation
 
@@ -78,7 +79,7 @@ Ensure that participants practise calculating their sprint velocity in at least 
 2. These must be stories that have met all acceptance criteria and have been approved by both the Scrum Master and Product Owner.
 3. Exclude partially completed stories: If a user story is only 90% complete, it should **not** be considered finished. Move it to the next sprint and re-evaluate the story points based on the remaining work.
 
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 ![The Sprint Retrospective meeting](./fig/sprint_retro_meeting.png){alt='Sprint Retrospective Meeting visualisation from slides'}
