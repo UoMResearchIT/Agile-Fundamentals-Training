@@ -97,6 +97,7 @@ Before jumping into the retrospective meeting for the latest sprint, the Scrum M
 **Step 1. Display the previous retrospective’s action list** (from the *“What changes can we make?”* column).
 
 **Step 2. Review each action item briefly**, confirming:
+
    - Whether it has been completed  
    - Whether it is still in progress  
    - Whether it requires further discussion or new actions  
@@ -104,6 +105,7 @@ Before jumping into the retrospective meeting for the latest sprint, the Scrum M
 **Step 3. Celebrate completed actions** and acknowledge improvements achieved.
 
 **Step 4. Highlight any actions that were not completed** and discuss whether they should:
+
    - Be carried forward  
    - Be re-defined  
    - Be dropped if no longer relevant  
