@@ -157,7 +157,7 @@ During the Sprint Review, the Scrum Team and stakeholders take a close look at h
 4. Note down any gaps for discussion related to product or process.
 
 **Scrum Master:**
-- Make sure product-related gaps should be discussed in the Sprint Review as a part of this Challenge, while process-related gaps should be saved for the Sprint Retrospective.
+- Ensure product-related gaps are discussed in the Sprint Review meeting, as a part of this Challenge. Note that process-related gaps should be saved for the Sprint Retrospective meeting.
 
 :::::::::::::::::::::::::::::::::::::
 
