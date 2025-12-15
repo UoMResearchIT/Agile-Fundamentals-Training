@@ -52,7 +52,7 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 **Input** to the Sprint Planning is the refined Product Backlog. 
 
-**Outcome** to the Sprint Planning is that the team agrees on a clear Sprint Goal and understands how they will begin working toward it. 
+**Outcome** to the Sprint Planning is Sprint Backlog, created after the team agrees on a clear Sprint Goal and understands how they will work toward it.
 
 :::::::::::::::::::::::::::::::::::::
 
@@ -76,7 +76,7 @@ Before you jump into Sprint Planning, take a moment to remember the lessons from
 :::::::::::::::::::::::::::::::::::::
 
 
-## 3.3. Conduct the Sprint Planning Session 
+## 3.3. Conduct the Sprint Planning Meeting 
 
 
 In this section, we will take a closer look at the Sprint Planning process, how a Scrum team collaborates to plan a sprint, define what work will be done, and determine how it will be accomplished.
