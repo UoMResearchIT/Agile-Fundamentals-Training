@@ -36,9 +36,8 @@ Minecraft Education is **not currently supported on Linux operating systems**.
 
 * After downloading _Sign in_ using your _organisation's email account_.
 * Once signed in, open the app to make sure it runs properly before the workshop.
-* Basic familiarity with Minecraft is recommended. You can get started by watching this short
-  [YouTube tutorial](https://www.youtube.com/watch?v=YMNzjkoPX9A&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2).
-* A short **controls and keys guide** is available here: [insert link]. Alternatively, you can watch this [YouTube tutorial](https://www.youtube.com/watch?v=6qrumxEZ9_U&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2) to learn basic controls and movement in Minecraft Education.
+* Basic familiarity with Minecraft is recommended. You can get started by watching this short [YouTube tutorial](https://www.youtube.com/watch?v=YMNzjkoPX9A&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2).
+* A short **controls and keys guide** is available [here](https://edusupport.minecraft.net/hc/en-us/articles/360047116832-Minecraft-keyboard-and-mouse-controls). Alternatively, you can watch this short [YouTube tutorial](https://www.youtube.com/watch?v=6qrumxEZ9_U&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2) to learn basic controls and movement in Minecraft Education.
 
 > **Note:** Please complete the download and sign-in process before the workshop to avoid delays during the session.
 
