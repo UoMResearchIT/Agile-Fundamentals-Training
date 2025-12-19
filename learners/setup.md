@@ -7,8 +7,8 @@ The Agile Fundamentals course introduces beginners to the core principles, value
  
 The course is designed to support both in-person and online formats:
  
-- In-person participants use physical materials, group activities, and face-to-face collaboration to practise Agile techniques.
-- Online participants engage in interactive exercises using digital collaboration tools and simulations.
+1. In-person participants use physical materials, group activities, and face-to-face collaboration to practise Agile techniques.
+2. Online participants engage in interactive exercises using digital collaboration tools and simulations.
 
 **Note:** This is an introductory course and requires no prior knowledge of Agile, Scrum, or Project Management. However, participants must complete some setup tasks and familiarise themselves with their roles before the workshop. Details are provided below.
 
