@@ -14,10 +14,12 @@ The course is designed to support both in-person and online formats:
 
 ::::::::::::::::::::::::::::::::::::::::::  prereq
 
+.
+
 ### 1. Learn Scrum Roles (all participants)
 
-* Check your assigned role for the course, which will be shared with you before the workshop: Developer, Scrum Master, or Product Owner.
-* Review the [Learner Profiles](../profiles/profiles.html) to understand your role, your responsibilities, and what is expected of you during the course.
+1. Check your assigned role for the course, which will be shared with you before the workshop: Developer, Scrum Master, or Product Owner.
+2. Review the [Learner Profiles](../profiles/profiles.html) to understand your role, your responsibilities, and what is expected of you during the course.
 
 ### 2. Set Up Minecraft Education (Online Participants)
 
@@ -36,7 +38,7 @@ Minecraft Education is _not currently supported on Linux operating systems_.
 * Use a Windows or macOS device to install and run Minecraft Education.
 * If you don’t have Windows or macOS, access the [online Classic Minecraft](https://classic.minecraft.net/) to work on tasks during the sprint development.
 
-_**Important:** Collaboration mode is not available in the online Classic Minecraft so, you won't be able to collaborate with your teammates during the sprint development work but you can work on your tasks individually._
+** _**Important:** Collaboration mode is not available in the online Classic Minecraft so, you won't be able to collaborate with your teammates during the sprint development work but you can work on your tasks individually._
 
 **Sign In and Prepare Minecraft Education**
 
@@ -44,7 +46,6 @@ _**Important:** Collaboration mode is not available in the online Classic Minecr
 2. Check that the app runs properly before the course.
 3. Familiarise yourself with Minecraft by watching this short [YouTube tutorial](https://www.youtube.com/watch?v=YMNzjkoPX9A&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2).
 4. Learn movement and interactions using this [controls guide](https://edusupport.minecraft.net/hc/en-us/articles/360047116832-Minecraft-keyboard-and-mouse-controls) or this [YouTube tutorial](https://www.youtube.com/watch?v=6qrumxEZ9_U&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2)
-
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
