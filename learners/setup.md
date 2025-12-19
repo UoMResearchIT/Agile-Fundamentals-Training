@@ -18,7 +18,7 @@ However, there are some prerequisites regarding setup and roles during the cours
 
 ## 1. Learn Scrum Roles (all participants)
 
-* Check your assigned role for the workshop: Developer, Scrum Master, or Product Owner.
+* Check your assigned role for the course: Developer, Scrum Master, or Product Owner.
 * Review the [Learner Profiles](../profiles/profiles.html) to understand your responsibilities and what is expected from you during the course.
 
 ## 2. Set Up Minecraft Education (Online Participants)
@@ -43,7 +43,7 @@ Minecraft Education is **not currently supported on Linux operating systems**.
 ### Sign In and Prepare Minecraft Education
 
 * Open the app and sign in using your organisation's email account (gmail, yahoo, or other accounts won't work).
-* Check that the app runs properly before the workshop.
+* Check that the app runs properly before the course.
 * Familiarise yourself with Minecraft by watching this short [YouTube tutorial](https://www.youtube.com/watch?v=YMNzjkoPX9A&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2).
 * Learn movement and interactions using this [controls guide](https://edusupport.minecraft.net/hc/en-us/articles/360047116832-Minecraft-keyboard-and-mouse-controls) or this [YouTube tutorial](https://www.youtube.com/watch?v=6qrumxEZ9_U&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2)
 
