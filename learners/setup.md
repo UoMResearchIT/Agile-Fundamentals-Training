@@ -6,7 +6,7 @@ Agile Fundamentals course introduces beginners to the core principles, values, a
  
 Participants will explore how Agile teams collaborate, plan, adapt, and deliver value in short cycles. Through these exercises, they will practise sprint planning, reviews, and retrospectives, experiencing Agile in action rather than just theory.
  
-The course is designed to support both in-person and on-line formats:
+The course is designed to support both in-person and online formats:
  
 - In-person participants use physical materials, group activities, and face-to-face collaboration to practise Agile techniques.
 - Online participants engage in interactive exercises using digital collaboration tools and simulations.
