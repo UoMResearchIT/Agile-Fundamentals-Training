@@ -10,20 +10,18 @@ The course is designed to support both in-person and online formats:
 - In-person participants use physical materials, group activities, and face-to-face collaboration to practise Agile techniques.
 - Online participants engage in interactive exercises using digital collaboration tools and simulations.
 
+This is an introductory course and requires no prior knowledge of Agile, Scrum, or Project Management. However, participants must complete some setup tasks and familiarise themselves with their roles before the workshop. Details are provided below.
+
 ::::::::::::::::::::::::::::::::::::::::::  prereq
-
-This is an introductory course and no prior knowledge of Agile, Scrum, or Project Management is required.
-
-However, there are some prerequisites regarding setup and roles during the course:
 
 ### 1. Learn Scrum Roles (all participants)
 
-* Check your assigned role for the course: Developer, Scrum Master, or Product Owner.
-* Review the [Learner Profiles](../profiles/profiles.html) to understand your responsibilities and what is expected from you during the course.
+* Check your assigned role for the course, which will be shared with you before the workshop: Developer, Scrum Master, or Product Owner.
+* Review the [Learner Profiles](../profiles/profiles.html) to understand your role, your responsibilities, and what is expected of you during the course.
 
 ### 2. Set Up Minecraft Education (Online Participants)
 
-This course requires **Minecraft Education** to be installed and ready to use before the session.
+This course requires Minecraft Education to be installed and ready to use before the session.
 
 **Download Minecraft Education**
 
@@ -33,12 +31,12 @@ This course requires **Minecraft Education** to be installed and ready to use be
 
 **For Linux Users**
 
-Minecraft Education is **not currently supported on Linux operating systems**.
+Minecraft Education is _not currently supported on Linux operating systems_.
 
 * Use a Windows or macOS device to install and run Minecraft Education.
-* If you don’t have Windows or macOS, access the **online Classic Minecraft** version [here](https://classic.minecraft.net/)to work on tasks during the sprint development.
-  
-> **Important:** Collaboration mode is not available in the online version of Classic Minecraft so, you won't be able to collaborate with your teammates during the sprint development work but you can work on your tasks individually.
+* If you don’t have Windows or macOS, access the [online Classic Minecraft](https://classic.minecraft.net/) to work on tasks during the sprint development.
+
+_**Important:** Collaboration mode is not available in the online Classic Minecraft so, you won't be able to collaborate with your teammates during the sprint development work but you can work on your tasks individually._
 
 **Sign In and Prepare Minecraft Education**
 
