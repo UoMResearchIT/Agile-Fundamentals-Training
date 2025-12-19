@@ -16,22 +16,22 @@ This is an introductory course and no prior knowledge of Agile, Scrum, or Projec
 
 However, there are some prerequisites regarding setup and roles during the course:
 
-## 1. Learn Scrum Roles (all participants)
+### 1. Learn Scrum Roles (all participants)
 
 * Check your assigned role for the course: Developer, Scrum Master, or Product Owner.
 * Review the [Learner Profiles](../profiles/profiles.html) to understand your responsibilities and what is expected from you during the course.
 
-## 2. Set Up Minecraft Education (Online Participants)
+### 2. Set Up Minecraft Education (Online Participants)
 
 This course requires **Minecraft Education** to be installed and ready to use before the session.
 
-### Download Minecraft Education
+**Download Minecraft Education**
 
 1. Visit the official Minecraft Education website: [Download Minecraft Education here](https://education.minecraft.net/en-us/get-started/download)
 2. Select the version that matches your device (Windows, Mac, iPad, or Chromebook).
 3. Install the application by following the on-screen instructions.
 
-### For Linux Users
+**For Linux Users**
 
 Minecraft Education is **not currently supported on Linux operating systems**.
 
@@ -40,12 +40,12 @@ Minecraft Education is **not currently supported on Linux operating systems**.
   
 > **Important:** Collaboration mode is not available in the online version of Classic Minecraft so, you won't be able to collaborate with your teammates during the sprint development work but you can work on your tasks individually.
 
-### Sign In and Prepare Minecraft Education
+**Sign In and Prepare Minecraft Education**
 
-* Open the app and sign in using your organisation's email account (gmail, yahoo, or other accounts won't work).
-* Check that the app runs properly before the course.
-* Familiarise yourself with Minecraft by watching this short [YouTube tutorial](https://www.youtube.com/watch?v=YMNzjkoPX9A&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2).
-* Learn movement and interactions using this [controls guide](https://edusupport.minecraft.net/hc/en-us/articles/360047116832-Minecraft-keyboard-and-mouse-controls) or this [YouTube tutorial](https://www.youtube.com/watch?v=6qrumxEZ9_U&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2)
+1. Open the app and sign in using your organisation's email account (gmail, yahoo, or other accounts won't work).
+2. Check that the app runs properly before the course.
+3. Familiarise yourself with Minecraft by watching this short [YouTube tutorial](https://www.youtube.com/watch?v=YMNzjkoPX9A&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2).
+4. Learn movement and interactions using this [controls guide](https://edusupport.minecraft.net/hc/en-us/articles/360047116832-Minecraft-keyboard-and-mouse-controls) or this [YouTube tutorial](https://www.youtube.com/watch?v=6qrumxEZ9_U&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2)
 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
