@@ -58,7 +58,7 @@ If a Story becomes blocked because the owner is waiting on something:
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 1: Select a Story to work on
+## Challenge 1: Select a Story to work on (10 minutes)
 
 - Each participant working in the **Developer** role should select a Story from the Sprint Backlog.
 - Assign the Story to yourself by writing your name on it.
