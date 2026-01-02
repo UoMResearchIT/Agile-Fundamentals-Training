@@ -40,7 +40,7 @@ Once a Story is selected:
 
 In Scrum, limiting the number of Stories that can have in the **“In Progress”** is known as a **WIP (Work in Progress) limit**.
 
-- It is best for each person to work on one Story at a time. For example, if there are three people working, only three Stories should be in the “In Progress” column by setting the WIP limit to 3. A new Story may be moved into “In Progress” only when there are fewer than three Stories currently in that column on the Kanban board.
+- It is best for each person to work on one Story at a time. For example, if there are three people working, only three Stories should be in the “In Progress” column by setting the WIP limit to 3. A new Story can be moved into “In Progress” only when there are less than three Stories currently in that column on the Kanban board.
 
 ### Handling Blocked Stories
 
@@ -48,7 +48,7 @@ If a Story becomes blocked because the owner is waiting on something:
 
 - Move the Story to the “Blocked” column on the Kanban board.
 - This indicates that the Story is no longer being actively worked on.
-- The Developer may then pick up another Story.
+- The developer then picks up another story from the "To Do" column and moves it to the "In Progress" column on the Kanban board (note that this should not exceed the WIP limit).
 
 **Good practice:**
 - Add a comment explaining why the Story is blocked.
