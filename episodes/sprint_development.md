@@ -36,16 +36,15 @@ Once a Story is selected:
 
 
 ::::::::::::::::::::::::::::::::::::: callout
-## How many tasks can I put into "In Progress"?
+## How many Stories can I put into "In Progress"?
 
-In Scrum, limiting the number of tasks that a single Developer can have in the **“In Progress”** column is known as a **WIP (Work in Progress) limit**.
+In Scrum, limiting the number of Stories that can have in the **“In Progress”** is known as a **WIP (Work in Progress) limit**.
 
-- Select the number of tasks based on the **Developer’s capacity** agreed during the Sprint Planning meeting.
-- You may revisit this information here if you need a reminder.
+- It is best for each person to work on one Story at a time. For example, if there are three people working, only three Stories should be in the “In Progress” column by setting the WIP limit to 3. A new Story may be moved into “In Progress” only when there are fewer than three Stories currently in that column on the Kanban board.
 
-### Handling Blocked Tasks
+### Handling Blocked Stories
 
-If a task becomes blocked because the owner is waiting on something:
+If a Story becomes blocked because the owner is waiting on something:
 
 - Move the Story to the “Blocked” column on the Kanban board.
 - This indicates that the Story is no longer being actively worked on.
@@ -59,7 +58,7 @@ If a task becomes blocked because the owner is waiting on something:
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 1: Select a task to work on
+## Challenge 1: Select a Story to work on
 
 - Each participant working in the **Developer** role should select a Story from the Sprint Backlog.
 - Assign the Story to yourself by writing your name on it.
@@ -69,22 +68,22 @@ If a task becomes blocked because the owner is waiting on something:
 
 You may decide as a team how you want to work on the Stories, but your approach should encourage **team collaboration**.
 
-Options include:
+Few options include:
 
 - Team members working individually as developers on separate Stories.
-- Dividing roles (for example: one designer, one or two developers, one tester, etc.).
-- Using a **pair-programming approach**, where:
-  - One person builds the work.
+- Dividing roles (for example: one designer, one or two developers/builders, one tester, etc.).
+- Using an Agile **pair-programming approach**, where:
+  - One person do the programming (in this course refered as building/development).
   - Another reviews it to ensure it meets the acceptance criteria.
-  - (Reminder: no actual programming is required in this task, but this reflects an Agile way of working.)
+  - (Reminder: You are not doing any programming in this Course, but you can follow this approach in this course to improve collaboration.)
 
 
 ## Further Instructions
 
 ### Online Participants
 
-- As you are using **Minecraft**, you can not start working on your tasks until all team members have gathered in the valley.
-- Once everyone is together in the same place then you can start working on your tasks.
+- As you are using **Minecraft**, you can not start working on your Stories until all team members have gathered in the valley.
+- Once everyone is together in the same place then you can start working on your Stories.
 - If a team member is lost:
   - Brainstorm as a team and come up with a strategy to find them in the valley.
 
@@ -107,7 +106,7 @@ Options include:
 
 ::::::::::::::::::::::::::::::::::::: keypoints
 
-- Developers select User Stories from the Sprint Backlog to work on during the Sprint, in order to achieve the Sprint Goal.
+- Developers select Stories from the Sprint Backlog to work on during the Sprint Development, in order to achieve the Sprint Goal.
 - Work is managed using the Kanban board by assigning Stories and moving them across columns.
 - Blocked Stories must be moved to the "Blocked" column, with clear comments explaining the issue, to allow Developers to pick up other work.
 - Teams agree on ways of working that encourage collaboration and apply improvements identified during the Sprint Retrospective.
