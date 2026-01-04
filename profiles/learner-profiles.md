@@ -10,9 +10,9 @@ This document sets out the different roles within the training course and define
 - Facilitators should actively guide learners through the material, explaining concepts clearly and ensuring learners can understand and apply them effectively in practical scenarios.
 - The aim of the facilitator is to ensure that the team tackle every lesson in full in the time available for the course.
 
-### Acting as Product Owner
-- Facilitators will assume the role of Product Owner during the workshop.
-- As Product Owner, trainers will define and prioritise the product’s vision, backlog, and key deliverables and clarify any questions the development team have regarding product functionality.
+### Acting as Product Owner (P.O.)
+- If there is no sepearte person from course participants is found to be the Product Owner then Facilitators will assume the role of Product Owner during the workshop.
+- You can find P.O. responsibilities [here](../profiles/learner-profiles.md#product-owner). 
 
 ### Fostering an Inclusive and Collaborative Learning Environment
 - Facilitators must create an environment where learners, both new and returning, feel encouraged to contribute and collaborate.
@@ -41,3 +41,9 @@ This document sets out the different roles within the training course and define
   - Use tooling (GitHub) as described in the course notes.
   - Understand the Agile Methods Handbook content and practise its content.
   - Evaluate the course and feedback any issues to the appropriate GitHub trackers (repo templates or the agile course repo).
+ 
+## Product Owner
+- The expectations of the product owner are to:
+  - Define and prioritise the product’s vision, backlog, and key deliverables.
+  - Clarify any questions the development team may have regarding product functionality.
+  - Use the Product Vision statement and P.O. Guide provided by the course organisers to understand the product and effectively play this role.
