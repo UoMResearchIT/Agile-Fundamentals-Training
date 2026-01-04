@@ -15,4 +15,5 @@
 "learners/setup.md" "4516fee2ccf1b2d4aeab7c75d3e7a574" "site/built/setup.md" "2025-12-19"
 "learners/handbook.md" "22266339f5c0b3aad658083d5cfeacd2" "site/built/handbook.md" "2025-08-23"
 "learners/reference.md" "8f6737f2a54877cff9fd156e2b9ef345" "site/built/reference.md" "2025-11-07"
-"profiles/learner-profiles.md" "3243196b48c0afb36c754986e758267e" "site/built/learner-profiles.md" "2025-07-28"
+"profiles/learner-profiles.md" "830cad00ffb04555137e1b167cacb851" "site/built/learner-profiles.md" "2026-01-04"
+"profiles/po-guide.md" "e6fff6744f16b4395c9b0a7ade9b2c32" "site/built/po-guide.md" "2026-01-04"
