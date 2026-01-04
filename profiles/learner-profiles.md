@@ -11,8 +11,8 @@ This document sets out the different roles within the training course and define
 - The aim of the facilitator is to ensure that the team tackle every lesson in full in the time available for the course.
 
 ### Acting as Product Owner (P.O.)
-- If there is no sepearte person from course participants is found to be the Product Owner then Facilitators will assume the role of Product Owner during the workshop.
-- You can find P.O. responsibilities [here](../profiles/learner-profiles.md#product-owner). 
+- If no course participant is designated as the Product Owner, the facilitators will assume the P.O. role during the workshop.
+- You can find detailed Product Owner responsibilities [here](../profiles/learner-profiles.md#product-owner).
 
 ### Fostering an Inclusive and Collaborative Learning Environment
 - Facilitators must create an environment where learners, both new and returning, feel encouraged to contribute and collaborate.
