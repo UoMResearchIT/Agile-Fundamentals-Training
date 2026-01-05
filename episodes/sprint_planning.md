@@ -115,7 +115,7 @@ To avoid this, Scrum teams establish a shared agreement called the Definition of
 ### 3.3.0.	Definition of Done (DoD)
 
 - The Definition of Done includes all of the characteristics and standards an Increment needs to meet in order to be released.
-- The DoD should be inspected and adapted at the Sprint Retrospective. 
+- The DoD should be inspected and adapted at the [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 What are some best practices for creating a definition of done?
