@@ -59,7 +59,8 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 ## **3.2. Prepare for the Sprint Planning Meeting**
 
-> **Note:** _If you are about to plan your **first sprint**, you can skip this section._
+> [!Note]
+>  _If you are about to plan your **first sprint**, you can skip this section._
 
 Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during Sprint Retrospective Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
 
@@ -100,11 +101,19 @@ We will explore each of these activities in detail below, with hands-on exercise
 
 ::::::::::::::::::::::::::::::::::::: 
 
+
+Before we can decide what to plan for the sprint, there is one critical question the team must align on:
+
+**How will we know when work is truly finished?**
+
+Without a shared understanding of what “done” means, teams risk planning work that cannot realistically be completed within the sprint, underestimating effort, or disagreeing later on whether a user story is complete. This often leads to unfinished work, rework, and frustration during the Sprint Review.
+
+To avoid this, Scrum teams establish a shared agreement called the Definition of Done (DoD) before committing to sprint work.
+
 ### 3.3.0.	Definition of Done (DoD)
 
 - The Definition of Done includes all of the characteristics and standards an Increment needs to meet in order to be released.
 - The DoD should be inspected and adapted at the Sprint Retrospective. 
-- The Definition of Done is the commitment by the Developers for the Increment, much like the Sprint Goal is the commitment by the Developers for the Sprint Backlog and the Product Goal is the commitment by the Product Owner for the Product Backlog. 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 What are some best practices for creating a definition of done?
@@ -116,7 +125,7 @@ What are some best practices for creating a definition of done?
 
 **How do you start the Definition of Done?**
 
-The DoD starts with organisational standards that all teams must follow as a minimum. That infers that teams can add to the organizational DoD but cannot omit items from it. If multiple teams work on one product, they comply with the same DoD, but each team might have additional items in their DoD.
+The DoD starts with organisational standards that all teams must follow as a minimum. That infers that teams can add to the organisational DoD but cannot omit items from it. If multiple teams work on one product, they comply with the same DoD, but each team might have additional items in their DoD.
 
 ![Example DOD based an example provided by Don McGreal](./fig/example-of-DoD.png){alt='Example DOD based an example provided by Don McGreal.'}
 
@@ -128,6 +137,24 @@ The DoD starts with organisational standards that all teams must follow as a min
 - **An example of AC could be:** “The link to the user documentation is accessible from the navigation menu.”  
 
 ![The relationship between DoD and AC](./fig/DoD.png){alt='The relationship between DoD and AC'}
+
+> [!NOTE]
+> For further details on DoD you can watch this [Video](https://www.scrum.org/resources/crafting-definition-done)
+
+::::::::::::::::::::::::::::::::::::: challenge
+## Challenge 2: Create Your Team’s Definition of Done (5 minutes)
+
+1. As a team, think about everything that must be completed for a product increment to be usable and valuable.
+Write each activity or condition on a separate sticky note and place them on the board.
+2. Group similar or duplicate items together.
+3. Discuss and clarify any items that are unclear or ambiguous.
+   - Ask: Is this required for every user story to be considered done?
+4. Agree as a team on which items should be included in your Definition of Done.
+   - Remove items that describe how work is done (tasks) rather than when it is done.
+5. Take a team vote to confirm that everyone agrees with the Definition of Done.
+
+::::::::::::::::::::::::::::::::::::: 
+
 
 ### 3.3.1.	Define the Sprint Goal
 
@@ -167,7 +194,7 @@ Once the Sprint Goal is clear, the next step is to identify the user stories tha
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Define the Sprint Goal & Identify Candidate Backlog Items (7 minutes)
+## Challenge 3: Define the Sprint Goal & Identify Candidate Backlog Items (7 minutes)
 
 As a team, work with your P.O. to define a clear Sprint Goal.
 
@@ -212,13 +239,13 @@ To play Planning Poker, the following steps are repeated for each priority Issue
 3.	Steps 1 and 2 are repeated until a consensus is reached amongst the whole team.
 4.	The agreed time estimate (in days or story points) is added to the User Story. 
 
-::::::::::::::::::::::::::::::::::::: callout
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 
 **When Consensus Cannot Be Reached**
 
 If it is likely that a consensus is not going to be reached after a few rounds, then the User Story can be shelved as the uncertainty around it is just too high for it to be planned at that time. It is likely that a secondary task will need to be generated on the product backlog to explore options that may bring greater clarity to the estimate.
 
-:::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -235,7 +262,7 @@ If it is likely that a consensus is not going to be reached after a few rounds, 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 3: Estimate Effort / Story Points (10 minutes)
+## Challenge 4: Estimate Effort / Story Points (10 minutes)
 
 As a team, estimate the effort required for the selected candidate user stories in relation to your Sprint Goal from [Challenge 1](../episodes/sprint_planning.md#challenge-1-define-the-sprint-goal-7-minutes) above.
 
@@ -257,7 +284,7 @@ Follow the steps of the Planning Poker game outlined above (1–4).
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 4: Validate Sprint Goal & Sprint Scope (5 minutes)
+## Challenge 5: Validate Sprint Goal & Sprint Scope (5 minutes)
 
 As a team, review the Sprint Goal and the identified backlog items against the Sprint Goal in light of your effort estimates.
 
@@ -293,7 +320,7 @@ Referring back to the introductory presentation, we can see that we now have the
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 5: Create the Sprint Backlog & Commit for the Next Sprint (5 minutes)
+## Challenge 6: Create the Sprint Backlog & Commit for the Next Sprint (5 minutes)
 
 Now that the Sprint Goal is validated and effort estimates are known, it’s time to create your Kanban-style Sprint Backlog.
 
@@ -315,7 +342,9 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
 - At the start of each sprint, there is a [Sprint Planning](../learners/reference.md#sprint-planning) Meeting
 - The Sprint Planning Meeting is attended by the [Scrum Team](../learners/reference.md#scrum-team): The [Product Owner](../learners/reference.md#product-owner), [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team)
 - The [Product Owner](../learners/reference.md#product-owner) ensures that the highest priority User Stories are highlighted.
-- The Development Team decide on the highest priority User Stories, break them down into smaller tasks where necessary.
+- The definition of done (DoD) is a shared set of criteria that determines when a product increment is complete and ready for release.
+- A clear DoD ensures quality, minimizes rework, and aligns team members on expectations for completion.
+- DoD should be collaboratively defined, visible, and regularly updated as the team learns and evolves.
 - The Development Team add a story point estimate for each User Story. One way to do this is by playing Planning Poker.
 - The Development Team collectively decide on which User Stories will go into the upcoming Sprint and agree to a [Sprint Goal](../learners/reference.md#sprint-goal).
 
