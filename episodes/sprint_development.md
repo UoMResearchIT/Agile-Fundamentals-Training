@@ -4,7 +4,7 @@ teaching: 12
 exercises: 0
 ---
 
-<!---
+
 :::::::::::::::::::::::::::::::::::::: questions 
 
 - How do Developers select, manage, and progress User Stories during a Sprint?
@@ -20,7 +20,7 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
---->
+
 
 ## Introduction
 During the Sprint Development period, you will complete the work required to finish the Sprint Backlog Stories selected for the current Sprint, in order to achieve the Sprint Goal.
