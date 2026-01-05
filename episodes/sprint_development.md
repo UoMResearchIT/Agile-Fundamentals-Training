@@ -73,9 +73,9 @@ A few options include:
 - Team members working individually as developers on separate Stories.
 - Dividing roles (for example: one designer, one or two developers/builders, one tester, etc.).
 - Using an Agile **pair-programming approach**, where:
-  - One person do the programming (in this course refered as building/development).
+  - One person do the programming (in this Course refered as building/development).
   - Another reviews it to ensure it meets the acceptance criteria.
-  - (Reminder: You are not doing any programming in this Course, but you can follow this approach in this course to improve collaboration.)
+  - (Reminder: You are not doing any programming in this Course, but you can follow this approach in this Course to improve collaboration.)
 
 
 ## Further Instructions
