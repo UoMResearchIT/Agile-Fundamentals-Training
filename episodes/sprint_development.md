@@ -68,7 +68,7 @@ If a Story becomes blocked because the owner is waiting on something:
 
 You may decide as a team how you want to work on the Stories, but your approach should encourage **team collaboration**.
 
-Few options include:
+A few options include:
 
 - Team members working individually as developers on separate Stories.
 - Dividing roles (for example: one designer, one or two developers/builders, one tester, etc.).
