@@ -129,11 +129,9 @@ Prepare a Retrospective Wall, clearly labelled with the sprint name and three co
 - **What went wrong?**
 - **What changes can we make?** (Actions)
 
-> [!TIP]
-> Done forget to reflect on your Definition of Done (DoD). Did our DoD help us deliver a usable increment? If you learn something new, you can update the DoD during this Challenge
+> **Tip:** Done forget to reflect on your Definition of Done (DoD). Did our DoD help us deliver a usable increment? If you learn something new, you can update the DoD during this Challenge
 
-> [!NOTE]
-> For remote teams, use the agreed online collaboration tool. For in-person teams, use the physical board/wall provided.
+> **Note:** For remote teams, use the agreed online collaboration tool. For in-person teams, use the physical board/wall provided.
 
 
 **Step 2. Gather Input from Team Members**
@@ -159,16 +157,14 @@ Identify the **top two items** with the most votes and discuss each one, focusin
 - How it affected the sprint  
 - What the team can do differently next time  
 
-> [!NOTE]
-> Keep the discussion solution-focused and time-boxed.
+> **Note:** Keep the discussion solution-focused and time-boxed.
 
 **Step 6. Select Key Actions and Create an Action Plan**
 
 - Agree on clear and achievable action items that address the top issues.  
 - Add these to the **“What changes can we make?”** column and assign an owner for each.
 
-> [!NOTE]
-> If no owner is assigned, the _Scrum Master_ will take responsibility for ensuring the action is followed up.
+> **Note:** If no owner is assigned, the _Scrum Master_ will take responsibility for ensuring the action is followed up.
 
 **Further Guidance for Scrum Masters**
 
