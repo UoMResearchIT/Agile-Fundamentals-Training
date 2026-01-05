@@ -100,6 +100,30 @@ We will explore each of these activities in detail below, with hands-on exercise
 
 ::::::::::::::::::::::::::::::::::::: 
 
+### 3.3.0.	Definition of Done (DoD)
+
+- The Definition of Done includes all of the characteristics and standards an Increment needs to meet in order to be released.
+- The DoD should be inspected and adapted at the Sprint Retrospective. 
+- The Definition of Done is the commitment by the Developers for the Increment, much like the Sprint Goal is the commitment by the Developers for the Sprint Backlog and the Product Goal is the commitment by the Product Owner for the Product Backlog. 
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+What are some best practices for creating a definition of done?
+
+- **Define the criteria with your team:** Defining the DoD should be a collaborative effort that involves the whole team, including developers, testers, product owners, and relevant stakeholders. Creating a DoD ensures a shared understanding of what it means for a product increment to be complete.
+- **Keep it visible:** The DoD should be available and visible during sprint planning or when there are discussions around estimating product backlog items. The team should be able to refer to it regularly. Print it out and hang it on the wall, or include it in a wiki or the project plan. 
+- **Be practical and realistic:** The DoD should be achievable within the time frame and with available resources. More importantly, it should be relevant to what customers actually need.
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+**How do you start the Definition of Done?**
+
+The DoD starts with organisational standards that all teams must follow as a minimum. That infers that teams can add to the organizational DoD but cannot omit items from it. If multiple teams work on one product, they comply with the same DoD, but each team might have additional items in their DoD.
+
+**Difference between DoD and Acceptance Criteria (AC)**
+
+- The DoD is a set of high-level criteria for determining if a product increment is complete. It applies to all product increments and defines the overall quality of a product. 
+- In contrast, acceptance criteria are low-level conditions that apply only to specific user stories or features. AC defines whether a user story is acceptable to a customer.
+- **An example of DoD could be:** “All documentation is written and updated.
+- **An example of AC could be:** “The link to the user documentation is accessible from the navigation menu.”  
 
 
 ### 3.3.1.	Define the Sprint Goal
@@ -216,6 +240,7 @@ As a team, estimate the effort required for the selected candidate user stories 
 
 - How much effort or complexity does each story represent?
 - Use Planning Poker (or T-Shirt sizing) to reach a team consensus on each story’s estimate.
+- Estimates should assume that each story meets the agreed Definition of Done (DoD).
 
 Follow the steps of the Planning Poker game outlined above (1–4).
 
@@ -236,6 +261,7 @@ As a team, review the Sprint Goal and the identified backlog items against the S
 **Decide:**
 
 - Based on your estimates, can all the identified items/User Stories realistically be completed within the sprint duration?
+- Can all selected stories realistically meet the Definition of Done (DoD) within this sprint?
 - If the sprint seems overloaded, discuss and negotiate with the P.O. to:
   - Remove or defer some backlog items
   - Adjust the Sprint Goal if necessary
