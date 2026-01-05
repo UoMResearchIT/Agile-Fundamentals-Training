@@ -216,11 +216,19 @@ As a team, work with your P.O. to define a clear Sprint Goal.
 
 ::::::::::::::::::::::::::::::::::::
 
-### 3.3.3.	Estimate Effort / Story Points
+### 3.3.3.	Estimate Stories with relative Story Points
    
-Sprint planning requires some level of estimation. Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less time, while larger numbers (e.g., 20 or 50) indicate that the story will take more time.
+Sprint planning requires some level of estimation. A Story point is a number that represents:
 
-This game can also be improvised using other measurements, such as T-Shirt sizes: ‘XS’, ‘S’, ‘M’, ‘L’, ‘XL’. A subset of numbers can also be used to simplify or speed up the estimation process.
+– Volume - How much there is
+– Complexity - How difficult it is
+– Knowledge - What we know
+– Uncertainty - What’s not known
+
+Story points are relative, and arenot connected to any specific unit of measure.
+
+Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less time, while larger numbers (e.g., 20 or 50) indicate that the story will take more time.
+
 
 ::::::::::::::::::::::::::::::::::::callout:
 
@@ -251,8 +259,8 @@ If it is likely that a consensus is not going to be reached after a few rounds, 
 
 **Important things about Story Points**
 
-- Story points measure effort, complexity, and uncertainty, not exact hours or days.
-- Estimates are relative — compare tasks to each other, not to a fixed time.
+- Story points measure volume, complexity, knowledge, and uncertainty, not exact hours or days.
+- Estimates are relative — compare all stories to the smallest story in the list, not to a fixed time.
 - **Example:** If Story B is roughly twice as complex as Story A, it gets about twice the points.
 - Story points help teams plan, address uncertainty or risk, and commit to achievable work, without bias or emotional attachment.
 - Story points reward team members for solving problems based on difficulty, not time spent. 
@@ -262,14 +270,15 @@ If it is likely that a consensus is not going to be reached after a few rounds, 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 4: Estimate Effort / Story Points (10 minutes)
+## Challenge 4: Estimate Stories with relative Story Points (10 minutes)
 
 As a team, estimate the effort required for the selected candidate user stories in relation to your Sprint Goal from [Challenge 1](../episodes/sprint_planning.md#challenge-1-define-the-sprint-goal-7-minutes) above.
 
 **Decide**
 
-- How much effort or complexity does each story represent?
-- Use Planning Poker (or T-Shirt sizing) to reach a team consensus on each story’s estimate.
+- Evaluate each story for how much work there is (volume), how difficult it is (complexity), how familiar the team is with the work (knowledge), and what is unknown or risky (uncertainty).
+- Use Planning Poker to estimate story points **relatively**, by comparing each story to the smallest or simplest story.
+- Reach a team consensus on each story’s estimate.
 - Estimates should assume that each story meets the agreed Definition of Done (DoD).
 
 Follow the steps of the Planning Poker game outlined above (1–4).
