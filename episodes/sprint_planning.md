@@ -61,8 +61,7 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 ## **3.2. Prepare for the Sprint Planning Meeting**
 
-> [!Note]
->  _If you are about to plan your **first sprint**, you can skip this section._
+> **Note:** _If you are about to plan your **first sprint**, you can skip this section._
 
 Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during Sprint Retrospective Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
 
@@ -140,14 +139,12 @@ The DoD starts with organisational standards that all teams must follow as a min
 
 ![The relationship between DoD and AC](./fig/DoD.png){alt='The relationship between DoD and AC'}
 
-> [!NOTE]
-> For further details on DoD you can watch this [Video](https://www.scrum.org/resources/crafting-definition-done)
+> **Note:** For further details on DoD you can watch this [Video](https://www.scrum.org/resources/crafting-definition-done)
 
 ::::::::::::::::::::::::::::::::::::: challenge
 ## Challenge 2: Create Your Team’s Definition of Done (5 minutes)
 
-> [!NOTE]
-> This Challenge only needs to be done in Sprint 1. For the rest of Sprints teams will be inspecting and adapting their DoD during [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
+> **Note:** This Challenge only needs to be done in Sprint 1. For the rest of Sprints teams will be inspecting and adapting their DoD during [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
 
 1. As a team, think about everything that must be completed for a product increment to be usable and valuable.
 Write each activity or condition on a separate sticky note and place them on the board.
@@ -225,10 +222,10 @@ As a team, work with your P.O. to define a clear Sprint Goal.
    
 Sprint planning requires some level of estimation. A Story point is a number that represents:
 
-– Volume - How much there is
-– Complexity - How difficult it is
-– Knowledge - What we know
-– Uncertainty - What’s not known
+– **Volume:** How much there is
+– **Complexity:** How difficult it is
+– **Knowledge:** What we know
+– **Uncertainty:** What’s not known
 
 Story points are relative, and arenot connected to any specific unit of measure.
 
