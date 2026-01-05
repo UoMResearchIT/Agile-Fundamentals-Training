@@ -106,7 +106,7 @@ We will explore each of these activities in detail below, with hands-on exercise
 
 ## Instrutors Guide: Section Planning Across Sprints
 
-The entire DoD section, along with the associated Challenge, only needs to be addressed in Sprint 1. For the rest of the Sprints it would be covered in Sprint Retrospective Chapter.
+The entire DoD section 3.3.0., along with the associated Challenge 2, only needs to be addressed in Sprint 1. For the rest of the Sprints it would be covered in Sprint Retrospective Chapter.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
