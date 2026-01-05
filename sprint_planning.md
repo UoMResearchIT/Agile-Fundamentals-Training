@@ -1,12 +1,13 @@
 ---
 title: "Sprint Planning"
-teaching: 30
+teaching: 40
 exercises: 0
 ---
 
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
+- How to prepare for Sprint Planning meetings?
 - How to conduct Sprint Planning meetings?
 - How is the Sprint Backlog created?
 
@@ -17,11 +18,12 @@ exercises: 0
 By the end of this chapter, you will be able to:
 
 - Understand the purpose and structure of a Sprint Planning meeting in Scrum.
+- Understand and define clear Definition of Done (DoD).
 - Define a clear and achievable Sprint Goal using the SMART criteria.
 - Identify candidate backlog items that align with the Sprint Goal.
-- Estimate effort or complexity for each user story using Planning Poker or T-Shirt sizing.
+- Estimate Story Points for each user story using Planning Poker.
 - Validate the Sprint Goal and sprint scope based on effort estimates.
-- Create a Sprint Backlog and commit to the sprint, including tasks and priorities.
+- Create a Sprint Backlog and commit to the sprint, including Stroies and priorities.
 - Collaborate effectively as a Scrum Team to plan and commit to a realistic sprint.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
@@ -59,7 +61,8 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 ## **3.2. Prepare for the Sprint Planning Meeting**
 
-> **Note:** _If you are about to plan your **first sprint**, you can skip this section._
+> [!Note]
+>  _If you are about to plan your **first sprint**, you can skip this section._
 
 Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during Sprint Retrospective Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
 
@@ -101,6 +104,62 @@ We will explore each of these activities in detail below, with hands-on exercise
 ::::::::::::::::::::::::::::::::::::: 
 
 
+Before we can decide what to plan for the sprint, there is one critical question the team must align on:
+
+**How will we know when work is truly finished?**
+
+Without a shared understanding of what “done” means, teams risk planning work that cannot realistically be completed within the sprint, underestimating effort, or disagreeing later on whether a user story is complete. This often leads to unfinished work, rework, and frustration during the Sprint Review.
+
+To avoid this, Scrum teams establish a shared agreement called the Definition of Done (DoD) before committing to sprint work.
+
+### 3.3.0.	Definition of Done (DoD)
+
+- The Definition of Done includes all of the characteristics and standards an Increment needs to meet in order to be released.
+- The DoD should be inspected and adapted at the [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+What are some best practices for creating a definition of done?
+
+- **Define the criteria with your team:** Defining the DoD should be a collaborative effort that involves the whole team, including developers, testers, product owners, and relevant stakeholders. Creating a DoD ensures a shared understanding of what it means for a product increment to be complete.
+- **Keep it visible:** The DoD should be available and visible during sprint planning or when there are discussions around estimating product backlog items. The team should be able to refer to it regularly. Print it out and hang it on the wall, or include it in a wiki or the project plan. 
+- **Be practical and realistic:** The DoD should be achievable within the time frame and with available resources. More importantly, it should be relevant to what customers actually need.
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+**How do you start the Definition of Done?**
+
+The DoD starts with organisational standards that all teams must follow as a minimum. That infers that teams can add to the organisational DoD but cannot omit items from it. If multiple teams work on one product, they comply with the same DoD, but each team might have additional items in their DoD.
+
+![Example DOD based an example provided by Don McGreal](./fig/example-of-DoD.png){alt='Example DOD based an example provided by Don McGreal.'}
+
+**Difference between DoD and Acceptance Criteria (AC)**
+
+- The DoD is a set of high-level criteria for determining if a product increment is complete. It applies to all product increments and defines the overall quality of a product. 
+- In contrast, acceptance criteria are low-level conditions that apply only to specific user stories or features. AC defines whether a user story is acceptable to a customer.
+- **An example of DoD could be:** “All documentation is written and updated.
+- **An example of AC could be:** “The link to the user documentation is accessible from the navigation menu.”  
+
+![The relationship between DoD and AC](./fig/DoD.png){alt='The relationship between DoD and AC'}
+
+> [!NOTE]
+> For further details on DoD you can watch this [Video](https://www.scrum.org/resources/crafting-definition-done)
+
+::::::::::::::::::::::::::::::::::::: challenge
+## Challenge 2: Create Your Team’s Definition of Done (5 minutes)
+
+> [!NOTE]
+> This Challenge only needs to be done in Sprint 1. For the rest of Sprints teams will be inspecting and adapting their DoD during [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
+
+1. As a team, think about everything that must be completed for a product increment to be usable and valuable.
+Write each activity or condition on a separate sticky note and place them on the board.
+2. Group similar or duplicate items together.
+3. Discuss and clarify any items that are unclear or ambiguous.
+   - Ask: Is this required for every user story to be considered done?
+4. Agree as a team on which items should be included in your Definition of Done.
+   - Remove items that describe how work is done (tasks) rather than when it is done.
+5. Take a team vote to confirm that everyone agrees with the Definition of Done.
+
+::::::::::::::::::::::::::::::::::::: 
+
 
 ### 3.3.1.	Define the Sprint Goal
 
@@ -140,7 +199,7 @@ Once the Sprint Goal is clear, the next step is to identify the user stories tha
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Define the Sprint Goal & Identify Candidate Backlog Items (7 minutes)
+## Challenge 3: Define the Sprint Goal & Identify Candidate Backlog Items (7 minutes)
 
 As a team, work with your P.O. to define a clear Sprint Goal.
 
@@ -162,11 +221,19 @@ As a team, work with your P.O. to define a clear Sprint Goal.
 
 ::::::::::::::::::::::::::::::::::::
 
-### 3.3.3.	Estimate Effort / Story Points
+### 3.3.3.	Estimate Stories with relative Story Points
    
-Sprint planning requires some level of estimation. Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less time, while larger numbers (e.g., 20 or 50) indicate that the story will take more time.
+Sprint planning requires some level of estimation. A Story point is a number that represents:
 
-This game can also be improvised using other measurements, such as T-Shirt sizes: ‘XS’, ‘S’, ‘M’, ‘L’, ‘XL’. A subset of numbers can also be used to simplify or speed up the estimation process.
+– Volume - How much there is
+– Complexity - How difficult it is
+– Knowledge - What we know
+– Uncertainty - What’s not known
+
+Story points are relative, and arenot connected to any specific unit of measure.
+
+Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less time, while larger numbers (e.g., 20 or 50) indicate that the story will take more time.
+
 
 ::::::::::::::::::::::::::::::::::::callout:
 
@@ -185,20 +252,20 @@ To play Planning Poker, the following steps are repeated for each priority Issue
 3.	Steps 1 and 2 are repeated until a consensus is reached amongst the whole team.
 4.	The agreed time estimate (in days or story points) is added to the User Story. 
 
-::::::::::::::::::::::::::::::::::::: callout
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 
 **When Consensus Cannot Be Reached**
 
 If it is likely that a consensus is not going to be reached after a few rounds, then the User Story can be shelved as the uncertainty around it is just too high for it to be planned at that time. It is likely that a secondary task will need to be generated on the product backlog to explore options that may bring greater clarity to the estimate.
 
-:::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: callout
 
 **Important things about Story Points**
 
-- Story points measure effort, complexity, and uncertainty, not exact hours or days.
-- Estimates are relative — compare tasks to each other, not to a fixed time.
+- Story points measure volume, complexity, knowledge, and uncertainty, not exact hours or days.
+- Estimates are relative — compare all stories to the smallest story in the list, not to a fixed time.
 - **Example:** If Story B is roughly twice as complex as Story A, it gets about twice the points.
 - Story points help teams plan, address uncertainty or risk, and commit to achievable work, without bias or emotional attachment.
 - Story points reward team members for solving problems based on difficulty, not time spent. 
@@ -208,14 +275,16 @@ If it is likely that a consensus is not going to be reached after a few rounds, 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 3: Estimate Effort / Story Points (10 minutes)
+## Challenge 4: Estimate Stories with relative Story Points (10 minutes)
 
 As a team, estimate the effort required for the selected candidate user stories in relation to your Sprint Goal from [Challenge 1](../episodes/sprint_planning.md#challenge-1-define-the-sprint-goal-7-minutes) above.
 
 **Decide**
 
-- How much effort or complexity does each story represent?
-- Use Planning Poker (or T-Shirt sizing) to reach a team consensus on each story’s estimate.
+- Evaluate each story for how much work there is (volume), how difficult it is (complexity), how familiar the team is with the work (knowledge), and what is unknown or risky (uncertainty).
+- Use Planning Poker to estimate story points **relatively**, by comparing each story to the smallest or simplest story.
+- Reach a team consensus on each story’s estimate.
+- Estimates should assume that each story meets the agreed Definition of Done (DoD).
 
 Follow the steps of the Planning Poker game outlined above (1–4).
 
@@ -229,13 +298,14 @@ Follow the steps of the Planning Poker game outlined above (1–4).
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 4: Validate Sprint Goal & Sprint Scope (5 minutes)
+## Challenge 5: Validate Sprint Goal & Sprint Scope (5 minutes)
 
 As a team, review the Sprint Goal and the identified backlog items against the Sprint Goal in light of your effort estimates.
 
 **Decide:**
 
 - Based on your estimates, can all the identified items/User Stories realistically be completed within the sprint duration?
+- Can all selected stories realistically meet the Definition of Done (DoD) within this sprint?
 - If the sprint seems overloaded, discuss and negotiate with the P.O. to:
   - Remove or defer some backlog items
   - Adjust the Sprint Goal if necessary
@@ -264,7 +334,7 @@ Referring back to the introductory presentation, we can see that we now have the
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 5: Create the Sprint Backlog & Commit for the Next Sprint (5 minutes)
+## Challenge 6: Create the Sprint Backlog & Commit for the Next Sprint (5 minutes)
 
 Now that the Sprint Goal is validated and effort estimates are known, it’s time to create your Kanban-style Sprint Backlog.
 
@@ -286,7 +356,9 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
 - At the start of each sprint, there is a [Sprint Planning](../learners/reference.md#sprint-planning) Meeting
 - The Sprint Planning Meeting is attended by the [Scrum Team](../learners/reference.md#scrum-team): The [Product Owner](../learners/reference.md#product-owner), [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team)
 - The [Product Owner](../learners/reference.md#product-owner) ensures that the highest priority User Stories are highlighted.
-- The Development Team decide on the highest priority User Stories, break them down into smaller tasks where necessary.
+- The definition of done (DoD) is a shared set of criteria that determines when a product increment is complete and ready for release.
+- A clear DoD ensures quality, minimizes rework, and aligns team members on expectations for completion.
+- DoD should be collaboratively defined, visible, and regularly updated as the team learns and evolves.
 - The Development Team add a story point estimate for each User Story. One way to do this is by playing Planning Poker.
 - The Development Team collectively decide on which User Stories will go into the upcoming Sprint and agree to a [Sprint Goal](../learners/reference.md#sprint-goal).
 
