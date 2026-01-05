@@ -127,7 +127,7 @@ The DoD starts with organisational standards that all teams must follow as a min
 - **An example of DoD could be:** “All documentation is written and updated.
 - **An example of AC could be:** “The link to the user documentation is accessible from the navigation menu.”  
 
-![The relationship between DoD and AC](./fig/example-of-DoD.png){alt='The relationship between DoD and AC'}
+![The relationship between DoD and AC](./fig/DoD.png){alt='The relationship between DoD and AC'}
 
 ### 3.3.1.	Define the Sprint Goal
 
