@@ -102,6 +102,13 @@ We will explore each of these activities in detail below, with hands-on exercise
 
 ::::::::::::::::::::::::::::::::::::: 
 
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+## Instrutors Guide: Section Planning Across Sprints
+
+The entire DoD section 3.3.0., along with the associated Challenge 2, only needs to be addressed in Sprint 1. For the rest of the Sprints it would be covered in Sprint Retrospective Chapter.
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 Before we can decide what to plan for the sprint, there is one critical question the team must align on:
 
@@ -222,10 +229,10 @@ As a team, work with your P.O. to define a clear Sprint Goal.
    
 Sprint planning requires some level of estimation. A Story point is a number that represents:
 
-– **Volume:** How much there is
-– **Complexity:** How difficult it is
-– **Knowledge:** What we know
-– **Uncertainty:** What’s not known
+- **Volume:** How much there is
+- **Complexity:** How difficult it is
+- **Knowledge:** What we know
+- **Uncertainty:** What’s not known
 
 Story points are relative, and arenot connected to any specific unit of measure.
 
