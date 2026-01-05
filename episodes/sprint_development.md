@@ -89,7 +89,7 @@ A few options include:
 
 ### Team Collaboration and Improvement
 
-- Consider what you discovered during the **Sprint Retrospective**.
+- Consider what you discovered during the **Sprint Retrospective** (if this is not your first Sprint).
 - Reflect on team dynamics and any challenges identified.
 - Apply agreed improvements and new ways of working during this challenge to improve collaboration if required.
 
