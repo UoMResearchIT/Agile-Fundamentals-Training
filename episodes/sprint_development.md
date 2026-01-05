@@ -44,7 +44,7 @@ In Scrum, limiting the number of Stories that can have in the **“In Progress�
 
 ### Handling Blocked Stories
 
-If a Story becomes blocked because the owner is waiting on something:
+If a Story becomes blocked because the owner (of the Story) is waiting on something:
 
 - Move the Story to the “Blocked” column on the Kanban board.
 - This indicates that the Story is no longer being actively worked on.
