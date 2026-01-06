@@ -40,7 +40,7 @@ Once a Story is selected:
 
 In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked on at the same time in each stage of the workflow. WIP limits help by:
 
-- Reducing multitasking and context switching between tasks
+- Reducing multitasking and [context switching](https://www.atlassian.com/work-management/project-management/context-switching) between tasks
 - Highlighting bottlenecks where work is getting stuck
 - Improving workflow, so tasks are completed faster
 
