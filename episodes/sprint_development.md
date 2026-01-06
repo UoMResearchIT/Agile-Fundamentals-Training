@@ -75,9 +75,10 @@ If a Story becomes blocked because the owner (of the Story) is waiting on someth
 ::::::::::::::::::::::::::::::::::::: challenge 
 ## Challenge 1: Select a Story to work on (10 minutes)
 
-- Each participant working in the Developer role should select a Story from the Sprint Backlog.
+- As a Team set WIP limit for "Doing" column (one Story per Developer).
+- Each participant working in the Developer role should select a Story they want to work on from the Sprint Backlog.
 - Assign the Story to yourself by writing your name on it.
-- Move the Story from the "To Do" column to the "Doing" column on the Kanban board.
+- Move the Story from the "To Do" column to the "Doing" column on the Kanban board (Keep in mind WIP limit for "Doing" column).
 - When work is complete, move the Story from the "Doing" column to the "Done" column on the Kanban Board.
 
 > **Important:** An item can only be marked as "Done" and moved to the "Done" column once it meets the team’s Definition of Done (DoD). Before moving it to "Done" column, ensure that all criteria in the DoD have been satisfied.
