@@ -38,9 +38,22 @@ Once a Story is selected:
 ::::::::::::::::::::::::::::::::::::: callout
 ## How many Stories can I put into "In Progress"?
 
-In Agile, limiting the number of Stories that can have in the **“In Progress”** is known as a **WIP (Work in Progress) limit**.
+In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked on at the same time in each stage of the workflow. WIP limits help by:
 
-- It is best for each person to work on one Story at a time. For example, if there are three people working, only three Stories should be in the “In Progress” column by setting the WIP limit to 3. A new Story can be moved into “In Progress” only when there are less than three Stories currently in that column on the Kanban board.
+- Reducing multitasking and context switching between tasks
+- Highlighting bottlenecks where work is getting stuck
+- Improving workflow, so tasks are completed faster
+
+WIP limits can be applied to individuals, teams, or even the entire organisation. They can be set for the whole “In Progress” area of a Kanban board, for specific columns, or for both.
+
+In this course, your sprint backlog acts as a Kanban board with the following columns: To Do, In Progress, Blocked, and Done. You must apply WIP limits to the In Progress column, and optionally to the Blocked column, depending on what you want to control or observe.
+
+A good starting point for teams is to set the WIP limit equal to the number of people working. For example, if three people are working on the project, only three Stories should be in the "In Progress" column at any time. A new Story can be moved into "In Progress" only when there are fewer than three Stories already there.
+
+Similarly for a single person working on a project, a good starting point is to allow only one Story in the "In Progress" column by setting its WIP limit to 1. This helps maintain focus, efficiency, and adaptability.
+
+> **Extra Reading:** If you are interested in learning more about WIP limits and related concepts, you can refer to [The Kanban Guide
+for Scrum Teams](https://scrumorg-website-prod.s3.amazonaws.com/drupal/2021-01/01-2021%20Kanban%20Guide.pdf?nexus-file=https%3A%2F%2Fscrumorg-website-prod.s3.amazonaws.com%2Fdrupal%2F2021-01%2F01-2021%2520Kanban%2520Guide.pdf) .
 
 ### Handling Blocked Stories
 
