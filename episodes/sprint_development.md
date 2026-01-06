@@ -32,7 +32,7 @@ During the Sprint, participants working in Development roles (this may also incl
 Once a Story is selected:
 
 - The Developer must assign the Story to themselves.
-- Move the Story from the “To Do” column to the “In Progress” column on the Kanban board.
+- Move the Story from the “To Do” column to the “Doing” column on the Kanban board.
 
 
 ::::::::::::::::::::::::::::::::::::: callout
@@ -48,11 +48,11 @@ WIP limits can be applied to individuals, teams, or even the entire organisation
 
 ![WIP examples](./fig/WIP-examples.png){alt='WIP examples.'}
 
-In this course, your sprint backlog acts as a Kanban board with the following columns: To Do, In Progress, Blocked, and Done. You must apply WIP limits to the In Progress column, and optionally to the Blocked column, depending on what you want to control or observe.
+In this course, your sprint backlog acts as a Kanban board with the following columns: "To Do", "Doing", "Blocked", and "Done". You must apply WIP limits to the "Doing" column, and optionally to the "Blocked" column, depending on what you want to control or observe.
 
-A good starting point for teams is to set the WIP limit equal to the number of people working. For example, if three people are working on the project, only three Stories should be in the "In Progress" column at any time. A new Story can be moved into "In Progress" only when there are fewer than three Stories already there.
+A good starting point for teams is to set the WIP limit equal to the number of people working. For example, if three people are working on the project, only three Stories should be in the "Doing" column at any time. A new Story can be moved into "Doing" only when there are fewer than three Stories already there.
 
-Similarly for a single person working on a project, a good starting point is to allow only one Story in the "In Progress" column by setting its WIP limit to 1. This helps maintain focus, efficiency, and adaptability.
+Similarly for a single person working on a project, a good starting point is to allow only one Story in the "Doing" column by setting its WIP limit to 1. This helps maintain focus, efficiency, and adaptability.
 
 > **Extra Reading:** If you are interested in learning more about WIP limits and related concepts, you can refer to [The Kanban Guide
 for Scrum Teams](https://scrumorg-website-prod.s3.amazonaws.com/drupal/2021-01/01-2021%20Kanban%20Guide.pdf?nexus-file=https%3A%2F%2Fscrumorg-website-prod.s3.amazonaws.com%2Fdrupal%2F2021-01%2F01-2021%2520Kanban%2520Guide.pdf) .
@@ -63,7 +63,7 @@ If a Story becomes blocked because the owner (of the Story) is waiting on someth
 
 - Move the Story to the “Blocked” column on the Kanban board.
 - This indicates that the Story is no longer being actively worked on.
-- The developer then picks up another story from the "To Do" column and moves it to the "In Progress" column on the Kanban board (note that this should not exceed the WIP limit).
+- The developer then picks up another story from the "To Do" column and moves it to the "Doing" column on the Kanban board (note that this should not exceed the WIP limit).
 
 **Good practice:**
 - Add a comment explaining why the Story is blocked.
@@ -77,8 +77,8 @@ If a Story becomes blocked because the owner (of the Story) is waiting on someth
 
 - Each participant working in the Developer role should select a Story from the Sprint Backlog.
 - Assign the Story to yourself by writing your name on it.
-- Move the Story from the "To Do" column to the "In Progress" column on the Kanban board.
-- When work is complete, move the Story from the "In Progress" column to the "Done" column on the Kanban Board.
+- Move the Story from the "To Do" column to the "Doing" column on the Kanban board.
+- When work is complete, move the Story from the "Doing" column to the "Done" column on the Kanban Board.
 
 > **Important:** An item can only be marked as "Done" and moved to the "Done" column once it meets the team’s Definition of Done (DoD). Before moving it to "Done" column, ensure that all criteria in the DoD have been satisfied.
 
