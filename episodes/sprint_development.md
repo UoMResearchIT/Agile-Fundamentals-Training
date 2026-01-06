@@ -46,6 +46,8 @@ In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked o
 
 WIP limits can be applied to individuals, teams, or even the entire organisation. They can be set for the whole “In Progress” area of a Kanban board, for specific columns, or for both.
 
+![WIP examples](./fig/WIP-examples.png){alt='WIP examples.'}
+
 In this course, your sprint backlog acts as a Kanban board with the following columns: To Do, In Progress, Blocked, and Done. You must apply WIP limits to the In Progress column, and optionally to the Blocked column, depending on what you want to control or observe.
 
 A good starting point for teams is to set the WIP limit equal to the number of people working. For example, if three people are working on the project, only three Stories should be in the "In Progress" column at any time. A new Story can be moved into "In Progress" only when there are fewer than three Stories already there.
