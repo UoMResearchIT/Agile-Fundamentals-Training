@@ -38,7 +38,7 @@ Once a Story is selected:
 ::::::::::::::::::::::::::::::::::::: callout
 ## How many Stories can I put into "In Progress"?
 
-In Scrum, limiting the number of Stories that can have in the **“In Progress”** is known as a **WIP (Work in Progress) limit**.
+In Agile, limiting the number of Stories that can have in the **“In Progress”** is known as a **WIP (Work in Progress) limit**.
 
 - It is best for each person to work on one Story at a time. For example, if there are three people working, only three Stories should be in the “In Progress” column by setting the WIP limit to 3. A new Story can be moved into “In Progress” only when there are less than three Stories currently in that column on the Kanban board.
 
