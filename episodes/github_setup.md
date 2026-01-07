@@ -68,7 +68,7 @@ Be sure to follow the handbook closely when setting up a new project from the te
 
 ### Example GitHub Project
 Your team's new project won't contain any [Issues](../learners/reference.md#issue-github) yet, but here is an example of 
-one that is well populated. The top screenshot is the Backlog view and the bottom
+one that is well populated. The top screenshot is the [Backlog](../learners/reference.md#backlog) view and the bottom
 one is a [Kanban](../learners/reference.md#kanban) view.
 
 ![Example GitHub Project: Backlog and Kanban views](./fig/example_github_project.png){alt='Example GitHub Project, from slides'}

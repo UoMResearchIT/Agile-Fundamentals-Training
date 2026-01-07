@@ -22,16 +22,16 @@ exercises: 0
 --->
 
 ## Introduction
-During the Sprint Development time, you will be doing the work required to complete the [Sprint Backlog](../learners/reference.md#sprint-backlog) Issues that you selected for the current Sprint, to fulfil the [Sprint Goal](../learners/reference.md#sprint-goal). Most of this current episode will guide you through the required processes. The remaining sections (after the challenges) are provided as reference materials.
+During the Sprint Development time, you will be doing the work required to complete the [Sprint Backlog](../learners/reference.md#sprint-backlog) Issues that you selected for the current [Sprint](../learners/reference.md#sprint), to fulfil the [Sprint Goal](../learners/reference.md#sprint-goal). Most of this current episode will guide you through the required processes. The remaining sections (after the challenges) are provided as reference materials.
 
 ::::::::::::::::::::::::::::::::::::: callout
 ## Scrum Masters
-As you can imagine, the [Scrum Team](../learners/reference.md#scrum-team) will be really busy in the limited time for development work. Perhaps you can be in charge of reading the notes and checking that all of the challenges below are attempted. You can also contribute to development work if necessary but your main job is to ensure the Development Team are using the tools correctly and following the Scrum process.
+As you can imagine, the [Scrum Team](../learners/reference.md#scrum-team) will be really busy in the limited time for development work. Perhaps you can be in charge of reading the notes and checking that all of the challenges below are attempted. You can also contribute to development work if necessary but your main job is to ensure the [Development Team](../learners/reference.md#development-team) are using the tools correctly and following the Scrum process.
 :::::::::::::::::::::::::::::::::::::
 
 ## Selecting Issues
 
-During the Sprint, those working in Development roles (this could also include the [Scrum Master](../learners/reference.md#scrum-master) and/or [Product Owner](../learners/reference.md#product-owner) in this course) select [Issues](../learners/reference.md#issue-github) from the [Sprint Backlog](../learners/reference.md#sprint-backlog) that they will work on. As soon as an Issue is selected to be worked on, the [Developer](../learners/reference.md#developer) must assign the [Task](../learners/reference.md#task) to themselves in the [GitHub Project](../learners/reference.md#github-project) and also mark its Status as "In Progress". 
+During the Sprint, those working in Development [roles](../learners/reference.md#roles) (this could also include the [Scrum Master](../learners/reference.md#scrum-master) and/or [Product Owner](../learners/reference.md#product-owner) in this course) select [Issues](../learners/reference.md#issue-github) from the [Sprint Backlog](../learners/reference.md#sprint-backlog) that they will work on. As soon as an Issue is selected to be worked on, the [Developer](../learners/reference.md#developer) must assign the [Task](../learners/reference.md#task) to themselves in the [GitHub Project](../learners/reference.md#github-project) and also mark its Status as "In Progress". 
 
 ::::::::::::::::::::::::::::::::::::: callout
 ## How many tasks can I put into "In Progress"?
