@@ -3,7 +3,7 @@ title: "Setup"
 ---
 
 
-The Agile Fundamentals course introduces beginners to the core principles, values, and practices of Agile in a fun, practical, and interactive way. Through hands-on exercises, participants learn how teams start a Scrum project with a product vision and practise collaboration, planning, adaptation, and delivering value in short cycles. They will experience sprint planning, reviews, and retrospectives firsthand, seeing Agile in action rather than just theory.
+The Agile Fundamentals course introduces beginners to the core principles, values, and practices of Agile in a fun, practical, and interactive way. Through hands-on exercises, participants learn how teams start a Scrum project with a product vision and practise collaboration, planning, [adaptation](reference.md#adaptation), and delivering value in short cycles. They will experience sprint planning, reviews, and retrospectives firsthand, seeing Agile in action rather than just theory.
  
 The course is designed to support both in-person and online formats:
  
