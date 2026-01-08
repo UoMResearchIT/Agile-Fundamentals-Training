@@ -26,8 +26,9 @@ Where this course is different to a real project, is that we also have people ac
 | 13:00-14:00   | Sprint 2 (Planning 20 mins, Dev 10 mins, Review & Retro 20 mins, [Backlog Refinement](../episodes/backlog_refinement.md) 10 mins) |
 | 14:00-14:10   | Coffee & Questions |
 | 14:10-15:10   | Sprint 3 (Same timings as Sprint 2) |
-| 15:10-16:10   | Sprint 4 (Same timings as Sprint 2) |
-| 16:10-16:30   | Course Recap & Close |
+| 15:10-15:15   | Quick Break |
+| 15:15-16:15   | Sprint 4 (Same timings as Sprint 2) |
+| 16:15-16:30   | Course Recap & Close |
 
 
 
