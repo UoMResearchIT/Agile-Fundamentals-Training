@@ -10,7 +10,7 @@ exercises: 0
     * [Scrum Master](../learners/reference.md#scrum-master). The expected responsibilities for the this role are [here](../profiles/profiles.html#scrum-master)
     * [Developer](../learners/reference.md#developer). The expected responsibilities for this role [here](../profiles/profiles.html#developer).
 
-Where this course varies to a real department project, is that we also have people acting a **[Facilitator](../profiles/profiles.html#facilitator)**. This is not a [Scrum](../learners/reference.md#scrum) role but for the purposes of this course, will assume the role of [Product Owner](../learners/reference.md#product-owner), representing a research team (i.e., [Stakeholders](../learners/reference.md#stakeholder)) who are only "lightly engaged" with the process, and will help you clarify requirements as needed. 
+Where this course is different to a real project, is that we also have people acting a **[Facilitator](../profiles/profiles.html#facilitator)**. This is not a [Scrum](../learners/reference.md#scrum) role but for the purposes of this course, will assume the role of [Product Owner](../learners/reference.md#product-owner), representing a research team (i.e., [Stakeholders](../learners/reference.md#stakeholder)) who are only "lightly engaged" with the process, and will help you clarify requirements as needed. The Facilitator will also ensure that their group is running to schedule.
 
 ## Agenda
 | Time          | Item                                                      |
