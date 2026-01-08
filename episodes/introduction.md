@@ -6,9 +6,9 @@ exercises: 0
 
 ## Outline
 * You are going to spend the day being part of a [Scrum Team](../learners/reference.md#scrum-team), working together on a micro-project.
-* We will be adopting the various [Scrum](../learners/reference.md#scrum) roles as defined in [the reference section](../learners/reference.md#roles). On this course, you will all have a go at assuming the following two Scrum roles:
-    * [Scrum Master](../learners/reference.md#scrum-master). The expected responsibilities for the this role are [here](../profiles/profiles.html#scrum-master)
-    * [Developer](../learners/reference.md#developer). The expected responsibilities for this role [here](../profiles/profiles.html#developer).
+* We will be adopting the various [Scrum](../learners/reference.md#scrum) roles as defined in [the reference section](../learners/reference.md#roles). On this course, you will be working in Scrum Teams and will assume the following two Scrum roles:
+    * [Scrum Master](../learners/reference.md#scrum-master). Most attendees will be given the opportunity to have a go at this role. The expected responsibilities are [here](../profiles/profiles.html#scrum-master)
+    * [Developer](../learners/reference.md#developer). All attendees will have a go at this role. The expected responsibilities are [here](../profiles/profiles.html#developer).
 
 Where this course is different to a real project, is that we also have people acting a **[Facilitator](../profiles/profiles.html#facilitator)**. This is not a [Scrum](../learners/reference.md#scrum) role but for the purposes of this course, will assume the role of [Product Owner](../learners/reference.md#product-owner), representing a research team (i.e., [Stakeholders](../learners/reference.md#stakeholder)) who are only "lightly engaged" with the process, and will help you clarify requirements as needed. The Facilitator will also ensure that their group is running to schedule.
 
@@ -49,6 +49,6 @@ The following slide, from the [Pre-Reading](../learners/setup.md#pre-reading) ma
 - You will be working on a [Scrum Team](../learners/reference.md#scrum-team) of [Developers](../learners/reference.md#developer) for the day.
 - All attendees will fulfil the [Developer](../profiles/profiles.html#developer) role at some point.
 - Most attendees will also fulfil the [Scrum Master](../profiles/profiles.html#scrum-master) role at some point.
-- The [Facilitator](../profiles/profiles.html#facilitator) is a role specific to the training course and will assume the [Product Owner](../profiles/profiles.html#acting-as-product-owner) role throughout the workshop, although you will have the oppotunity to temporarily act as a PO through specific challenges.
+- The [Facilitator](../profiles/profiles.html#facilitator) is a role specific to the training course and will assume the [Product Owner](../profiles/profiles.html#acting-as-product-owner) role throughout the workshop, as well as keeping the Scrum Team on schedule. You will have the oppotunity to temporarily act as a PO through specific challenges.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
