@@ -1,166 +1,134 @@
 ---
 title: "Sprint Development Work"
-teaching: 20
+teaching: 12
 exercises: 0
 ---
 
-<!---
+
 :::::::::::::::::::::::::::::::::::::: questions 
 
-- What procedures to we need to follow during the sprint development work?
-- How do we create new branches?
-- How do we commit changes to our GitHub repo and request/perform code reviews?
+- How do Developers select, manage, and progress User Stories during a Sprint?
+- How can teams improve collaboration using agreed ways of working?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Learn about the Git and GitHub conventions followed by the RSE dept.
+- Understand how Sprint Development work is organised and managed using the Sprint Backlog and Kanban board.
+- Learn how to manage blocked work effectively.
+- Explore collaborative ways of working and apply improvements from the Sprint Retrospective.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
---->
+
 
 ## Introduction
-During the Sprint Development time, you will be doing the work required to complete the [Sprint Backlog](../learners/reference.md#sprint-backlog) Issues that you selected for the current Sprint, to fulfil the [Sprint Goal](../learners/reference.md#sprint-goal). Most of this current episode will guide you through the required processes. The remaining sections (after the challenges) are provided as reference materials.
+During the Sprint Development period, you will complete the work required to finish the Sprint Backlog Stories selected for the current Sprint, in order to achieve the Sprint Goal.
+
+## Selecting User Stories
+
+During the Sprint, participants working in Development roles (this may also include the Scrum Master and/or Product Owner in this course) will select Stories from the Sprint Backlog to work on.
+
+Once a Story is selected:
+
+- The Developer must assign the Story to themselves.
+- Move the Story from the “To Do” column to the “Doing” column on the Kanban board.
+
 
 ::::::::::::::::::::::::::::::::::::: callout
-## Scrum Masters
-As you can imagine, the [Scrum Team](../learners/reference.md#scrum-team) will be really busy in the limited time for development work. Perhaps you can be in charge of reading the notes and checking that all of the challenges below are attempted. You can also contribute to development work if necessary but your main job is to ensure the Development Team are using the tools correctly and following the Scrum process.
-:::::::::::::::::::::::::::::::::::::
+## How many Stories can I put into "In Progress"?
 
-## Selecting Issues
+In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked on at the same time in each stage of the workflow. WIP limits help by:
 
-During the Sprint, those working in Development roles (this could also include the [Scrum Master](../learners/reference.md#scrum-master) and/or [Product Owner](../learners/reference.md#product-owner) in this course) select [Issues](../learners/reference.md#issue-github) from the [Sprint Backlog](../learners/reference.md#sprint-backlog) that they will work on. As soon as an Issue is selected to be worked on, the [Developer](../learners/reference.md#developer) must assign the [Task](../learners/reference.md#task) to themselves in the [GitHub Project](../learners/reference.md#github-project) and also mark its Status as "In Progress". 
+- Reducing multitasking and [context switching](https://www.atlassian.com/work-management/project-management/context-switching) between tasks
+- Highlighting bottlenecks where work is getting stuck
+- Improving workflow, so tasks are completed faster
 
-::::::::::::::::::::::::::::::::::::: callout
-## How many tasks can I put into "In Progress"?
-In the world of [Scrum](../learners/reference.md#scrum), limiting the number of tasks owned by one member of the technical team that are in the "In Progress" column is called a WIP (Work in Progress) Limit. It is usual for this to be set at two per [Developer](../learners/reference.md#developer) and will help to keep your workload manageable. If a [Task](../learners/reference.md#task) is blocked because the owner is waiting on something, then it's Status should be updated to "Blocked", as it is not being worked on actively. This then frees up a Developer to work on another [Issue](../learners/reference.md#issue-github) instead. It is also useful to comment on the Issue stating why it is blocked and link any other Issues to it by typing the number of Issue preceded by the `#` symbol.
+WIP limits can be applied to individuals, teams, or even the entire organisation. They can be set for the whole “In Progress” area of a Kanban board, for specific columns, or for both.
+
+![WIP examples](./fig/WIP-examples.png){alt='WIP examples.'}
+
+In this course, your sprint backlog acts as a Kanban board with the following columns: "To Do", "Doing", "Blocked", and "Done". You must apply WIP limits to the "Doing" column, and optionally to the "Blocked" column, depending on what you want to control or observe.
+
+A good starting point for teams is to set the WIP limit equal to the number of people working. For example, if three people are working on the project, only three Stories should be in the "Doing" column at any time. A new Story can be moved into "Doing" only when there are fewer than three Stories already there.
+
+Similarly for a single person working on a project, a good starting point is to allow only one Story in the "Doing" column by setting its WIP limit to 1. This helps maintain focus, efficiency, and adaptability.
+
+> **Extra Reading:** If you are interested in learning more about WIP limits and related concepts, you can refer to [The Kanban Guide
+for Scrum Teams](https://scrumorg-website-prod.s3.amazonaws.com/drupal/2021-01/01-2021%20Kanban%20Guide.pdf?nexus-file=https%3A%2F%2Fscrumorg-website-prod.s3.amazonaws.com%2Fdrupal%2F2021-01%2F01-2021%2520Kanban%2520Guide.pdf) .
+
+### Handling Blocked Stories
+
+If a Story becomes blocked because the owner (of the Story) is waiting on something:
+
+- Move the Story to the “Blocked” column on the Kanban board.
+- This indicates that the Story is no longer being actively worked on.
+- The developer then picks up another story from the "To Do" column and moves it to the "Doing" column on the Kanban board (note that this should not exceed the WIP limit).
+
+**Good practice:**
+- Add a comment explaining why the Story is blocked.
+- Link any related Stories where relevant.
+
 ::::::::::::::::::::::::::::::::::::: 
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 1: Select a task to work on
+## Challenge 1: Select a Story to work on (10 minutes)
 
-- Each RSE working in the [Developer](../learners/reference.md#developer) role, select a [Task](../learners/reference.md#task) from the [Sprint Backlog](../learners/reference.md#sprint-backlog), assign it to yourself and mark its status as "In Progress".
-- Only one developer ought to be assigned to each [Issue](../learners/reference.md#issue-github) so ownership of the Issue is clear. To explore how to handle scenarios involving multiple contributors, see the [Handling Multiple Owners of Issues](../learners/handbook.md#handling-mid-sprint-requirement-changes) section of the handbook.
-- As you update the status, check the "Current Sprint" view in your team's [GitHub Project](../learners/reference.md#github-project). What happens to the location of the Issue on the [Kanban](../learners/reference.md#kanban) board, as its status is updated? You can also update an Issue's status by dragging it between columns on the Kanban board.
+- As a Team set WIP limit for "Doing" column (one Story per Developer).
+- Each participant working in the Developer role should select a Story they want to work on from the Sprint Backlog.
+- Assign the Story to yourself by writing your name on it.
+- Move the Story from the "To Do" column to the "Doing" column on the Kanban board (Keep in mind WIP limit for "Doing" column).
+- When work is complete, move the Story from the "Doing" column to the "Done" column on the Kanban Board.
 
-::::::::::::::::::::::::::::::::::::
+> **Important:** An item can only be marked as "Done" and moved to the "Done" column once it meets the team’s Definition of Done (DoD). Before moving it to "Done" column, ensure that all criteria in the DoD have been satisfied.
 
-::::::::::::::::::::::::::::::::::::: callout
+### Ways of Working
 
-## API Reminder
+You may decide as a team how you want to work on the Stories, but your approach should encourage **team collaboration**.
 
-URL for obtaining a list of all available API functions:    
-- http://10.99.53.60/api/ui
+A few options include:
 
-Example calls to the API:    
-- http://10.99.53.60/api/customers    
-- http://10.99.53.60/api/venues
+- Team members working individually as developers on separate Stories.
+- Dividing roles (for example: one designer, one or two developers/builders, one tester, etc.).
+- Using an Agile **pair-programming approach**, where:
+  - One person does the programming (in this course, is referred to building/development).
+  - Another reviews it to ensure it meets the acceptance criteria.
+  - (Reminder: You are not doing any programming in this course, but you can follow this approach in this course to improve collaboration.)
 
-:::::::::::::::::::::::::::::::::::::
 
-## Issue Status Updates
-Each [Issue](../learners/reference.md#issue-github) in the project has a comments field, where any progress updates, assumptions and any other notes relevant to the  [Task](../learners/reference.md#task) can be recorded. The first comment is the Issue Description and can contain Task lists and other meta data. Comments can also be used to link to other Issues in the Project (or related repos), for example if they are blocking progress. To link to other Issues, type a `#` symbol and select from the drop-down list. They can be used to mention/tag other GitHub users in your team (they will receive a notification) and to notify them of anything important or to ask a question. They can add another comment to reply. To tag people, use the `@` symbol and select the user from the drop-down list.
+## Further Instructions
 
-::::::::::::::::::::::::::::::::::::: callout
+### Online Participants
 
-## Relax: We know you don't have very long...
-This exercise is not about producing perfect code and we don't expect to see a flawless application at the end of the sprint (or even the whole workshop). 
+- As you are using **Minecraft**, you can not start working on your Stories until all team members have gathered in the valley.
+- Once everyone is together in the same place then you can start working on your Stories.
+- If a team member is lost:
+  - Brainstorm as a team and come up with a strategy to find them in the valley.
 
-Remember, this is about learning our departmental Scrum process rather than the final product:
+### Team Collaboration and Improvement
 
-- Any bugs will provide great examples of Issues that can be added to the [Product Backlog](../learners/reference.md#product-backlog) later!
-- Any breakdown in organisation will provide great examples of things to be raised in the [Sprint Retrospective](../learners/reference.md#sprint-retrospective-meeting) later.
-- Continuous improvement is a key part of [Scrum](../learners/reference.md#scrum) and you're only just starting out!
+- Consider what you discovered during the **Sprint Retrospective** (if this is not your first Sprint).
+- Reflect on team dynamics and any challenges identified.
+- Implement the agreed improvements and new ways of working during this challenge to improve collaboration if required.
 
-::::::::::::::::::::::::::::::::::::: 
+### Scrum Master Responsibilities
 
-## Working with Branches and Issues
-
-It is now time to pick a GitHub [Issue](../learners/reference.md#issue-github) and create a branch to link the two together. Note that any branch you create, should follow the [naming convention]()(../learners/handbook.md#git-and-github-conventions). The development of features or bug fixes should be done on branches that stem from the "development" branch. You can automatically meet the naming convention and associate the brnach with the Issue by selecting an Issue and choosing the "Create a Branch" hyperlink in the "Development" section of the right-hand side bar. This will create a remote branch which you can pull onto your local machine by checking it out.
-
-::::::::::::::::::::::::::::::::::::: challenge 
-
-## Challenge 2: Create a new branch from your teams Code Repo.
-- If you are working on a development Task, create a new feature branch from the "development" branch via GitHub by choosing "Create a Branch" from the side bar on the Issue page (or create it locally following the naming convention).
-- Pull the new remote branch to your local repo (if you created it via GitHub on the remote first).
-- Begin the development work and don't forget to commit regularly to your new feature branch.
+- Ensure the team agrees on how they will work before starting.
+- Make sure every team member supports the chosen way of working.
+- Monitor the time throughout the challenge to keep it time boxed.
+- Ensure the team is working as agreed and following the instructions.
 
 ::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 3: Keep your Issue updated using the comments.
-- As you are working on your Task, use the comments field within the [Issue](../learners/reference.md#issue-github) to update on progress, record any assumptions and/or make any other notes relevant to the Task.
-- Scrum Masters -- keeping scanning over the [Kanban](../learners/reference.md#kanban) board and monitor progress updates when reported by developers so you have a holistic view of how the project is progressing and what is blocking progress. If your development team are following the process, you shouldn't have to hassle them for updates!
 
-(We know you don't have long, but have a go at adding at least one comment!)
-::::::::::::::::::::::::::::::::::::
-
-::::::::::::::::::::::::::::::::::::: callout
-
-## Mid-Sprint Updates to Requirements
-
-It's not common for requirements to need updating mid-sprint as sprint duration should be adapted to match the rate of change of [Stakeholder](../learners/reference.md#stakeholder) needs, but it can happen. For example if there was an urgent update to tackle a security breach or risk. If this does occur, the current active sprint should be stopped and the [Scrum Team](../learners/reference.md#scrum-team) need to follow the [Backlog Refinement](../learners/reference.md#backlog-refinement) process, before starting a new sprint. 
-
-(If an urgent change in requirements is announced, see [Backlog Refinement Episode: Mid-Sprint Changes](../episodes/backlog_refinement.md#handling-mid-sprint-requirement-changes))
-
-:::::::::::::::::::::::::::::::::::::
-
-### Completing an Issue
-Once a [Developer](../learners/reference.md#developer) has finished work on an [Issue](../learners/reference.md#issue-github), if it involves a code change, a pull request (PR) must be raised and linked to it. A review of the PR must be performed by another member of your team, before its status can be updated to "Done". All Issue types, when completed, should be updated to "Awaiting Review" for this period and a reviewer must be assigned to check the work.
-
-#### Pull Requests (PRs) and Reviews
-For software development [Issues](../learners/reference.md#issue-github), a PR on GitHub must be raised. This is a request to merge the feature back into the development branch. Any conflicts must be resolved first by pulling the remote development branch into the feature branch locally. Branch protection rules are set up in the code repository templates, to protect named branches `main`, `master`, `dev` and `development` from merges without prior review and approval and the resolution of all outstanding conversations on the PR.
-
-#### Who is responsible for merging the PRs?
-The [Developer](../learners/reference.md#developer) who raised the PR is responsible for merging that branch into the development branch once conflicts have been resolved on the feature branch and the appropriate approvals have been received. They should assign ownership of the PR to themselves on its creation. It should also be added to the appropriate sprint on the project.
-
-#### Who is responsible for reviewing PRs?
-Any member of the [Development Team](../learners/reference.md#development-team) can review a PR request, except for the [Developer](../learners/reference.md#developer) who raised it. Reviews should be requested by the raiser of the PR when it is created. If changes are requested, the Developer should click the "Reqeuest Re-Review" button next to the reviewer's name in the right-hand side bar after making changes to notify the reviewer that they are required to check the PR again.
-
-
-::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 4: Raise a Review Request
-- If you have finished working on an Issue, update its status to "Awaiting Review".
-- If you are working on a coding type Issue, create a PR, assign yourself as owner, and assign another member of your team as the reviewer.
-- As a team, try to share the PR reviewing between as many members as possible.
-::::::::::::::::::::::::::::::::::::
-
-::::::::::::::::::::::::::::::::::::: callout
-
-## I didn't follow the naming convention and now the checks are failing!
-
-If you made the mistake of creating a repo that violates the naming convention, thankfully this is an easy fix. If you head to the repository settings, you can simply change the name of the repo to something that matches the convention. GitHub will maintain permanent redirects to any URLs referencing the old name so nothing will break.
-
-If you created and pushed a branch which doesn't follow the branch naming convention, then maybe try to create the branch from the GitHub issue page (as instructed in Challenge 2 above) using the link in the sidebar next time, as this will name the branch as per the convention and link it to the issue automatically. The way to fix this is to branch from your current feature branch with a new branch that follows the naming convention. You will then need to push this and raise a new PR from that branch. Close the old PR and delete the old branch both locally and from the remote. It is as if it never happened! Let's hope no-one checked that wonky branch out in the meantime!
-
-:::::::::::::::::::::::::::::::::::::
-
-::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 5: Perform a Review
-- If you have been assigned to review a PR, check the work carried out according to the [handbook process](../learners/handbook.md#pull-request-reviews) and choose to Approve, Request Changes or Comment on the PR. 
-- For non-coding tasks with no PR, the work can be reviewed and commented on in the comments section of the [Issue](../learners/reference.md#issue-github).
-- If you are reviewing a PR request, use the GitHub PR page to add comments, suggest improvements and approve the PR if appropriate.
-::::::::::::::::::::::::::::::::::::
-
-::::::::::::::::::::::::::::::::::::: challenge 
-## Challenge 6: Post Review
-- If your Reviewer has approved your work, you can finally mark the project Issue's status as "Done".
-- If it is a coding type  [Task](../learners/reference.md#task), in the GitHub code repos PR page, merge the PR in to the "development" branch and delete the feature branch. You can automatically configure your repository to delete "head branches" when a PR is merged to save a button click!
-- If changes have been requested on a PR, move the [Issue](../learners/reference.md#issue-github) back to "In Progress".
-- Go back to you branch and work through the changes. Don't forget to reply to conversations on the PR page on GitHub and mark conversations as "resolved" when you have addressed the issue.
-- Remember to re-request a review from your reviewer in GitHub to ensure they are notified you have completed changes.
-::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: keypoints
 
-- We follow a set of conventions for the setting up of GitHub Code Repos and Projects.
-- Templates exist for Code Repos and [GitHub Projects](../learners/reference.md#github-project) that have much of the set-up already done, such as branch protection rules.
-- We follow the "GitFlow" paradigm for creating feature branches and merging back to the `development` and `main` branches.
-- We also follow conventions for the naming of feature branches and release versions.
-- Each completed [Task](../learners/reference.md#task) must be reviewed and accepted by another team member, before it can have its status updated to "Done"
-- GitHub provides lots of tools to allow status updates and reviews of [Issues](../learners/reference.md#issue-github) and PRs to be well-documented and transparent -- so use them continuously!
+- Developers select Stories from the Sprint Backlog to work on during the Sprint Development, in order to achieve the Sprint Goal.
+- Work is managed using the Kanban board by assigning Stories and moving them across columns.
+- Blocked Stories must be moved to the "Blocked" column, with clear comments explaining the issue, to allow Developers to pick up other work.
+- Teams agree on ways of working that encourage collaboration and apply improvements identified during the Sprint Retrospective.
+- The Scrum Master ensures the team follows the agreed process, manages time, and supports effective collaboration.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
