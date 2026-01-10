@@ -73,8 +73,10 @@ episodes:
 # Information for Learners
 learners:
 - setup.md
-- reference.md
 - organiser-guide.md
+- reference.md
+- po-guide.md
+
 
 
 # Information for Instructors
