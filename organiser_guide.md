@@ -213,4 +213,4 @@ If using Stattys:
 
 ## 4. Product Owner's Guide
 
-The PO Guide (which contains the Product Vision and all the details required to perform the PO role effectively) should be shared with individuals performing the PO role. The guide should not be shared directly with course participants. You can find it [here](./poguide.md).
+The PO Guide (which contains the Product Vision and all the details required to perform the PO role effectively) should be shared with individuals performing the PO role. The guide should not be shared directly with course participants. You can find it [here](../learners/po_guide.md).
