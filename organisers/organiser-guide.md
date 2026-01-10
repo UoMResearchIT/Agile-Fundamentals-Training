@@ -40,6 +40,7 @@ You need enough **clear wall space** for:
 - This teaches an important agile skill: **creating a collaborative workspace**
 - In fact re-arranging the working environment to make it more collaboration-friendly is one of the essential skills of an agilist.
 
+![Room Setup with Wall Space](./fig/room-setup-with-wall-space.png){alt='Room Setup with Wall Space'}
 
 ## 2. Tables for Teams
 
@@ -191,6 +192,8 @@ You will need duct tape to:
 
 Recommended:
 - **Blue painter’s tape (Scotch)**
+  
+![Blue painter’s tape](./fig/duct-tape.png){alt='Blue painter’s tape'}
 
 ### 3.4. Markers
 
@@ -206,4 +209,4 @@ If using Stattys:
 
 ## 4. Product Owner's Guide
 
-The PO Guide (which contains the Product Vision and all the details required to perform the PO role effectively) should be shared with individuals performing the PO role. The guide should not be shared directly with course participants.
+The PO Guide (which contains the Product Vision and all the details required to perform the PO role effectively) should be shared with individuals performing the PO role. The guide should not be shared directly with course participants. You can find it [here](./po-guide.md).
