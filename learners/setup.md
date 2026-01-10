@@ -64,4 +64,4 @@ Minecraft Education is _not currently supported on Linux operating systems_.
 
 ## 3. Course Organisers Guide
 
-If you are the organiser of this course and require information on how to run it and the necessary requirements, please refer to the Organiser’s Guide [here](../organisers/organiser-guide.md).
+If you are the organiser of this course and require information on how to run it and the necessary requirements, please refer to the Organiser’s Guide [here](../learners/organiser_guide.md).
