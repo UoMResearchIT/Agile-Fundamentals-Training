@@ -1,7 +1,7 @@
 # 🏙️ Neighborhood Smart City LEGO/Minecraft Simulation – Product Vision & Product Owner's (P.O.) Guide
 
 > [!NOTE]   
-> ⚠️ This guide is not a checklist and not a script.
+> This guide is not a checklist and not a script.
 > It is **for the P.O. only** and **should NOT be shared directly with participants**.
 
 ::::::::::::::::::::::::::::::::::::: callout 
