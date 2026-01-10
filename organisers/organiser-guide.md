@@ -4,7 +4,7 @@ This guide explains how to set up the room and materials for an in-person worksh
 
 ## Summary Checklist
 
-- ✔ Clear wall space (minimum 2 x 2 metres)
+- ✔ Clear wall space (minimum 2 x 2 metres) for USM and Sprint Boards (Alternatively ou can also use Whiteboard for USM (User Story Mapping) and Flipcharts for sprint boards)
 - ✔ Tables for each team
 - ✔ LEGO sets (1500 pieces for 20 people)
 - ✔ Post-its or Stattys (3 colours)
@@ -16,19 +16,22 @@ This guide explains how to set up the room and materials for an in-person worksh
 
 ## 1. Room Setup
 
-### Wall Space (Very Important)
+### Wall Space or Whiteboard and Flipcharts
 
 You need enough **clear wall space** for:
+
 - Story mapping  
-- Sprint boards  
+- Sprint boards
+
+Alternatively you can aslo use Whiteboard for USM and Flipcharts for sprint boards.
 
 **Minimum requirement:**
-- Around **2 x 2 metres** of wall space
-- Suitable for **20–30 participants**
+- Around 2 x 2 metres of wall space
+- Suitable for 20–30 participants
 - The wall should be:
-  - In the **centre**
-  - **Easy to see**
-  - **Easy to reach** for everyone
+  - In the centre
+  - Easy to see
+  - Easy to reach for everyone
 
 **Important mindset:**
 - The wall is **not yours**
@@ -57,12 +60,11 @@ You need enough **clear wall space** for:
 - While each teams having their own Product Owner. Select from within each Team and Provide them PO Guide with all Product details etc.
 
 Nothing special is needed here…  
-**Except one small trick.**
 
-
-Intentionally Forget the “Integration Table” !
+**Except one small trick.** Intentionally Forget the “Integration Table” !
 
 You might think:
+
 > “The teams will need an extra table to integrate the city in the end.”
 
 You are right — **but do not tell them**.
@@ -81,7 +83,7 @@ You are right — **but do not tell them**.
 
 - Let them struggle a little
 - This is **safe failure**, and it creates strong learning
-- It is okay to be **a bit evil** for learning purposes 😉
+- It is okay to be **a bit evil** for learning purposes 
 
 You can adjust your level of “evilness” to suit your style.
 
@@ -124,11 +126,13 @@ Key lesson:
 ### 3.1. Post-its or Stattys?
 
 **Post-its**
+
 - Easy to find
 - Work well
 
 **Stattys (recommended)**
-- Stick using **static electricity**
+
+- Stick using static electricity
 - Very easy to move and rearrange
 - Great for:
   - Big walls
@@ -137,11 +141,11 @@ Key lesson:
 
 **Colour Coding**
 
-- Use **three different colours** for:
+- Use three different colours for:
   - User story mapping
-- Use **rectangular Post-its (5 x 3)** for:
+- Use rectangular Post-its (5 x 3) for:
   - Adding details to backlog items
-- These are used during **Product Backlog Refinement**
+- These are used during Product Backlog Refinement
 
 
 ### 3.2. LEGO Sets – What You Need
