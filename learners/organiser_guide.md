@@ -4,13 +4,13 @@ This guide explains how to set up the room and materials for an in-person worksh
 
 ## Summary Checklist
 
-- ✔ Clear wall space (minimum 2 x 2 metres) for USM and Sprint Boards (Alternatively ou can also use Whiteboard for USM (User Story Mapping) and Flipcharts for sprint boards)
-- ✔ Tables for each team
-- ✔ LEGO sets (1500 pieces for 20 people)
-- ✔ Post-its or Stattys (3 colours)
-- ✔ Rectangular Post-its for details
-- ✔ Blue painter’s tape
-- ✔ Permanent markers
+- Clear wall space (minimum 2 x 2 metres) for USM and Sprint Boards (Alternatively ou can also use Whiteboard for USM (User Story Mapping) and Flipcharts for sprint boards)
+- Tables for each team
+- LEGO sets (1500 pieces for 20 people)
+- Post-its or Stattys (3 colours)
+- Rectangular Post-its for details
+- Blue painter’s tape
+- Permanent markers
 
 ----------
 
