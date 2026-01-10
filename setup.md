@@ -15,8 +15,7 @@ The course is designed to support both in-person and online formats:
 ## 1. Prerequisites for Course Participants
 
 ::::::::::::::::::::::::::::::::::::::::::  prereq
-
-all participants
+All Participants
 
 ### Learn Scrum Roles 
 
@@ -26,7 +25,6 @@ all participants
 ::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::::::::  prereq
-
 Online Participants
 
 ### Set Up Minecraft Education 
