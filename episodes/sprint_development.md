@@ -38,7 +38,7 @@ Once a Story is selected:
 ::::::::::::::::::::::::::::::::::::: callout
 ## How many Stories can I put into "In Progress"?
 
-In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked on at the same time in each stage of the workflow. WIP limits help by:
+In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked on at the same time in each stage of the [workflow](../learners/reference.md#kanban-workflow). WIP limits help by:
 
 - Reducing multitasking and [context switching](https://www.atlassian.com/work-management/project-management/context-switching) between tasks
 - Highlighting bottlenecks where work is getting stuck
@@ -48,7 +48,7 @@ WIP limits can be applied to individuals, teams, or even the entire organisation
 
 ![WIP examples](./fig/WIP-examples.png){alt='WIP examples.'}
 
-In this course, your sprint backlog acts as a Kanban board with the following columns: "To Do", "Doing", "Blocked", and "Done". You must apply WIP limits to the "Doing" column, and optionally to the "Blocked" column, depending on what you want to control or observe.
+In this course, your sprint backlog acts as a Kanban board with the following workflow/columns: "To Do", "Doing", "Blocked", and "Done". You must apply WIP limits to the "Doing" column, and optionally to the "Blocked" column, depending on what you want to control or observe.
 
 A good starting point for teams is to set the WIP limit equal to the number of people working. For example, if three people are working on the project, only three Stories should be in the "Doing" column at any time. A new Story can be moved into "Doing" only when there are fewer than three Stories already there.
 
