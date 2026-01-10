@@ -73,7 +73,7 @@ episodes:
 # Information for Learners
 learners:
 - setup.md
-- organiserguide.md
+- organiser_guide.md
 - reference.md
 
 
