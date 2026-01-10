@@ -117,7 +117,6 @@ Key lesson:
 
 👉 Never accept blame — **turn it into learning**.
 
----
 
 ## 3. Stationery and Materials
 
@@ -147,6 +146,8 @@ Key lesson:
 ### 3.2. LEGO Sets – What You Need
 
 You will need LEGO bricks for the workshop.
+
+![Classic LEGO Sets](./fig/lego-sets.png){alt='Classic LEGO Sets'}
 
 Recommended sets:
 - **LEGO Classic 10696** – 484 pieces
