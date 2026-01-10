@@ -116,6 +116,11 @@ An acronym detailing elements a Product Backlog Item needs to meet the Definitio
 - **S** - Small  
 - **T** - Testable
 
+# K
+
+## Kanban Workflow 
+A visual process management system that emphasises continuous delivery and optimisation of services or products. It utilizes Kanban cards to represent work items and visualizes the flow of tasks on a board, allowing teams to manage their work, set policies, measure metrics, and deliver value more effectively than traditional methodologies like Waterfall.
+
 # M
 
 ## MetaScrum
