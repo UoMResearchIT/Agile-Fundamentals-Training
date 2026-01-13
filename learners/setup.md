@@ -12,16 +12,24 @@ The course is designed to support both in-person and online formats:
 
 **Note:** This is an introductory course and requires no prior knowledge of Agile, Scrum, or Project Management. However, participants must complete some setup tasks and familiarise themselves with their roles before the workshop. Details are provided below.
 
-::::::::::::::::::::::::::::::::::::::::::  prereq
+## 1. Prerequisites for Course Participants
 
-.
+::::::::::::::::::::::::::::::::::::::::::  prereq 
 
-### 1. Learn Scrum Roles (all participants)
+## All Participants
+
+### Learn Scrum Roles 
 
 1. Check your assigned role for the course, which will be shared with you before the workshop: Developer, [Scrum Master](../learners/reference.md#scrum-master), or [Product Owner](../learners/reference.md#product-owner).
 2. Review the [Learner Profiles](../profiles/profiles.html) to understand your role, your responsibilities, and what is expected of you during the course.
 
-### 2. Set Up Minecraft Education (Online Participants)
+::::::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::::::::  prereq 
+
+## Online Participants
+
+### Set Up Minecraft Education 
 
 This course requires Minecraft Education to be installed and ready to use before the session.
 
@@ -49,4 +57,11 @@ Minecraft Education is _not currently supported on Linux operating systems_.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
- 
+## 2. Prerequisites for Course Facilitators
+
+- See Facilitator responsibilities in learner's profile here.
+- You need to switch the course from "Learner View" to "Instructor View". In Instructor View, you will find additional guidance notes for facilitators in each chapter, including step-by-step guidance and extra details to support you.
+
+## 3. Course Organisers Guide
+
+If you are the organiser of this course and require information on how to run it and the necessary requirements, please refer to the Organiser’s Guide [here](../learners/organiser_guide.md).

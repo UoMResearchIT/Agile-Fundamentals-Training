@@ -16,8 +16,10 @@ title: 'Agile methods for dRTPs'
 # Date the lesson was created (YYYY-MM-DD, this is empty by default)
 created: '2025-11-27'
 
+designed by: Adina Rahim
+
 # Comma-separated list of keywords for the lesson
-keywords: 'agile, scrum, RSE, software, lesson'
+keywords: 'agile, scrum, kanban, dRTPs, software, lesson'
 
 # Life cycle stage of the lesson
 # possible values: pre-alpha, alpha, beta, stable
@@ -71,8 +73,10 @@ episodes:
 # Information for Learners
 learners:
 - setup.md
-- handbook.md
+- organiser_guide.md
 - reference.md
+- po_guide.md
+
 
 
 # Information for Instructors
