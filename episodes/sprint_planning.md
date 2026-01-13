@@ -17,14 +17,14 @@ exercises: 0
 
 By the end of this chapter, you will be able to:
 
-- Understand the purpose and structure of a Sprint Planning meeting in Scrum.
-- Understand and define clear Definition of Done (DoD).
-- Define a clear and achievable Sprint Goal using the SMART criteria.
+- Understand the purpose and structure of a Sprint Planning meeting in [Scrum](../learners/reference.md#scrum).
+- Understand and define clear [Definition of Done](../learners/reference.md#definition-of-done) (DoD).
+- Define a clear and achievable [Sprint Goal](../learners/reference.md#sprint-goal) using the SMART criteria.
 - Identify candidate backlog items that align with the Sprint Goal.
-- Estimate Story Points for each user story using Planning Poker.
+- Estimate [Story Points](../learners/reference.md#story-points) for each user story using Planning Poker.
 - Validate the Sprint Goal and sprint scope based on effort estimates.
-- Create a Sprint Backlog and commit to the sprint, including Stroies and priorities.
-- Collaborate effectively as a Scrum Team to plan and commit to a realistic sprint.
+- Create a [Sprint Backlog](../learners/reference.md#sprint-backlog) and commit to the sprint, including Stroies and priorities.
+- Collaborate effectively as a [Scrum Team](../learners/reference.md#scrum-team) to plan and commit to a realistic sprint.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -32,13 +32,13 @@ By the end of this chapter, you will be able to:
 
 ## 3.1. Introduction
 
-To recap from previous Chapters, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#1defining-the-product) phase to defining and organising stakeholder needs through the Product Backlog. You worked with the Product Owner (P.O.) to translate these insights into clear, prioritised User Stories. Through [Backlog Refinement](../episodes/backlog_refinement.md), you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
+To recap from previous Chapters, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#1defining-the-product) phase to defining and organising stakeholder needs through the [Product Backlog](../learners/reference.md#product-backlog). You worked with the[Product Owner](../learners/reference.md#product-owner) (P.O.) to translate these insights into clear, prioritised User Stories. Through [Backlog Refinement](../episodes/backlog_refinement.md), you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
 
-Now, it’s time to move forward. In this next chapter, you’ll learn how to take that refined Product Backlog and plan your Sprint. In Scrum, a sprint is a short, time-boxed period during which the Scrum Team works to complete a set of product backlog items. Sprints typically last two to four weeks. 
+Now, it’s time to move forward. In this next chapter, you’ll learn how to take that refined Product Backlog and plan your Sprint. In Scrum, a sprint is a short, time-boxed period during which the Scrum Team works to complete a set of [product backlog items](../learners/reference.md#product-backlog-item-pbi). Sprints typically last two to four weeks. 
 
 Sprint planning is a Scrum event held at the beginning of a sprint to set expectations for upcoming work. The team collaborates to define sprint goals, determine what work can be accomplished within the sprint, and outline the steps for completing the necessary tasks. 
 
-The key participants of the Sprint planning meetings are P.O., the Development Team and Scrum Master. 
+The key participants of the Sprint planning meetings are P.O., the [Development Team](../learners/reference.md#development-team) and Scrum Master. 
 
 - The P.O. defines the sprint goal (we will cover it in detail in the [section below](../episodes/sprint_planning.md#321define-the-sprint-goal)) based on the value that they seek and what backlog items contribute to that goal.
 - The Development Team needs to understand how they can or can't deliver that goal.
@@ -63,7 +63,7 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 > **Note:** _If you are about to plan your **first sprint**, you can skip this section._
 
-Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during Sprint Retrospective Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
+Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during [Sprint Retrospective](../learners/reference.md#sprint-retrospective) Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
@@ -114,13 +114,13 @@ Before we can decide what to plan for the sprint, there is one critical question
 
 **How will we know when work is truly finished?**
 
-Without a shared understanding of what “done” means, teams risk planning work that cannot realistically be completed within the sprint, underestimating effort, or disagreeing later on whether a user story is complete. This often leads to unfinished work, rework, and frustration during the Sprint Review.
+Without a shared understanding of what “done” means, teams risk planning work that cannot realistically be completed within the sprint, underestimating effort, or disagreeing later on whether a user story is complete. This often leads to unfinished work, rework, and frustration during the [Sprint Review](../learners/reference.md#sprint-review).
 
 To avoid this, Scrum teams establish a shared agreement called the Definition of Done (DoD) before committing to sprint work.
 
 ### 3.3.0.	Definition of Done (DoD)
 
-- The Definition of Done includes all of the characteristics and standards an Increment needs to meet in order to be released.
+- The Definition of Done includes all of the characteristics and standards an [Increment](../learners/reference.md#increment) needs to meet in order to be released.
 - The DoD should be inspected and adapted at the [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
@@ -172,7 +172,7 @@ That’s where the sprint goal helps.
 
 A sprint goal explains the purpose of the sprint. It gives the team a shared objective and reminds everyone why the sprint is worth doing.
 
-So far in this course, your goal has been to work toward a Minimum Viable Product (MVP) or first release. Remember that:
+So far in this course, your goal has been to work toward a [Minimum Viable Product](../learners/reference.md#minimum-viable-product) (MVP) or first release. Remember that:
 
 - You don’t have to finish all the MVP user stories in one sprint.
 - A release can include multiple sprints, depending on how much work is needed.
@@ -227,7 +227,7 @@ As a team, work with your P.O. to define a clear Sprint Goal.
 
 ### 3.3.3.	Estimate Stories with relative Story Points
    
-Sprint planning requires some level of estimation. A Story point is a number that represents:
+Sprint planning requires some level of [estimation](../learners/reference.md#estimation). A Story point is a number that represents:
 
 - **Volume:** How much there is
 - **Complexity:** How difficult it is
@@ -360,7 +360,7 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
 - At the start of each sprint, there is a [Sprint Planning](../learners/reference.md#sprint-planning) Meeting
 - The Sprint Planning Meeting is attended by the [Scrum Team](../learners/reference.md#scrum-team): The [Product Owner](../learners/reference.md#product-owner), [Scrum Master](../learners/reference.md#scrum-master) and [Development Team](../learners/reference.md#development-team)
 - The [Product Owner](../learners/reference.md#product-owner) ensures that the highest priority User Stories are highlighted.
-- The definition of done (DoD) is a shared set of criteria that determines when a product increment is complete and ready for release.
+- The [definition of done](../learners/reference.md#definition-of-done) (DoD) is a shared set of criteria that determines when a product increment is complete and ready for release.
 - A clear DoD ensures quality, minimizes rework, and aligns team members on expectations for completion.
 - DoD should be collaboratively defined, visible, and regularly updated as the team learns and evolves.
 - The Development Team add a story point estimate for each User Story. One way to do this is by playing Planning Poker.

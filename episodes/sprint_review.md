@@ -25,13 +25,13 @@ In this episode, you will learn how to prepare for and conduct a [Sprint Review 
 
 ## 5.2. Sprint Review Meeting
 
-A sprint review meeting is a fundamental ceremony in Agile development, specifically within the Scrum framework. It marks the end of a sprint, during which the development team delivers a potentially shippable increment of product functionality.
+A sprint review meeting is a fundamental ceremony in Agile development, specifically within the Scrum framework. It marks the end of a sprint, during which the [development team](../learners/reference.md#development-team) delivers a potentially shippable increment of product functionality.
 
-In a sprint review, the Scrum Team and stakeholders gather to review and demonstrate the work completed during the sprint. This provides an opportunity to showcase the features developed, gather feedback, and ensure alignment with the product vision and requirements.
+In a sprint review, the [Scrum Team](../learners/reference.md#scrum-team) and stakeholders gather to review and demonstrate the work completed during the sprint. This provides an opportunity to showcase the features developed, gather feedback, and ensure alignment with the product vision and requirements.
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-**Important:** Anyone can be the facilitator of the Sprint Review; they can be a member of the Scrum Team, one of the stakeholders, or someone not involved in the project at all. Often, the Product Owner (P.O.) facilitates the Sprint Review since they are the stakeholders' representatives for the Scrum Team during the Sprint and they are often best at speaking the customer’s language.
+**Important:** Anyone can be the facilitator of the Sprint Review; they can be a member of the Scrum Team, one of the stakeholders, or someone not involved in the project at all. Often, the [Product Owner](../learners/reference.md#product-owner) (P.O.) facilitates the Sprint Review since they are the stakeholders' representatives for the Scrum Team during the Sprint and they are often best at speaking the customer’s language.
 
 ::::::::::::::::::::::::::::::::::::: 
 
@@ -44,7 +44,7 @@ Before conducting a sprint review meeting, you need to plan the review in advanc
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-**Remember:** only work that has met the "_Definition of Done_" can be included in the sprint review.
+**Remember:** only work that has met the "_[Definition of Done](../learners/reference.md#definition-of-done)_" can be included in the sprint review.
 
 :::::::::::::::::::::::::::::::::::::
 
@@ -55,7 +55,7 @@ Before conducting a sprint review meeting, you need to plan the review in advanc
 
 In your teams,
 
-1. Review the Sprint Backlog
+1. Review the [Sprint Backlog](../learners/reference.md#sprint-backlog)
 
    - Look at all stories or features completed during the sprint.
    - Identify which ones meet the "_Definition of Done_" and are ready for review.
@@ -102,7 +102,7 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 - Present the increment built during the sprint.
 - For each story in the sprint backlog:
   
-  i. State the sprint goal it fulfils  
+  i. State the [sprint goal](../learners/reference.md#sprint-goal) it fulfils  
   ii. Demonstrate the designed features  
   iii. Refer to the existing acceptance criteria from the backlog to show how the story is done  
 
@@ -115,7 +115,7 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
   - New ideas or enhancements  
 
 - The team records any bugs or enhancements on Post-its.  
-- **Enhancements** are added directly to the Product Backlog (User Story Map).  
+- **Enhancements** are added directly to the [Product Backlog](../learners/reference.md#product-backlog) (User Story Map).  
 - **Bugs are handled as follows:**
   
   - If the bug arises because the story did not meet its acceptance criteria, write it on the same Post-it if there is space, or use a new Post-it attached to the original story, labeled as “bug” and move the story back to the Product Backlog.  
@@ -157,7 +157,7 @@ During the Sprint Review, the Scrum Team and stakeholders take a close look at h
 4. Note down any gaps for discussion related to product or process.
 
 **Scrum Master:**
-- Ensure product-related gaps are discussed in the Sprint Review meeting, as a part of this Challenge. Note that process-related gaps should be saved for the Sprint Retrospective meeting.
+- Ensure product-related gaps are discussed in the Sprint Review meeting, as a part of this Challenge. Note that process-related gaps should be saved for the [Sprint Retrospective](../learners/reference.md#sprint-retrospective) meeting.
 
 :::::::::::::::::::::::::::::::::::::
 
@@ -214,7 +214,7 @@ Pay attention during the upcoming sprint. Notice positive contributions, helpful
 
 Through discussions and observations during the sprint review, areas for improvement in the development process can be identified and addressed in future iterations.
 
-In short, the sprint review promotes collaboration, transparency, and continuous improvement within the Agile development framework. It fosters a culture of open communication, collaborative working sessions, and shared responsibility for the product's success.
+In short, the sprint review promotes collaboration, [transparency](../learners/reference.md#transparency), and continuous improvement within the Agile development framework. It fosters a culture of open communication, collaborative working sessions, and shared responsibility for the product's success.
 
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
