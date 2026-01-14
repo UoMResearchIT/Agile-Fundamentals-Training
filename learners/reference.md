@@ -139,6 +139,9 @@ The principle that process, work, and progress should be transparent and visible
 
 # P
 
+## Pair programming
+Pair programming is an Agile software development technique where two programmers work together at a single workstation. This collaborative approach involves one person writing code (the driver) while the other reviews each line of code as it’s written (the navigator). The two programmers switch roles frequently throughout the session.
+
 ## Parking Lot
 An unofficial extension of a meeting that often follows The Daily Scrum where the members of the Scrum Team discuss in-depth issues, impediments, or topics that go beyond the scope of the Daily Scrum.
 
