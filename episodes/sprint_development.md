@@ -35,8 +35,7 @@ Once a Story is selected:
 - Move the Story from the “To Do” column to the “Doing” column on the Kanban board.
 
 
-::::::::::::::::::::::::::::::::::::: callout
-## How many Stories can I put into "In Progress"?
+### How many Stories can I put into "In Progress"?
 
 In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked on at the same time in each stage of the [workflow](../learners/reference.md#kanban-workflow). WIP limits help by:
 
@@ -44,11 +43,23 @@ In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked o
 - Highlighting bottlenecks where work is getting stuck
 - Improving workflow, so tasks are completed faster
 
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
 WIP limits can be applied to individuals, teams, or even the entire organisation. They can be set for the whole “In Progress” area of a Kanban board, for specific columns, or for both.
 
 ![WIP examples](./fig/WIP-examples.png){alt='WIP examples.'}
 
-In this course, your sprint backlog acts as a Kanban board with the following workflow/columns: "To Do", "Doing", "Blocked", and "Done". You must apply WIP limits to the "Doing" column, and optionally to the "Blocked" column, depending on what you want to control or observe.
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+In this course, your sprint backlog acts as a Kanban board with the following workflow (columns): To Do, Doing, Blocked, and Done.
+
+::::::::::::::::::::::::::::::::::::: callout
+
+## Note:
+
+While this course uses a fixed [Kanban workflow](../learners/reference.md#kanban-workflow), real-world teams often adapt their Kanban boards to suit their own objectives.
+
+::::::::::::::::::::::::::::::::::::: 
 
 A good starting point for teams is to set the WIP limit equal to the number of people working. For example, if three people are working on the project, only three Stories should be in the "Doing" column at any time. A new Story can be moved into "Doing" only when there are fewer than three Stories already there.
 
@@ -68,8 +79,6 @@ If a Story becomes blocked because the owner (of the Story) is waiting on someth
 **Good practice:**
 - Add a comment explaining why the Story is blocked.
 - Link any related Stories where relevant.
-
-::::::::::::::::::::::::::::::::::::: 
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
