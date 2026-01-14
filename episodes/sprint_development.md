@@ -66,7 +66,7 @@ A good starting point for teams is to set the WIP limit equal to the number of p
 Similarly for a single person working on a project, a good starting point is to allow only one Story in the "Doing" column by setting its WIP limit to 1. This helps maintain focus, efficiency, and adaptability.
 
 > **Extra Reading:** If you are interested in learning more about WIP limits and related concepts, you can refer to [The Kanban Guide
-for Scrum Teams](https://scrumorg-website-prod.s3.amazonaws.com/drupal/2021-01/01-2021%20Kanban%20Guide.pdf?nexus-file=https%3A%2F%2Fscrumorg-website-prod.s3.amazonaws.com%2Fdrupal%2F2021-01%2F01-2021%2520Kanban%2520Guide.pdf) .
+for Scrum Teams](https://scrumorg-website-prod.s3.amazonaws.com/drupal/2021-01/01-2021%20Kanban%20Guide.pdf?nexus-file=https%3A%2F%2Fscrumorg-website-prod.s3.amazonaws.com%2Fdrupal%2F2021-01%2F01-2021%2520Kanban%2520Guide.pdf) after the course.
 
 ### Handling Blocked Stories
 
