@@ -16,15 +16,15 @@ exercises: 0
 ## Agenda
 | Time          | Item                                                      |
 | ------------- | ----------------------------------------------------------|
-| 9:15-9:45     | Introduction to [Scrum](../learners/reference.md#scrum) (Recap from Pre-Reading) |
-| 9:45-10:45    | Product discovery |
+| 9:15-9:45     | Introduction to Agile |
+| 9:45-10:45    | Product Discovery |
 | 10:45-11:00   | Coffee & Questions |
 | 11:00-11:20   | Sprint 1: [Planning](../episodes/sprint_planning.md) |
-| 11:20-11:30   | Sprint 1: [Development Work](../episodes/sprint_development.md) |
-| 11:30-11:40   | Sprint 1: [Review](../episodes/sprint_retro.md) |
-| 11:40-11:50   | Sprint 1: [Retrospective](../episodes/sprint_review.md) 
-| 11:50-12:00   | Catch-up and Questions |
-| 12:00-13:00   | Lunch |
+| 11:20-11:35   | Sprint 1: [Development Work](../episodes/sprint_development.md) |
+| 11:35-11:47   | Sprint 1: [Review](../episodes/sprint_retro.md) |
+| 11:47-12:00   | Sprint 1: [Retrospective](../episodes/sprint_review.md) 
+| 12:00-12:10   | Catch-up and Questions |
+| 12:10-13:00   | Lunch |
 | 13:00-14:00   | Sprint 2 (Planning 20 mins, Dev 10 mins, Review & Retro 20 mins, [Backlog Refinement](../episodes/backlog_refinement.md) 10 mins) |
 | 14:00-14:10   | Coffee & Questions |
 | 14:10-15:10   | Sprint 3 (Same timings as Sprint 2) |
