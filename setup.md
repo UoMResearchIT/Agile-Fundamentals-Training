@@ -3,7 +3,7 @@ title: "Setup"
 ---
 
 
-The Agile Fundamentals course introduces beginners to the core principles, values, and practices of Agile in a fun, practical, and interactive way. Through hands-on exercises, participants learn how teams start a Scrum project with a product vision and practise collaboration, planning, adaptation, and delivering value in short cycles. They will experience sprint planning, reviews, and retrospectives firsthand, seeing Agile in action rather than just theory.
+The Agile Fundamentals course introduces beginners to the core principles, values, and practices of Agile in a fun, practical, and interactive way. Through hands-on exercises, participants learn how teams start a Scrum project with a product vision and practise collaboration, planning, [adaptation](../learners/reference.md#adaptation), and delivering value in short cycles. They will experience sprint planning, reviews, and retrospectives firsthand, seeing Agile in action rather than just theory.
  
 The course is designed to support both in-person and online formats:
  
@@ -20,7 +20,7 @@ The course is designed to support both in-person and online formats:
 
 ### Learn Scrum Roles 
 
-1. Check your assigned role for the course, which will be shared with you before the workshop: Developer, Scrum Master, or Product Owner.
+1. Check your assigned role for the course, which will be shared with you before the workshop: Developer, [Scrum Master](../learners/reference.md#scrum-master), or [Product Owner](../learners/reference.md#product-owner).
 2. Review the [Learner Profiles](../profiles/profiles.html) to understand your role, your responsibilities, and what is expected of you during the course.
 
 ::::::::::::::::::::::::::::::::::::::::::

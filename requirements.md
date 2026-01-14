@@ -40,9 +40,9 @@ How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 ### 2.1.1.	Product Visioning
 In Agile, projects don’t start with long requirement documents. Instead, they begin with a Product Vision. The Product Vision explains the purpose of the product, the value it should deliver, and the people it is intended to serve.
 
-The Product Vision is usually introduced by the Product Owner at the start of a project to give everyone a shared sense of direction. It is owned by the Product Owner, but shaped together with stakeholders, customers, and business goals. The vision then acts as a guiding “north star”, helping the team stay focused throughout development.
+The Product Vision is usually introduced by the [Product Owner](../learners/reference.md#product-owner) at the start of a project to give everyone a shared sense of direction. It is owned by the Product Owner, but shaped together with [stakeholders](../learners/reference.md#stakeholder), customers, and business goals. The vision then acts as a guiding “north star”, helping the team stay focused throughout development.
 
-A good Product Vision is built incrementally, with plenty of opportunities for inspection and adaptation as the product evolves. It is a stand-alone, transparent reference point that allows both stakeholders and the Scrum Team to clearly understand the product’s overall intention.
+A good Product Vision is built incrementally, with plenty of opportunities for [inspection](../learners/reference.md#inspection) and adaptation as the product evolves. It is a stand-alone, transparent reference point that allows both stakeholders and the [Scrum Team](../learners/reference.md#scrum-team) to clearly understand the product’s overall intention.
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
@@ -81,17 +81,17 @@ At this point, the Product Vision is clear — the why and who of the product �
 -	the people who will use the product,
 -	their needs,
 -	the possible solutions to meet those needs, and
--	the minimum viable product (MVP).
+-	the [minimum viable product](../learners/reference.md#minimum-viable-product) (MVP).
   
 To do this, we use User Story Mapping.
 
 User Story Mapping is a visual representation of the steps a customer takes when interacting with a product, from start to finish. It captures all the tasks a user would typically complete as part of their journey. 
 
-Through User Story Mapping, we translate our understanding of users and their journeys into tangible backlog items. Each step in the user journey becomes a potential user story that describes how the product should support the user’s goals. This forms the foundation of the Product Backlog — a prioritised, value-focused collection of work items derived directly from the customer experience.
+Through User Story Mapping, we translate our understanding of users and their journeys into tangible [backlog items](../learners/reference.md#backlog-item). Each step in the user journey becomes a potential user story that describes how the product should support the user’s goals. This forms the foundation of the Product Backlog — a prioritised, value-focused collection of work items derived directly from the customer experience.
 
-It also serves as a collaborative backlog creation tool, enabling the Scrum Team and stakeholders to jointly build the initial Product Backlog. In this way, rather than beginning with a long, disjointed list of tasks, the backlog starts as a shared visual map that illustrates how the product will deliver value, guide release planning, and lead the team towards the first release or Minimum Viable Product (MVP).
+It also serves as a collaborative backlog creation tool, enabling the Scrum Team and stakeholders to jointly build the initial [Product Backlog](../learners/reference.md#product-backlog). In this way, rather than beginning with a long, disjointed list of tasks, the backlog starts as a shared visual map that illustrates how the product will deliver value, guide [release planning](../learners/reference.md#release-planning), and lead the team towards the first release or Minimum Viable Product (MVP).
 
-In Agile, the responsibility for creating the Product Backlog and writing user stories primarily lies with the Product Owner (PO). It is not necessary for a PO to create the backlog personally – he or she may instruct the development team and/or the Scrum Master to help him/her in defining the backlog items and in estimating them. 
+In Agile, the responsibility for creating the Product Backlog and writing user stories primarily lies with the Product Owner (PO). It is not necessary for a PO to create the backlog personally – he or she may instruct the [development team](../learners/reference.md#development-team) and/or the [Scrum Master](../learners/reference.md#scrum-master) to help him/her in defining the backlog items and in estimating them. 
 
 Here, we want to make backlog creation a joint effort. This approach ensures genuine collaboration between the business, domain experts, and engineering, allowing the team to leverage the knowledge and expertise of all parties involved.
 
@@ -406,7 +406,7 @@ In your teams, take on the P.O. role and:
 
 By the end of this session, your team has created a ready Product Backlog as a User Story Map for the first sprint — you have prioritised the top-priority stories, written them clearly, with a description and acceptance criteria, making them ready for the first Sprint Planning.
 
-In Scrum, this preparation step is known as Backlog Refinement — a collaborative activity where the team reviews and clarifies backlog items to ensure they’re ready for Sprint Planning. You’ll learn more about this ongoing practice in a later chapter, but for now, what you’ve done here in [Challenge 4](../episodes/requirements.md#challenge-4-prioritise-user-stories-and-plan-first-releasemvp-for-your-top-priority-persona-10-minutes) serves as your first refinement session, ensuring the team can smoothly conduct Sprint Planning, where effort is estimated, the sprint goal is defined, and work for Sprint 1 is selected.
+In Scrum, this preparation step is known as [Backlog Refinement](../learners/reference.md#backlog-refinement) — a collaborative activity where the team reviews and clarifies backlog items to ensure they’re ready for Sprint Planning. You’ll learn more about this ongoing practice in a later chapter, but for now, what you’ve done here in [Challenge 4](../episodes/requirements.md#challenge-4-prioritise-user-stories-and-plan-first-releasemvp-for-your-top-priority-persona-10-minutes) serves as your first [refinement](../learners/reference.md#refinement) session, ensuring the team can smoothly conduct Sprint Planning, where effort is estimated, the [sprint goal](../learners/reference.md#sprint-goal) is defined, and work for Sprint 1 is selected.
 
 :::::::::::::::::::::::::::::::::::::
 

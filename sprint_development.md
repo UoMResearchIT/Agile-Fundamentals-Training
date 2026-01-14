@@ -23,15 +23,15 @@ exercises: 0
 
 
 ## Introduction
-During the Sprint Development period, you will complete the work required to finish the Sprint Backlog Stories selected for the current Sprint, in order to achieve the Sprint Goal.
+During the Sprint Development period, you will complete the work required to finish the [Sprint Backlog](../learners/reference.md#sprint-backlog) Stories selected for the current [Sprint](../learners/reference.md#sprint), in order to achieve the [Sprint Goal](../learners/reference.md#sprint-goal).
 
 ## Selecting User Stories
 
-During the Sprint, participants working in Development roles (this may also include the Scrum Master and/or Product Owner in this course) will select Stories from the Sprint Backlog to work on.
+During the Sprint, participants working in Development roles (this may also include the [Scrum Master](../learners/reference.md#scrum-master) and/or  [Product Owner](../learners/reference.md#product-owner) in this course) will select Stories from the Sprint Backlog to work on.
 
 Once a Story is selected:
 
-- The Developer must assign the Story to themselves.
+- The [Developer](../learners/reference.md#developer) must assign the Story to themselves.
 - Move the Story from the “To Do” column to the “Doing” column on the Kanban board.
 
 

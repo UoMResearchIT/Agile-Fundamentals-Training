@@ -19,11 +19,11 @@ exercises: 0
 --->
 
 ## 6.1. Introduction
-To recap from our first sprint, you’ve learned that the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the stakeholders and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The P.O. defines the end-user requirements and works with the Development Team and Scrum Master to help capture these requirements as User Stories, prioritise and detail them, and break larger stories (Epics) into smaller actionable User Stories. This process of prioritising, detailing, and preparing User Stories for upcoming sprints is called Backlog Refinement. 
+To recap from our first [sprint](../learners/reference.md#sprint), you’ve learned that the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the [stakeholders](../learners/reference.md#stakeholder) and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The P.O. defines the end-user requirements and works with the [Development Team](../learners/reference.md#development-team) and [Scrum Master](../learners/reference.md#scrum-master) to help capture these requirements as User Stories, prioritise and detail them, and break larger stories (Epics) into smaller actionable User Stories. This process of prioritising, detailing, and preparing User Stories for upcoming sprints is called [Backlog Refinement](../learners/reference.md#backlog-refinement). 
 
 During [Product Discovery phase](../episodes/requirements.md), you already practiced a form of backlog refinement [(recap)](../episodes/requirements.md#readiness-for-the-first-sprint-planning): you prioritised the top-priority MVP stories, wrote them clearly with descriptions and acceptance criteria, and made them ready for the first Sprint Planning. In this lesson, we will build on that knowledge and prepare for the next Sprint Planning meeting.
 
-Agile ways of working encourage a mindset where change is expected and embraced. Backlog refinement is an ongoing activity to ensure the backlog stays relevant, prioritised, and ready for upcoming sprints. 
+Agile ways of working encourage a mindset where change is expected and embraced. Backlog refinement is an ongoing activity to ensure the [backlog](../learners/reference.md#backlog) stays relevant, prioritised, and ready for upcoming sprints. 
 
 Typically, backlog refinement takes place before each Sprint Planning meeting, often every two weeks, and lasts around 30 minutes. The P.O. may also refine the backlog at any time — for example, when new feedback comes in from customers or other stakeholders within the business.
 
@@ -44,7 +44,7 @@ Backlog refinement meetings are usually run by the P.O., with support from the S
 
 In your teams:
 
-1. Look through all existing User Stories in the product backlog (represented as a User Story Map) and see if you need to add any further ones based on what you now understand of the product, any challenges, or new requirements (e.g., clarifications or missing details in existing user journeys).
+1. Look through all existing User Stories in the product [backlog](../learners/reference.md#backlog) (represented as a User Story Map) and see if you need to add any further ones based on what you now understand of the product, any challenges, or new requirements (e.g., clarifications or missing details in existing user journeys).
 2. Split large or unclear User Stories into smaller, actionable tasks.
 3. Make sure every User Story is correctly grouped under the right Epic.
 4. Reassess Priorities (Check whether priority levels need to change) and update MoSCoW labels accordingly:
@@ -64,7 +64,7 @@ In your teams:
 
 ## 6.2. Extending MVP Value Across Users
 
-Throughout this course, your goal has been to work toward a Minimum Viable Product (MVP), also referred to as the first release — the smallest version of the product that still delivers real, usable value.
+Throughout this course, your goal has been to work toward a [Minimum Viable Product](../learners/reference.md#minimum-viable-product) (MVP), also referred to as the first release — the smallest version of the product that still delivers real, usable value.
 
 As a recap from the [Product Discovery](../episodes/requirements.md) chapter, you created your product backlog (as a User Story Map) and developed your first release plan focused on your top-priority user identified in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes) (in the [Product Discovery phase](../episodes/requirements.md)). The purpose of this was to help you deliver real, end-to-end value for that single user, allowing you to test assumptions and ensure the product works fully for that user before expanding to others.
 
