@@ -20,20 +20,21 @@ exercises: 0
 | **PART 1: Agile Basics** | 
 | 9:15-9:45     | Introduction to Agile |
 | **PART 2: Simulation** |
-| 9:45-10:45    | Product Discovery |
-| 10:45-11:00   | Coffee & Questions |
-| 11:00-11:20   | Sprint 1: [Planning](../episodes/sprint_planning.md) |
-| 11:20-11:35   | Sprint 1: [Development Work](../episodes/sprint_development.md) |
-| 11:35-11:47   | Sprint 1: [Review](../episodes/sprint_retro.md) |
-| 11:47-12:00   | Sprint 1: [Retrospective](../episodes/sprint_review.md) 
-| 12:00-12:10   | Catch-up and Questions |
-| 12:10-13:00   | Lunch |
-| 13:00-14:00   | Sprint 2 (Planning 20 mins, Dev 10 mins, Review & Retro 20 mins, [Backlog Refinement](../episodes/backlog_refinement.md) 10 mins) |
-| 14:00-14:10   | Coffee & Questions |
-| 14:10-15:10   | Sprint 3 (Same timings as Sprint 2) |
-| 15:10-15:15   | Quick Break |
-| 15:15-16:15   | Sprint 4 (Same timings as Sprint 2) |
-| 16:15-16:30   | Course Recap & Close |
+| 9:45-9:50     | Setup/Adjustment Time |
+| 9:50-10:50    | Product Discovery |
+| 10:50-11:05   | Coffee & Questions |
+| 11:05-11:25   | Sprint 1: [Planning](../episodes/sprint_planning.md) |
+| 11:25-11:40   | Sprint 1: [Development Work](../episodes/sprint_development.md) |
+| 11:40-11:52   | Sprint 1: [Review](../episodes/sprint_retro.md) |
+| 11:52-12:05   | Sprint 1: [Retrospective](../episodes/sprint_review.md) 
+| 12:05-12:15   | Catch-up and Questions |
+| 12:15-13:05   | Lunch |
+| 13:05-14:05   | Sprint 2 (Planning 20 mins, Dev 10 mins, Review & Retro 20 mins, [Backlog Refinement](../episodes/backlog_refinement.md) 10 mins) |
+| 14:05-14:15   | Coffee & Questions |
+| 14:15-15:15   | Sprint 3 (Same timings as Sprint 2) |
+| 15:15-15:20   | Quick Break |
+| 15:20-16:20   | Sprint 4 (Same timings as Sprint 2) |
+| 16:20-16:30   | Course Recap & Close |
 
 
 ## Scrum Development Cycle Overview
