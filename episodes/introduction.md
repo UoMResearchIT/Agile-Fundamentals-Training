@@ -16,7 +16,9 @@ exercises: 0
 ## Agenda
 | Time          | Item                                                      |
 | ------------- | ----------------------------------------------------------|
+| **PART 1: Agile Basics** | 
 | 9:15-9:45     | Introduction to Agile |
+| **PART 2: Simulation** |
 | 9:45-10:45    | Product Discovery |
 | 10:45-11:00   | Coffee & Questions |
 | 11:00-11:20   | Sprint 1: [Planning](../episodes/sprint_planning.md) |
