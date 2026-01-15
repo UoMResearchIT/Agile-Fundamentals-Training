@@ -173,16 +173,25 @@ Responsible for:
 ## 5. Release Plan
 
 ### MVP – Core Neighborhood Layout
+
+**Release Goal** (I.N.V.E.S.T): Create a fully connected neighborhood with clear zoning and basic services that meets all fundamental structural rules.
+
 - Shiza: 1.1.1, 1.1.2, 1.1.3
 - Rachel: 2.1.1, 2.1.2
 - Fateh: 3.1.1, 3.1.3
 
 ### Release 2 – Standards & Consistency
+
+**Release Goal** (I.N.V.E.S.T): Introduce planning discipline by enforcing consistency, ratios, and boundaries.
+
 - Shiza: 1.2.1, 1.2.2, 1.2.3
 - Rachel: 2.1.3, 2.2.2
 - Fateh: 3.1.2, 3.2.1
 
 ### Release 3 – Balanced Expansion
+
+**Release Goal** (I.N.V.E.S.T): Expand the neighborhood while maintaining all existing rules.
+
 - Shiza: Zone expansion using same rules
 - Rachel: 2.2.1, 2.2.3
 - Fateh: 3.2.2, 3.2.3
