@@ -222,6 +222,7 @@ As a team, work with your P.O. to define a clear Sprint Goal.
 
 - Scrum Masters: Ensure that all team members actively participate in the discussion.
 - Make sure the Sprint Goal follows the SMART criteria described above in section 1.
+- Online participants: Use the "sprint goal candidate" tag in the [Miro board](https://miro.com/app/board/uXjVGUAP40E=/) to mark the identified user stories.
 
 ::::::::::::::::::::::::::::::::::::
 
@@ -349,6 +350,7 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
 **Further Instructions:**
 
 - Scrum Masters: Ensure all team members agree on the stories in the Sprint Backlog and understand each one.
+- Online participants: Use the relevant Kanban board in the [Miro board](https://miro.com/app/board/uXjVGUAP40E=/) for the current Sprint; remember that (1) you can duplicate elements from the User Story Map into the Kanban board (but not vice versa), and (2) you need to sync any changes following the duplication manually between the Kanban board and the User Story Map.
 
 ::::::::::::::::::::::::::::::::::::
 
