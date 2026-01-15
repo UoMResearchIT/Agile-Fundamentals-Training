@@ -62,6 +62,15 @@ In your teams:
 :::::::::::::::::::::::::::::::::::::
 
 
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+## Keep an eye on the MVP’s progress after each sprint
+
+If the number of items is low and the team does not have enough work for the upcoming sprint, consider extending the scope by adding stories for another persona. Otherwise, this section given below can be skipped.
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
 ## 6.2. Extending MVP Value Across Users
 
 Throughout this course, your goal has been to work toward a [Minimum Viable Product](../learners/reference.md#minimum-viable-product) (MVP), also referred to as the first release — the smallest version of the product that still delivers real, usable value.
