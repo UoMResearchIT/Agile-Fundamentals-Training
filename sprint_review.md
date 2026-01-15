@@ -18,6 +18,16 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+## INSTRUCTOR NOTE: BEFORE YOU BEGIN
+
+- Please do not read the notes line by line or display all of the text during the course, as this may overwhelm participants.
+Prepare thoroughly in advance and explain in your own language or use the diagrams where present to explain concepts visually and guide discussion. 
+
+- Keep each challenge time boxed
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## 5.1. Introduction
 In this episode, you will learn how to prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review).
