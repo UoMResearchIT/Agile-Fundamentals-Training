@@ -131,12 +131,12 @@ Prepare a Retrospective Wall, clearly labelled with the sprint name and three co
 
 > **Tip:** Done forget to reflect on your Definition of Done (DoD). Did our DoD help us deliver a usable increment? If you learn something new, you can update the DoD during this Challenge
 
-> **Note:** For remote teams, use the agreed online collaboration tool. For in-person teams, use the physical board/wall provided.
+> **Note:** For online participants, use the Sprint Retrospective Area on the [Miro board](https://miro.com/app/board/uXjVGUAP40E=/). For in-person teams, use the physical board/wall provided.
 
 
 **Step 2. Gather Input from Team Members**
    
-- Ask each team member to write their thoughts on Post-it notes in response to the first 2 questions above.  
+- Ask each team member to write their thoughts on Post-it notes (in person) or into an element on the retro board (online) in response to the first 2 questions above.  
 - They should place each note under the appropriate column.
 
 

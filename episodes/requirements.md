@@ -287,6 +287,8 @@ Connecting user stories to the higher-level activities and epics on your map pro
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Challenge 3: Create User Story Map for Smart City Product (15 minutes)
+Online participants: The User Story Map you will be using can be found in the [Miro board "Agile Training for dRTPs"](https://miro.com/app/board/uXjVGUAP40E=/).
+
 In your teams, have a go at the P.O. role
 
 **Step 1: Brainstorm User Activities**
@@ -297,7 +299,8 @@ In your teams, have a go at the P.O. role
 
 **Step 2: Break Activities into Epics**
 
-- For each _Activity_, define _Epics_ (bigger goals within the Activity).  
+- For each _Activity_, define _Epics_ (bigger goals within the Activity).
+- Online participants: Add an identifier for _Epics_ (e.g. "E01"), and label any associated _User Stories_ or tasks accordingly (e.g. "E01-01").
 
 **Step 3: Break Epics into User Stories**
 
@@ -394,7 +397,7 @@ In your teams, take on the P.O. role and:
 **Further Instructions**
 
 - In-person participants: Use duct tape or markers on the wall/board to divide the sections to separate your releases.  
-- Online participants: Use lists or labels to in Trello organise stories into releases.
+- Online participants: Use lists or labels on the [Miro board](https://miro.com/app/board/uXjVGUAP40E=/) to organise stories into releases.
 - Scrum Masters: Ensure that all members of the team are involved.
  
 :::::::::::::::::::::::::::::::::::::
