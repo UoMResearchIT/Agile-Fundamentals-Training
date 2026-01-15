@@ -36,9 +36,13 @@ This indicates that the maintainers will welcome pull requests fixing such issue
 
 Current maintainers of this lesson (in alphabetical order) are:
 
+2025 - now
+
 * [Adina Rahim](https://github.com/Adina-Rahim)
 
 ## Course Designer
+
+This course is designed by:
 
 * [Adina Rahim](https://github.com/Adina-Rahim)
 
