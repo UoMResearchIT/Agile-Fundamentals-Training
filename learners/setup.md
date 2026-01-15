@@ -29,7 +29,7 @@ The course is designed to support both in-person and online formats:
 
 ## Online Participants
 
-### Set Up Minecraft Education 
+### 1. Set Up Minecraft Education 
 
 This course requires Minecraft Education to be installed and ready to use before the session.
 
@@ -55,18 +55,21 @@ Minecraft Education is _not currently supported on Linux operating systems_.
 3. Familiarise yourself with Minecraft by watching this short [YouTube tutorial](https://www.youtube.com/watch?v=YMNzjkoPX9A&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2).
 4. Learn movement and interactions using this [controls guide](https://edusupport.minecraft.net/hc/en-us/articles/360047116832-Minecraft-keyboard-and-mouse-controls) or this [YouTube tutorial](https://www.youtube.com/watch?v=6qrumxEZ9_U&list=PLg9lToc61ftpZjtoCJoPZ8gLyXVk1whOV&index=2)
 
-**Create an account on Miro**
+### 2. Create an account on Miro
 
-1. Join the [Agile Training team on Miro](https://miro.com/welcomeonboard/RERiaEQ4czdwdDFVL0VTeWxQdUltNXRsMVBCaEdlQWpWZ1lQT28yWERyck9wd2pLaC9XVTJ6VStoMCtoZzJ3WHNVOHRVQ0FkdmxIWVZGUzE5Y3dPd0FHdThMaXB3QkVaK2NiZUVRWDdWdzNkTE5pNXZKYkxHN2x5WlJ5aTNSaHZzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=18847921485)
+1. Create your account on [Miro](https://miro.com/login/) if you don't have one, so that you can be assigned tasks on the boards, and your participation in the course can be tracked.  If you don't create an account then you will still be able to access the board but anything you do on the board will be difficult to keep track of.
+ 
 2. Click through to the [Agile methods for dRTPs test](https://miro.com/app/board/uXjVGUAP40E=/) board and read up on the instructions for use.
-3. If desired, create your own account on Miro if you don't have one, so that you can be assigned tasks on the boards, and your participation in the course can be tracked.  If you don't create an account then you will still be able to access the board but anything you do on the board will be difficult to keep track of.
+   
+3. Join the [Agile Training team on Miro](https://miro.com/welcomeonboard/RERiaEQ4czdwdDFVL0VTeWxQdUltNXRsMVBCaEdlQWpWZ1lQT28yWERyck9wd2pLaC9XVTJ6VStoMCtoZzJ3WHNVOHRVQ0FkdmxIWVZGUzE5Y3dPd0FHdThMaXB3QkVaK2NiZUVRWDdWdzNkTE5pNXZKYkxHN2x5WlJ5aTNSaHZzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=18847921485)
+ 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## 2. Prerequisites for Course Facilitators
 
-- See Facilitator responsibilities in learner's profile [here](../profiles/learner-profiles.md#facilitator).
-- You need to switch the course from "Learner View" to "Instructor View". In Instructor View, you will find additional guidance notes for facilitators in each chapter, including step-by-step guidance and extra details to support you.
+- See Facilitator responsibilities in learner's profile [here](../profiles/learner-profiles.html#facilitator).
+- You need to switch the course from "Learner View" to "Instructor View", you can find the option on the top right corner. In "Instructor View", you will find additional guidance notes for facilitators in each chapter, including step-by-step guidance and extra details to support you.
 
 ## 3. Course Organisers Guide
 
