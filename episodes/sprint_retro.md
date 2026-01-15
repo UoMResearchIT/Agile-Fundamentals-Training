@@ -22,8 +22,9 @@ exercises: 0
 
 ## INSTRUCTOR NOTE: BEFORE YOU BEGIN
 
-Please do not read the notes line by line or display all of the text during the course, as this may overwhelm participants.
-Prepare thoroughly in advance and explain in your own language or use the diagrams where present to explain concepts visually and guide discussion. 
+- Please do not read the notes line by line or display all of the text during the course, as this may overwhelm participants.
+Prepare thoroughly in advance and explain in your own language or use the diagrams where present to explain concepts visually and guide discussion.
+- Keep each challenge time boxed
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
