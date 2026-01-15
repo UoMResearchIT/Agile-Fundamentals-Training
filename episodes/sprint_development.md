@@ -20,6 +20,13 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+## INSTRUCTOR NOTE: BEFORE YOU BEGIN
+
+Keep Challenges time boxed
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 ## Introduction
@@ -44,6 +51,8 @@ In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked o
 - Improving workflow, so tasks are completed faster
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+## Just for your knowledge, not to be shared with participnats
 
 WIP limits can be applied to individuals, teams, or even the entire organisation. They can be set for the whole “In Progress” area of a Kanban board, for specific columns, or for both.
 
