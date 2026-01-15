@@ -315,7 +315,7 @@
       </div>
       <hr></nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1></h1>
-        <p>Last updated on 2026-01-10 |
+        <p>Last updated on 2026-01-15 |
 
         <a href="https://github.com/UoMResearchIT/Agile-Fundamentals-Training/edit/main/learners/po_guide.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -365,30 +365,6 @@ the real world.</li>
 </div>
 </div>
 <div class="section level2">
-<h2 id="p-o--guide-simple-version">P.O. Guide – Simple Version<a class="anchor" aria-label="anchor" href="#p-o--guide-simple-version"></a></h2>
-<p><strong>Role:</strong> The P.O. decides what to focus on, prioritizes
-tasks, and guides sprints.</p>
-<p><strong>Steps for the P.O.:</strong></p>
-<ol style="list-style-type: decimal"><li>
-<strong>Understand the Vision:</strong> Keep the neighborhood
-organized, functional, and visually clear.<br></li>
-<li>
-<strong>Prioritize MVP Features:</strong> Focus on roads, zones,
-houses, schools, hospitals, parks, markets, and traffic lights.<br></li>
-<li>
-<strong>Plan Sprints:</strong> Each sprint = small improvement to
-layout.<br></li>
-<li>
-<strong>Adjust Layout:</strong> Move or resize buildings, change
-road connections, or add parks as needed.<br></li>
-<li>
-<strong>Keep it Simple:</strong> Small LEGO or Minecraft changes; no
-automated metrics needed.<br></li>
-<li>
-<strong>Follow Smart Neighborhood Rules:</strong> All zones
-connected, identical houses per zone, one school per two zones.</li>
-</ol><hr></div>
-<div class="section level2">
 <h2 id="product-vision-neighborhood-smart-city">1. Product Vision (Neighborhood Smart City)<a class="anchor" aria-label="anchor" href="#product-vision-neighborhood-smart-city"></a></h2>
 <div class="section level3">
 <h3 id="vision-statement">Vision Statement<a class="anchor" aria-label="anchor" href="#vision-statement"></a></h3>
@@ -407,203 +383,255 @@ schools, parks, and markets.</p>
 <li>Uneven distribution of homes and civic buildings<br></li>
 <li>Poor placement of schools, hospitals, and parks<br></li>
 <li>Inefficient road layouts</li>
-</ul><p>This LEGO/Minecraft simulation lets participants <strong>experiment
-with city planning, zoning, and building placement</strong> at a
-manageable scale.</p>
+</ul><hr><blockquote>
+<p><strong>Note for PO:</strong> Avoid explicitly stating which persona
+is primary or secondary. Allow participants to uncover this by asking
+questions. This helps them learn how to elicit requirements, think
+critically, and gain confidence in understanding stakeholder needs
+without relying on given answers.</p>
+</blockquote>
+</div>
+</div>
+<div class="section level2">
+<h2 id="personas">2. Personas<a class="anchor" aria-label="anchor" href="#personas"></a></h2>
+<div class="section level3">
+<h3 id="shiza-city-planner-primary">Shiza – City Planner (Primary)<a class="anchor" aria-label="anchor" href="#shiza-city-planner-primary"></a></h3>
+<p>Responsible for: - Creating zones - Designing roads - Ensuring
+connectivity - Linking the neighborhood to the main city</p>
 </div>
 <div class="section level3">
-<h3 id="personas">Personas<a class="anchor" aria-label="anchor" href="#personas"></a></h3>
-<ul><li>
-<strong>Shiza – City Planner:</strong> Wants zones connected
-efficiently; civic buildings accessible to multiple zones.<br></li>
-<li>
-<strong>Rachel – Business Owner:</strong> Wants shops near main
-roads and residential clusters.<br></li>
-<li>
-<strong>Fateh – Citizen:</strong> Wants homes, schools, parks, and
-markets conveniently located.</li>
+<h3 id="rachel-business-owner-secondary">Rachel – Business Owner (Secondary)<a class="anchor" aria-label="anchor" href="#rachel-business-owner-secondary"></a></h3>
+<p>Responsible for: - Placing shops - Maintaining commercial order -
+Expanding commercial areas consistently</p>
+</div>
+<div class="section level3">
+<h3 id="fateh-citizen-secondary">Fateh – Citizen (Secondary)<a class="anchor" aria-label="anchor" href="#fateh-citizen-secondary"></a></h3>
+<p>Responsible for: - Living in residential zones - Ensuring housing
+fairness - Accessing shared civic buildings</p>
+<hr></div>
+</div>
+<div class="section level2">
+<h2 id="core-city-rules">3. Core City Rules<a class="anchor" aria-label="anchor" href="#core-city-rules"></a></h2>
+<div class="section level3">
+<h3 id="zoning-rules">Zoning Rules<a class="anchor" aria-label="anchor" href="#zoning-rules"></a></h3>
+<ul><li>Zones must be clearly defined using baseplates or boundary
+bricks</li>
+<li>No zone may be isolated</li>
+<li>All zones must connect to at least one other zone</li>
+</ul></div>
+<div class="section level3">
+<h3 id="road-rules">Road Rules<a class="anchor" aria-label="anchor" href="#road-rules"></a></h3>
+<ul><li>Main roads must be <strong>visibly wider</strong> than internal
+roads</li>
+<li>Each zone must connect to a road</li>
+<li>The neighborhood must connect to <strong>at least one main city
+road</strong>
+</li>
+<li>Dead-end zones are not allowed</li>
+</ul></div>
+<div class="section level3">
+<h3 id="housing-rules">Housing Rules<a class="anchor" aria-label="anchor" href="#housing-rules"></a></h3>
+<ul><li>All houses within a zone must be <strong>identical</strong>
+</li>
+<li>Each residential zone must contain the <strong>same number of
+houses</strong>
+</li>
+</ul></div>
+<div class="section level3">
+<h3 id="school-rules">School Rules<a class="anchor" aria-label="anchor" href="#school-rules"></a></h3>
+<ul><li><strong>One school serves exactly two residential
+zones</strong></li>
+<li>Schools must be placed <strong>between</strong> the two zones they
+serve</li>
+<li>No residential zone may exist without school access</li>
+</ul></div>
+<div class="section level3">
+<h3 id="commercial-rules">Commercial Rules<a class="anchor" aria-label="anchor" href="#commercial-rules"></a></h3>
+<ul><li>Shops must be placed along <strong>main roads</strong>
+</li>
+<li>Shops must be grouped into commercial areas</li>
+<li>Shops may not be placed inside residential-only zones</li>
+<li>All shops must directly touch a road</li>
 </ul><hr></div>
 </div>
 <div class="section level2">
-<h2 id="supporting-details-for-the-product-owner-p-o-">2. Supporting Details for the Product Owner (P.O.)<a class="anchor" aria-label="anchor" href="#supporting-details-for-the-product-owner-p-o-"></a></h2>
+<h2 id="user-story-map">4. User Story Map<a class="anchor" aria-label="anchor" href="#user-story-map"></a></h2>
+</div>
+<div class="section level2">
+<h2 id="shiza-city-planner">4.1 Shiza – City Planner<a class="anchor" aria-label="anchor" href="#shiza-city-planner"></a></h2>
 <div class="section level3">
-<h3 id="neighborhood-zone-planning-guidelines">2.1 Neighborhood Zone Planning Guidelines<a class="anchor" aria-label="anchor" href="#neighborhood-zone-planning-guidelines"></a></h3>
-<p>Each city is divided into <strong>zones</strong>, following these
-rules:</p>
-<table style="width:100%;" class="table"><colgroup><col width="25%"><col width="68%"><col width="6%"></colgroup><thead><tr class="header"><th>Zone Feature</th>
-<th>Minimum / Rules</th>
-<th>Notes</th>
-</tr></thead><tbody><tr class="odd"><td>Residential Zone</td>
-<td>5–8 identical homes per zone</td>
-<td>Houses in each zone are visually identical; differentiate zones from
-each other</td>
-</tr><tr class="even"><td>Schools</td>
-<td>1 school per 2 zones</td>
-<td>Accessible to both zones for efficiency</td>
-</tr><tr class="odd"><td>Hospital / Clinic</td>
-<td>1 per 2–3 zones</td>
-<td>Place near main roads for emergency access</td>
-</tr><tr class="even"><td>Park / Green Space</td>
-<td>1 per zone</td>
-<td>Provides open space and visual balance</td>
-</tr><tr class="odd"><td>Market / Commercial</td>
-<td>1 per zone</td>
-<td>Near main roads for easy access</td>
-</tr><tr class="even"><td>Roads &amp; Intersections</td>
-<td>Connect all zones and buildings</td>
-<td>Include traffic lights at major intersections</td>
-</tr><tr class="odd"><td>Building Heights</td>
-<td>Residential 1–3 blocks, Commercial 2–5, Civic 3–6</td>
-<td>Visual distinction between zones</td>
-</tr></tbody></table><p><strong>Neighborhood Rules:</strong></p>
-<ol style="list-style-type: decimal"><li>
-<strong>All zones connected by roads:</strong> Every zone has access
-to other zones and civic services.<br></li>
-<li>
-<strong>Uniform houses per zone:</strong> All homes in a zone look
-the same.<br></li>
-<li>
-<strong>Schools serve two zones:</strong> Encourages planning and
-resource sharing.<br></li>
-<li>
-<strong>Balanced civic buildings:</strong> Parks, hospitals, and
-markets are evenly distributed.<br></li>
-<li>
-<strong>Visual clarity:</strong> Height and color differences can
-distinguish zones.</li>
-</ol><hr></div>
+<h3 id="activity-design-neighborhood-structure">Activity: Design Neighborhood Structure<a class="anchor" aria-label="anchor" href="#activity-design-neighborhood-structure"></a></h3>
+<div class="section level4">
+<h4 id="epic-plan-zones-and-connections">Epic: Plan Zones and Connections<a class="anchor" aria-label="anchor" href="#epic-plan-zones-and-connections"></a></h4>
+<table class="table"><colgroup><col width="10%"><col width="15%"><col width="27%"><col width="47%"></colgroup><thead><tr class="header"><th>ID</th>
+<th>Title</th>
+<th>User Story</th>
+<th>Acceptance Criteria</th>
+</tr></thead><tbody><tr class="odd"><td>1.1.1</td>
+<td>Create Clearly Defined Zones</td>
+<td>As Shiza, I want to divide the neighborhood into clear zones so that
+the layout is organized.</td>
+<td>Zones are visually separated using baseplates or boundary
+bricks.</td>
+</tr><tr class="even"><td>1.1.2</td>
+<td>Ensure All Zones Are Connected</td>
+<td>As Shiza, I want all zones to be connected by roads so no area is
+isolated.</td>
+<td>Every zone has at least one road connection.</td>
+</tr><tr class="odd"><td>1.1.3</td>
+<td>Connect to Main City Road</td>
+<td>As Shiza, I want the neighborhood connected to a main city
+road.</td>
+<td>At least one wide road connects to the city road.</td>
+</tr></tbody></table></div>
+</div>
 <div class="section level3">
-<h3 id="mvp-requirements-by-persona">2.2 MVP Requirements by Persona<a class="anchor" aria-label="anchor" href="#mvp-requirements-by-persona"></a></h3>
-<table class="table"><colgroup><col width="6%"><col width="22%"><col width="71%"></colgroup><thead><tr class="header"><th>Persona</th>
-<th>MVP Feature</th>
-<th>What it Does</th>
-</tr></thead><tbody><tr class="odd"><td>Shiza</td>
-<td>Roads &amp; intersections</td>
-<td>Connect all zones and buildings efficiently</td>
-</tr><tr class="even"><td>Shiza</td>
-<td>Traffic lights</td>
-<td>Indicate key intersections visually</td>
-</tr><tr class="odd"><td>Shiza</td>
-<td>Schools</td>
-<td>One school per two zones</td>
-</tr><tr class="even"><td>Shiza</td>
-<td>Hospitals</td>
-<td>One per 2–3 zones</td>
-</tr><tr class="odd"><td>Shiza</td>
-<td>Parks / community spaces</td>
-<td>Add green space in each zone</td>
-</tr><tr class="even"><td>Rachel</td>
-<td>Shops / commercial areas</td>
-<td>Place near main roads and residential clusters</td>
-</tr><tr class="odd"><td>Fateh</td>
-<td>Residential areas</td>
-<td>Homes placed for convenient access to schools, parks, and
-markets</td>
-</tr><tr class="even"><td>All</td>
-<td>Building heights</td>
-<td>Visual distinction between residential, commercial, and civic
-buildings</td>
+<h3 id="activity-define-road-standards">Activity: Define Road Standards<a class="anchor" aria-label="anchor" href="#activity-define-road-standards"></a></h3>
+<div class="section level4">
+<h4 id="epic-establish-road-hierarchy">Epic: Establish Road Hierarchy<a class="anchor" aria-label="anchor" href="#epic-establish-road-hierarchy"></a></h4>
+<table class="table"><colgroup><col width="10%"><col width="15%"><col width="27%"><col width="47%"></colgroup><thead><tr class="header"><th>ID</th>
+<th>Title</th>
+<th>User Story</th>
+<th>Acceptance Criteria</th>
+</tr></thead><tbody><tr class="odd"><td>1.2.1</td>
+<td>Build Wide Main Roads</td>
+<td>As Shiza, I want main roads to be wide so they act as primary
+connectors.</td>
+<td>Main roads are visibly wider than internal roads.</td>
+</tr><tr class="even"><td>1.2.2</td>
+<td>Build Internal Roads</td>
+<td>As Shiza, I want each zone to have internal roads for access.</td>
+<td>Roads exist within zones and connect to main roads.</td>
+</tr><tr class="odd"><td>1.2.3</td>
+<td>Avoid Dead-End Zones</td>
+<td>As Shiza, I want zones to avoid dead ends.</td>
+<td>Zones have through-roads or multiple exits.</td>
+</tr></tbody></table></div>
+</div>
+</div>
+<div class="section level2">
+<h2 id="rachel-business-owner">4.2 Rachel – Business Owner<a class="anchor" aria-label="anchor" href="#rachel-business-owner"></a></h2>
+<div class="section level3">
+<h3 id="activity-place-commercial-buildings">Activity: Place Commercial Buildings<a class="anchor" aria-label="anchor" href="#activity-place-commercial-buildings"></a></h3>
+<div class="section level4">
+<h4 id="epic-logical-business-placement">Epic: Logical Business Placement<a class="anchor" aria-label="anchor" href="#epic-logical-business-placement"></a></h4>
+<table class="table"><colgroup><col width="10%"><col width="15%"><col width="27%"><col width="47%"></colgroup><thead><tr class="header"><th>ID</th>
+<th>Title</th>
+<th>User Story</th>
+<th>Acceptance Criteria</th>
+</tr></thead><tbody><tr class="odd"><td>2.1.1</td>
+<td>Place Shops on Main Roads</td>
+<td>As Rachel, I want shops along main roads so they are easy to
+find.</td>
+<td>Shops are adjacent to wide roads.</td>
+</tr><tr class="even"><td>2.1.2</td>
+<td>Cluster Shops Together</td>
+<td>As Rachel, I want shops grouped together to form a commercial
+area.</td>
+<td>Shops are placed next to each other.</td>
+</tr><tr class="odd"><td>2.1.3</td>
+<td>Separate Shops from Homes</td>
+<td>As Rachel, I want shops kept out of residential zones.</td>
+<td>Shops are not placed in residential-only zones.</td>
+</tr></tbody></table></div>
+</div>
+<div class="section level3">
+<h3 id="activity-expand-commercial-areas">Activity: Expand Commercial Areas<a class="anchor" aria-label="anchor" href="#activity-expand-commercial-areas"></a></h3>
+<div class="section level4">
+<h4 id="epic-scale-business-areas">Epic: Scale Business Areas<a class="anchor" aria-label="anchor" href="#epic-scale-business-areas"></a></h4>
+<table class="table"><colgroup><col width="10%"><col width="15%"><col width="27%"><col width="47%"></colgroup><thead><tr class="header"><th>ID</th>
+<th>Title</th>
+<th>User Story</th>
+<th>Acceptance Criteria</th>
+</tr></thead><tbody><tr class="odd"><td>2.2.1</td>
+<td>Add Shops Consistently</td>
+<td>As Rachel, I want new shops to match existing ones.</td>
+<td>All shops follow the same design.</td>
+</tr><tr class="even"><td>2.2.2</td>
+<td>Keep Shops Road-Accessible</td>
+<td>As Rachel, I want every shop to touch a road.</td>
+<td>Each shop is directly connected to a road.</td>
+</tr><tr class="odd"><td>2.2.3</td>
+<td>Maintain Commercial Boundaries</td>
+<td>As Rachel, I want clear commercial boundaries.</td>
+<td>Commercial zones are visually marked.</td>
+</tr></tbody></table></div>
+</div>
+</div>
+<div class="section level2">
+<h2 id="fateh-citizen">4.3 Fateh – Citizen<a class="anchor" aria-label="anchor" href="#fateh-citizen"></a></h2>
+<div class="section level3">
+<h3 id="activity-live-in-organized-residential-areas">Activity: Live in Organized Residential Areas<a class="anchor" aria-label="anchor" href="#activity-live-in-organized-residential-areas"></a></h3>
+<div class="section level4">
+<h4 id="epic-structured-housing">Epic: Structured Housing<a class="anchor" aria-label="anchor" href="#epic-structured-housing"></a></h4>
+<table class="table"><colgroup><col width="10%"><col width="15%"><col width="27%"><col width="47%"></colgroup><thead><tr class="header"><th>ID</th>
+<th>Title</th>
+<th>User Story</th>
+<th>Acceptance Criteria</th>
+</tr></thead><tbody><tr class="odd"><td>3.1.1</td>
+<td>Live in Identical Houses</td>
+<td>As Fateh, I want houses in my zone to be identical.</td>
+<td>All houses use the same LEGO model.</td>
+</tr><tr class="even"><td>3.1.2</td>
+<td>Equal Housing Per Zone</td>
+<td>As Fateh, I want equal housing density across zones.</td>
+<td>Each zone has the same number of houses.</td>
+</tr><tr class="odd"><td>3.1.3</td>
+<td>Share Schools Across Zones</td>
+<td>As Fateh, I want schools shared between zones.</td>
+<td>One school serves exactly two zones.</td>
+</tr></tbody></table></div>
+</div>
+<div class="section level3">
+<h3 id="activity-use-civic-amenities">Activity: Use Civic Amenities<a class="anchor" aria-label="anchor" href="#activity-use-civic-amenities"></a></h3>
+<div class="section level4">
+<h4 id="epic-balanced-civic-distribution">Epic: Balanced Civic Distribution<a class="anchor" aria-label="anchor" href="#epic-balanced-civic-distribution"></a></h4>
+<table class="table"><colgroup><col width="10%"><col width="15%"><col width="27%"><col width="47%"></colgroup><thead><tr class="header"><th>ID</th>
+<th>Title</th>
+<th>User Story</th>
+<th>Acceptance Criteria</th>
+</tr></thead><tbody><tr class="odd"><td>3.2.1</td>
+<td>Place Schools Between Zones</td>
+<td>As Fateh, I want schools placed between zones.</td>
+<td>Schools sit at zone boundaries.</td>
+</tr><tr class="even"><td>3.2.2</td>
+<td>Limit School Coverage</td>
+<td>As Fateh, I want no school to serve more than two zones.</td>
+<td>Each school connects to only two zones.</td>
+</tr><tr class="odd"><td>3.2.3</td>
+<td>Ensure Universal Access</td>
+<td>As Fateh, I want every zone to have school access.</td>
+<td>No residential zone lacks a school.</td>
 </tr></tbody></table><hr></div>
-<div class="section level3">
-<h3 id="p-o--questions-for-each-persona">2.3 P.O. Questions for Each Persona<a class="anchor" aria-label="anchor" href="#p-o--questions-for-each-persona"></a></h3>
-<p><strong>Shiza – City Planner:</strong></p>
-<ul><li>Are all zones connected efficiently with roads?<br></li>
-<li>Are schools positioned to serve two zones effectively?<br></li>
-<li>Are hospitals, parks, and markets evenly distributed?<br></li>
-<li>Are building heights consistent within zones and distinct across
-zones?</li>
-</ul><p><strong>Rachel – Business Owner:</strong></p>
-<ul><li>Are shops located near main roads and residential clusters?<br></li>
-<li>Are commercial zones visually distinct from residential zones?<br></li>
-<li>Are pedestrian paths and intersections clear?</li>
-</ul><p><strong>Fateh – Citizen:</strong></p>
-<ul><li>Are homes near schools, parks, and markets?<br></li>
-<li>Are roads and intersections easy to navigate?<br></li>
-<li>Does the neighborhood feel visually balanced and organized?</li>
-</ul><hr></div>
-<div class="section level3">
-<h3 id="po-friendly-visual-metrics">2.4 PO-Friendly Visual Metrics<a class="anchor" aria-label="anchor" href="#po-friendly-visual-metrics"></a></h3>
-<ul><li>
-<strong>Zone Connectivity:</strong> All zones linked via
-roads.<br></li>
-<li>
-<strong>Uniform Homes per Zone:</strong> Houses in each zone are
-identical.<br></li>
-<li>
-<strong>School Access:</strong> One school serves two zones.<br></li>
-<li>
-<strong>Open Space:</strong> Parks distributed evenly per
-zone.<br></li>
-<li>
-<strong>Commercial Access:</strong> Markets near main roads and
-homes.<br></li>
-<li>
-<strong>Building Heights:</strong> Visual distinction between
-residential, commercial, and civic buildings.</li>
-</ul><hr></div>
+</div>
 </div>
 <div class="section level2">
-<h2 id="example-sprint-ideas">3. Example Sprint Ideas<a class="anchor" aria-label="anchor" href="#example-sprint-ideas"></a></h2>
-<table class="table"><colgroup><col width="25%"><col width="37%"><col width="37%"></colgroup><thead><tr class="header"><th>Sprint Goal</th>
-<th>Actions</th>
-<th>Visual Check</th>
-</tr></thead><tbody><tr class="odd"><td>Organize residential zones</td>
-<td>Place 5–8 identical homes per zone</td>
-<td>Each zone has uniform homes</td>
-</tr><tr class="even"><td>Connect zones with roads</td>
-<td>Add streets connecting all zones</td>
-<td>All zones connected; intersections clear</td>
-</tr><tr class="odd"><td>Add civic services</td>
-<td>Place schools, hospitals, and parks</td>
-<td>One school per two zones; hospitals accessible</td>
-</tr><tr class="even"><td>Improve traffic flow</td>
-<td>Add traffic lights at major intersections</td>
-<td>Roads clear; flow visually logical</td>
-</tr><tr class="odd"><td>Arrange commercial areas</td>
-<td>Place markets near roads and homes</td>
-<td>Easy to identify and access commercial zones</td>
-</tr></tbody></table><hr></div>
-<div class="section level2">
-<h2 id="example-user-stories-mvp">4. Example User Stories (MVP)<a class="anchor" aria-label="anchor" href="#example-user-stories-mvp"></a></h2>
+<h2 id="release-plan">5. Release Plan<a class="anchor" aria-label="anchor" href="#release-plan"></a></h2>
 <div class="section level3">
-<h3 id="city-planner-shiza">City Planner – Shiza<a class="anchor" aria-label="anchor" href="#city-planner-shiza"></a></h3>
-<ol style="list-style-type: decimal"><li>As Shiza, I want to place roads connecting all zones so that the
-neighborhood is navigable.<br></li>
-<li>As Shiza, I want traffic lights at key intersections to make flow
-visually clear.<br></li>
-<li>As Shiza, I want schools to serve two zones each to optimize
-resources.<br></li>
-<li>As Shiza, I want parks and hospitals evenly distributed across
-zones.<br></li>
-<li>As Shiza, I want building heights consistent within zones and
-distinct across zones.</li>
-</ol></div>
+<h3 id="mvp-core-neighborhood-layout">MVP – Core Neighborhood Layout<a class="anchor" aria-label="anchor" href="#mvp-core-neighborhood-layout"></a></h3>
+<p><strong>Release Goal</strong> (I.N.V.E.S.T): Create a fully connected
+neighborhood with clear zoning and basic services that meets all
+fundamental structural rules.</p>
+<ul><li>Shiza: 1.1.1, 1.1.2, 1.1.3</li>
+<li>Rachel: 2.1.1, 2.1.2</li>
+<li>Fateh: 3.1.1, 3.1.3</li>
+</ul></div>
 <div class="section level3">
-<h3 id="business-owner-rachel">Business Owner – Rachel<a class="anchor" aria-label="anchor" href="#business-owner-rachel"></a></h3>
-<ol start="6" style="list-style-type: decimal"><li>As Rachel, I want markets near main roads and homes so that they are
-easy to reach.<br></li>
-<li>As Rachel, I want commercial zones visually distinct from
-residential zones so that the layout is clear.<br></li>
-<li>As Rachel, I want pedestrian paths and intersections near shops so
-citizens can access them easily.</li>
-</ol></div>
+<h3 id="release-2-standards-consistency">Release 2 – Standards &amp; Consistency<a class="anchor" aria-label="anchor" href="#release-2-standards-consistency"></a></h3>
+<p><strong>Release Goal</strong> (I.N.V.E.S.T): Introduce planning
+discipline by enforcing consistency, ratios, and boundaries.</p>
+<ul><li>Shiza: 1.2.1, 1.2.2, 1.2.3</li>
+<li>Rachel: 2.1.3, 2.2.2</li>
+<li>Fateh: 3.1.2, 3.2.1</li>
+</ul></div>
 <div class="section level3">
-<h3 id="citizen-fateh">Citizen – Fateh<a class="anchor" aria-label="anchor" href="#citizen-fateh"></a></h3>
-<ol start="9" style="list-style-type: decimal"><li>As Fateh, I want homes near schools, parks, and markets so daily
-travel is convenient.<br></li>
-<li>As Fateh, I want roads and intersections easy to navigate.<br></li>
-<li>As Fateh, I want parks and open spaces near homes and schools for
-pleasant surroundings.</li>
-</ol></div>
-<div class="section level3">
-<h3 id="cross-persona-general-neighborhood-features">Cross-Persona / General Neighborhood Features<a class="anchor" aria-label="anchor" href="#cross-persona-general-neighborhood-features"></a></h3>
-<ol start="12" style="list-style-type: decimal"><li>As a participant, I want all zones connected by roads so that the
-neighborhood is navigable.<br></li>
-<li>As a participant, I want houses in each zone identical so that zones
-are visually clear.<br></li>
-<li>As a participant, I want one school per two zones and balanced
-parks/markets so that civic services are distributed efficiently.</li>
-</ol><!--
+<h3 id="release-3-balanced-expansion">Release 3 – Balanced Expansion<a class="anchor" aria-label="anchor" href="#release-3-balanced-expansion"></a></h3>
+<p><strong>Release Goal</strong> (I.N.V.E.S.T): Expand the neighborhood
+while maintaining all existing rules.</p>
+<ul><li>Shiza: Zone expansion using same rules</li>
+<li>Rachel: 2.2.1, 2.2.3</li>
+<li>Fateh: 3.2.2, 3.2.3</li>
+</ul><!--
 Place links that you need to refer to multiple times across pages here. Delete
 any links that you are not going to use.
  --></div>
@@ -671,7 +699,7 @@ any links that you are not going to use.
   "url": "https://UoMResearchIT.github.io/Agile-Fundamentals-Training/instructor/po_guide.html",
   "identifier": "https://UoMResearchIT.github.io/Agile-Fundamentals-Training/instructor/po_guide.html",
   "dateCreated": "2025-11-27",
-  "dateModified": "2026-01-10",
+  "dateModified": "2026-01-15",
   "datePublished": "2026-01-15"
 }
 
