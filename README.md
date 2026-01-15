@@ -32,19 +32,24 @@ Look for tags ![good_first_issue](https://img.shields.io/badge/-good%20first%20i
 ![help_wanted](https://img.shields.io/badge/-help%20wanted-green.svg). 
 This indicates that the maintainers will welcome pull requests fixing such issues.
 
+## Contributors
+
+1. Adina Rahim
+2. Ann Gledson
+3. Andrew Gait
+4. Chandima Samarakoon mudiyanselage
+
 ## Maintainers
 
-Current maintainers of this lesson (in alphabetical order) are:
+Maintainers of this lesson (in alphabetical order) are:
 
-2025 - now
+**2025 - now**
 
-* [Adina Rahim](https://github.com/Adina-Rahim)
+1. [Adina Rahim](https://github.com/Adina-Rahim)
 
 ## Course Designer
 
-This course is designed by:
-
-* [Adina Rahim](https://github.com/Adina-Rahim)
+This course is designed by [Adina Rahim](https://github.com/Adina-Rahim)
 
 ## Contact
 
