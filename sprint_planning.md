@@ -28,6 +28,14 @@ By the end of this chapter, you will be able to:
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+## Before you Begin
+
+Please do not read the notes line by line or display all of the text during the course, as this may overwhelm participants.
+Prepare thoroughly in advance and use the diagrams to explain concepts visually and guide discussion. 
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 ## 3.1. Introduction
