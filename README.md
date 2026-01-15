@@ -1,4 +1,4 @@
-# Agile Methods for RSEs
+# Agile Methods for dRTPs
 This lesson is a template lesson that uses [The Carpentries Workbench][workbench].
 
 ## Lesson Description
@@ -12,8 +12,8 @@ This training lesson is a hackathon for one or more groups of RSEs to put Agile 
 4.	Gain familiarity and confidence in agile activities and the key components of iterations.
 
 ### Target Audience
-A typical learner for this course is a Research Software Engineer (RSEs), or anyone similar, who develops software for academic research projects. The course is for both software developers (e.g. RSEs) and software Project Managers (e.g. RSE Leaders).
-For each 2-day course event, the participants divide into one or more teams, each consisting of a project manager and 1-4 software developers. Developer and PM roles can be swapped over after day 1.
+A typical learner for this course is a digital Research Technical Professionals or anyone new to the Agile. This course is for both developers and Project Managers.
+For the course event, the participants divide into one or more teams, each consisting of a scrum master and 3 developers. Developer and Scrum Master roles can be swapped over after ecah sprint.
 
 
 ## Contributing Information
@@ -38,10 +38,13 @@ Current maintainers of this lesson (in alphabetical order) are:
 
 * [Adina Rahim](https://github.com/Adina-Rahim)
 
+## Course Designer
+
+* [Adina Rahim](https://github.com/Adina-Rahim)
+
 ## Contact
 
 If you have any questions, contact [@Adina-Rahim](https://github.com/Adina-Rahim)
-
 
 
 ## License
