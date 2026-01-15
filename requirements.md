@@ -38,7 +38,9 @@ How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 
-## This chapter is intentionally detailed to support your preparation.
+## INSTRUCTOR NOTE: BEFORE YOU BEGIN
+
+**This chapter is intentionally detailed to support your preparation.**
 
 Please do not read it line by line or display all of it during the course, as this may overwhelm participants.
 Instead, familiarise yourself with the user story map (USM) and supporting details in advance, and focus on presenting the main diagrams during the session. Use the diagrams to explain concepts visually and guide discussion.

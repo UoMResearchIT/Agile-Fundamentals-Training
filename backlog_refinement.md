@@ -64,7 +64,9 @@ In your teams:
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 
-## Keep an eye on the MVP’s progress after each sprint
+## INSTRUCTOR NOTE
+
+**Keep an eye on the MVP’s progress after each sprint**
 
 If the number of items is low and the team does not have enough work for the upcoming sprint, consider extending the scope by adding stories for another persona. Otherwise, this section given below can be skipped.
 
