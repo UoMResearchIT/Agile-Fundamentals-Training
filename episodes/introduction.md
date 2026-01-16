@@ -21,15 +21,15 @@ exercises: 0
 | 9:15-9:45     | Introduction to Agile |
 | **PART 2: Simulation** |
 | 9:45-9:50     | Setup/Adjustment Time |
-| 9:50-10:50    | Product Discovery |
+| 9:50-10:50    | [Product Discovery](../episodes/requirements.md) |
 | 10:50-11:05   | Coffee & Questions |
-| 11:05-11:25   | Sprint 1: [Planning](../episodes/sprint_planning.md) |
-| 11:25-11:40   | Sprint 1: [Development Work](../episodes/sprint_development.md) |
-| 11:40-11:52   | Sprint 1: [Review](../episodes/sprint_retro.md) |
-| 11:52-12:05   | Sprint 1: [Retrospective](../episodes/sprint_review.md) 
+| 11:05-11:35   | Sprint 1: [Planning](../episodes/sprint_planning.md) |
+| 11:35-11:45   | Sprint 1: [Development Work](../episodes/sprint_development.md) |
+| 11:45-11:55   | Sprint 1: [Review](../episodes/sprint_retro.md) |
+| 11:55-12:05   | Sprint 1: [Retrospective](../episodes/sprint_review.md) |
 | 12:05-12:15   | Catch-up and Questions |
 | 12:15-13:05   | Lunch |
-| 13:05-14:05   | Sprint 2 (Planning 20 mins, Dev 10 mins, Review & Retro 20 mins, [Backlog Refinement](../episodes/backlog_refinement.md) 10 mins) |
+| 13:05-14:05   | Sprint 2 ([Backlog Refinement](../episodes/backlog_refinement.md) 10 mins, Planning 20 mins, Dev 10 mins, Review & Retro 20 mins) |
 | 14:05-14:15   | Coffee & Questions |
 | 14:15-15:15   | Sprint 3 (Same timings as Sprint 2) |
 | 15:15-15:20   | Quick Break |

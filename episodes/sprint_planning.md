@@ -1,7 +1,7 @@
 ---
 title: "Sprint Planning"
-teaching: 40
-exercises: 0
+teaching: 5
+exercises: 25
 ---
 
 
@@ -34,22 +34,22 @@ By the end of this chapter, you will be able to:
 
 - Please do not read the notes line by line or display all of the text during the course, as this may overwhelm participants.
 Prepare thoroughly in advance and use the diagrams to explain concepts visually and guide discussion.
-- Keep each challenge time boxed
+- Keep each challenge time boxed; remember too that the timings stated are only a guide. It is likely that the learners will take longer in this chapter in the first sprint, but less time in subsequent sprints as they become accustomed to the course material.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 ## 3.1. Introduction
 
-To recap from previous Chapters, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#1defining-the-product) phase to defining and organising stakeholder needs through the [Product Backlog](../learners/reference.md#product-backlog). You worked with the[Product Owner](../learners/reference.md#product-owner) (P.O.) to translate these insights into clear, prioritised User Stories. Through [Backlog Refinement](../episodes/backlog_refinement.md), you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
+To recap from previous Chapters, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#21defining-the-product) phase to defining and organising stakeholder needs through the [Product Backlog](../learners/reference.md#product-backlog). You worked with the[Product Owner](../learners/reference.md#product-owner) (P.O.) to translate these insights into clear, prioritised User Stories. Through [Backlog Refinement](../episodes/backlog_refinement.md), you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
 
 Now, it’s time to move forward. In this next chapter, you’ll learn how to take that refined Product Backlog and plan your Sprint. In Scrum, a sprint is a short, time-boxed period during which the Scrum Team works to complete a set of [product backlog items](../learners/reference.md#product-backlog-item-pbi). Sprints typically last two to four weeks. 
 
 Sprint planning is a Scrum event held at the beginning of a sprint to set expectations for upcoming work. The team collaborates to define sprint goals, determine what work can be accomplished within the sprint, and outline the steps for completing the necessary tasks. 
 
-The key participants of the Sprint planning meetings are P.O., the [Development Team](../learners/reference.md#development-team) and Scrum Master. 
+The key participants of the Sprint planning meetings are the P.O., the [Development Team](../learners/reference.md#development-team) and Scrum Master. 
 
-- The P.O. defines the sprint goal (we will cover it in detail in the [section below](../episodes/sprint_planning.md#321define-the-sprint-goal)) based on the value that they seek and what backlog items contribute to that goal.
+- The P.O. defines the sprint goal (we will cover it in detail in the [section below](../episodes/sprint_planning.md#331define-the-sprint-goal)) based on the value that they seek and what backlog items contribute to that goal.
 - The Development Team needs to understand how they can or can't deliver that goal.
 - The Scrum Master chairs the meeting, ensuring that the planning process is followed and that everybody participates and understands.
 
@@ -144,13 +144,13 @@ What are some best practices for creating a definition of done?
 
 The DoD starts with organisational standards that all teams must follow as a minimum. That infers that teams can add to the organisational DoD but cannot omit items from it. If multiple teams work on one product, they comply with the same DoD, but each team might have additional items in their DoD.
 
-![Example DOD based an example provided by Don McGreal](./fig/example-of-DoD.png){alt='Example DOD based an example provided by Don McGreal.'}
+![Example DoD based on an example provided by Don McGreal](./fig/example-of-DoD.png){alt='Example DoD based on an example provided by Don McGreal.'}
 
 **Difference between DoD and Acceptance Criteria (AC)**
 
 - The DoD is a set of high-level criteria for determining if a product increment is complete. It applies to all product increments and defines the overall quality of a product. 
 - In contrast, acceptance criteria are low-level conditions that apply only to specific user stories or features. AC defines whether a user story is acceptable to a customer.
-- **An example of DoD could be:** “All documentation is written and updated.
+- **An example of DoD could be:** “All documentation is written and updated.”
 - **An example of AC could be:** “The link to the user documentation is accessible from the navigation menu.”  
 
 ![The relationship between DoD and AC](./fig/DoD.png){alt='The relationship between DoD and AC'}
@@ -212,7 +212,7 @@ Once the Sprint Goal is clear, the next step is to identify the user stories tha
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 3: Define the Sprint Goal & Identify Candidate Backlog Items (7 minutes)
+## Challenge 3: Define the Sprint Goal & Identify Candidate Backlog Items (5 minutes)
 
 As a team, work with your P.O. to define a clear Sprint Goal.
 
@@ -244,7 +244,7 @@ Sprint planning requires some level of [estimation](../learners/reference.md#est
 - **Knowledge:** What we know
 - **Uncertainty:** What’s not known
 
-Story points are relative, and arenot connected to any specific unit of measure.
+Story points are relative, and are not connected to any specific unit of measure.
 
 Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less time, while larger numbers (e.g., 20 or 50) indicate that the story will take more time.
 
