@@ -7,12 +7,12 @@ exercises: 0
 ## Outline
 * You are going to spend the day being part of a [Scrum Team](../learners/reference.md#scrum-team), working together on a micro-project.
 * We will be adopting the various [Scrum](../learners/reference.md#scrum) roles as defined in [the reference section](../learners/reference.md#roles). In this course, you will be working in Scrum Teams and will assume the following three Scrum roles:
-    * [Scrum Master](../learners/reference.md#scrum-master): Each team will have one Scrum Master. Participants who express interest in this role will act as the Scrum Master. The expected responsibilities are [here](../profiles/learner-profiles.md#scrum-master)
-    * [Product Owner](../learners/reference.md#product-owner) (P.O): Each team will have one P.O. Participants who express interest in this role will act as the P.O. P.O represent the [Stakeholders](../learners/reference.md#stakeholder), who are only "lightly engaged" with the process, and will help you clarify requirements as needed. The expected responsibilities of the P.O are [here](../profiles/learner-profiles.md#product-owner).
-    * [Developer](../learners/reference.md#developer). The remaining participants in each team will act as Developers. The expected responsibilities are [here](../profiles/learner-profiles.md#developer).
+    * [Scrum Master](../learners/reference.md#scrum-master): Each team will have one Scrum Master. Participants who express interest in this role will act as the Scrum Master. The expected responsibilities are [here](../profiles/profiles.html#scrum-master)
+    * [Product Owner](../learners/reference.md#product-owner) (P.O): Each team will have one P.O. Participants who express interest in this role will act as the P.O. P.O represent the [Stakeholders](../learners/reference.md#stakeholder), who are only "lightly engaged" with the process, and will help you clarify requirements as needed. The expected responsibilities of the P.O are [here](../profiles/profiles.html#product-owner).
+    * [Developer](../learners/reference.md#developer). The remaining participants in each team will act as Developers. The expected responsibilities are [here](../profiles/profiles.html#developer).
 
 
-* Where this course is different to a real project, is that we also have people acting a [Facilitator](../profiles/learner-profiles.html#facilitator). This is not a [Scrum](../learners/reference.md#scrum) role but for the purposes of this course, Facilitators will ensure that their group is running to schedule, answer any course-related questions and will also assume the role of [Product Owner](../learners/reference.md#product-owner) when required.
+* Where this course is different to a real project, is that we also have people acting a [Facilitator](../profiles/profiles.html#facilitator). This is not a [Scrum](../learners/reference.md#scrum) role but for the purposes of this course, Facilitators will ensure that their group is running to schedule, answer any course-related questions and will also assume the role of [Product Owner](../learners/reference.md#product-owner) when required.
 
 ## Agenda
 | Time          | Item                                                      |
