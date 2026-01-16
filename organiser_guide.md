@@ -4,7 +4,7 @@ This guide explains how to set up the room and materials for an in-person worksh
 
 ## Summary Checklist
 
-- Clear wall space (minimum 2 x 2 metres) for USM and Sprint Boards (Alternatively ou can also use Whiteboard for USM (User Story Mapping) and Flipcharts for sprint boards)
+- Clear wall space (minimum 2 x 2 metres) for USM (User Story Mapping) and Sprint Boards (Alternatively you can also use Whiteboard for USM and Flipcharts for sprint boards)
 - Tables for each team
 - LEGO sets (1500 pieces for 20 people)
 - Post-its or Stattys (3 colours)
@@ -23,7 +23,7 @@ You need enough **clear wall space** for:
 - Story mapping  
 - Sprint boards
 
-Alternatively you can aslo use Whiteboard for USM and Flipcharts for sprint boards.
+Alternatively you can also use a Whiteboard for USM and Flipcharts for sprint boards.
 
 **Minimum requirement:**
 - Around 2 x 2 metres of wall space
@@ -77,7 +77,7 @@ You are right — **but do not tell them**.
 💡 The usual “aha moment”:
 - During the first Sprint Review
 - The Product Owner asks:
-  > “So lads, where is my city?”
+  > “So, where is my city?”
 
 ### Trainer Advice
 

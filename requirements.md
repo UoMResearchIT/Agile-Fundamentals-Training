@@ -45,7 +45,7 @@ How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 - Please do not read it line by line or display all of it during the course, as this may overwhelm participants.
 Instead, familiarise yourself with the user story map (USM) and supporting details in advance, and focus on presenting the main diagrams during the session. Use the diagrams to explain concepts visually and guide discussion.
 
-- Keep Challenges time boxed
+- Keep Challenges time boxed but allow for discussion of concepts as appropriate.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: 
 
@@ -84,7 +84,7 @@ While the PO shares the vision, the rest of the team listens actively and notes 
   - Purpose of the product
   - Core value it will deliver
   - End users
-- Team members can ask questions to the Facilitator acting as PO to clarify anything.
+- Team members can ask questions to the Facilitator or PO to clarify anything.
 
 :::::::::::::::::::::::::::::::::::::
 
@@ -102,9 +102,9 @@ To do this, we use User Story Mapping.
 
 User Story Mapping is a visual representation of the steps a customer takes when interacting with a product, from start to finish. It captures all the tasks a user would typically complete as part of their journey. 
 
-Through User Story Mapping, we translate our understanding of users and their journeys into tangible [backlog items](../learners/reference.md#backlog-item). Each step in the user journey becomes a potential user story that describes how the product should support the user’s goals. This forms the foundation of the Product Backlog — a prioritised, value-focused collection of work items derived directly from the customer experience.
+Through User Story Mapping, we translate our understanding of users and their journeys into tangible [backlog items](../learners/reference.md#backlog-item). Each step in the user journey becomes a potential user story that describes how the product should support the user’s goals. This forms the foundation of the [Product Backlog](../learners/reference.md#product-backlog) — a prioritised, value-focused collection of work items derived directly from the customer experience.
 
-It also serves as a collaborative backlog creation tool, enabling the Scrum Team and stakeholders to jointly build the initial [Product Backlog](../learners/reference.md#product-backlog). In this way, rather than beginning with a long, disjointed list of tasks, the backlog starts as a shared visual map that illustrates how the product will deliver value, guide [release planning](../learners/reference.md#release-planning), and lead the team towards the first release or Minimum Viable Product (MVP).
+It also serves as a collaborative backlog creation tool, enabling the Scrum Team and stakeholders to jointly build the initial Product Backlog. In this way, rather than beginning with a long, disjointed list of tasks, the backlog starts as a shared visual map that illustrates how the product will deliver value, guide [release planning](../learners/reference.md#release-planning), and lead the team towards the first release or Minimum Viable Product (MVP).
 
 In Agile, the responsibility for creating the Product Backlog and writing user stories primarily lies with the Product Owner (PO). It is not necessary for a PO to create the backlog personally – he or she may instruct the [development team](../learners/reference.md#development-team) and/or the [Scrum Master](../learners/reference.md#scrum-master) to help him/her in defining the backlog items and in estimating them. 
 
@@ -115,7 +115,7 @@ Now that we’ve established the importance of a collaborative approach, it’s 
 
 ### 2.2.1. Structure of User Story Map
 
-User story map consists of two main layers. The top layer (backbone) displays main user actions, while the bottom layer contains detailed breakdowns of these actions. 
+A User Story Map consists of two main layers. The top layer (backbone) displays main user actions, while the bottom layer contains detailed breakdowns of these actions. 
 
 
 ![Structure of User Story Map](./fig/USM-Structure.png){alt='Structure of User Story Map.'}

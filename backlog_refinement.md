@@ -1,10 +1,9 @@
 ---
 title: "Backlog Refinement"
-teaching: 10
-exercises: 0
+teaching: 5
+exercises: 5
 ---
 
-<!---
 :::::::::::::::::::::::::::::::::::::: questions 
 
 - How do we refine the backlog?
@@ -16,7 +15,17 @@ exercises: 0
 - Be able to add new user stories, based on changes in requirements and priorities from the Stakeholder(s).
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
---->
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+## INSTRUCTOR NOTE: BEFORE YOU BEGIN
+
+- Please do not read the notes line by line or display all of the text during the course, as this may overwhelm participants.
+Prepare thoroughly in advance and explain in your own language or use the diagrams where present to explain concepts visually and guide discussion. 
+
+- Keep each challenge time boxed; remember too that the timings stated are only a guide. It is likely that the learners will take longer in this chapter in the first sprint, but less time in subsequent sprints as they become accustomed to the course material.
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## 6.1. Introduction
 To recap from our first [sprint](../learners/reference.md#sprint), you’ve learned that the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the [stakeholders](../learners/reference.md#stakeholder) and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The P.O. defines the end-user requirements and works with the [Development Team](../learners/reference.md#development-team) and [Scrum Master](../learners/reference.md#scrum-master) to help capture these requirements as User Stories, prioritise and detail them, and break larger stories (Epics) into smaller actionable User Stories. This process of prioritising, detailing, and preparing User Stories for upcoming sprints is called [Backlog Refinement](../learners/reference.md#backlog-refinement). 
