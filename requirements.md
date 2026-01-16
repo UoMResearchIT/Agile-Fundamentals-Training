@@ -302,7 +302,6 @@ Connecting user stories to the higher-level activities and epics on your map pro
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Challenge 3: Create User Story Map for Smart City Product (15 minutes)
-Online participants: The User Story Map you will be using can be found in the [Miro board "Agile Training for dRTPs"](https://miro.com/app/board/uXjVGUAP40E=/).
 
 In your teams, have a go at the P.O. role
 
@@ -325,7 +324,7 @@ In your teams, have a go at the P.O. role
 **Further Instructions**
 
 - In-person participants: use Post-it notes on a wall/whiteboard.
-- Online participants: use Trello (create “cards” to represent Post-its).
+- Online participants: The User Story Map you will be using can be found in the [Miro board "Agile Training for dRTPs"](https://miro.com/app/board/uXjVGUAP40E=/).
 - Scrum Masters: Ensure that all members of the team are involved.
 
 :::::::::::::::::::::::::::::::::::::
