@@ -1,7 +1,7 @@
 ---
 title: "Sprint Development Work"
-teaching: 12
-exercises: 0
+teaching: 2
+exercises: 10
 ---
 
 
@@ -24,7 +24,7 @@ exercises: 0
 
 ## INSTRUCTOR NOTE: BEFORE YOU BEGIN
 
-Keep Challenges time boxed
+- Keep each challenge time boxed; remember too that the timings stated are only a guide. It is likely that the learners will take longer in this chapter in the first sprint, but less time in subsequent sprints as they become accustomed to the course material.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -52,7 +52,7 @@ In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked o
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 
-## Just for your knowledge, not to be shared with participnats
+## INSTRUCTOR NOTE: Just for your knowledge, not to be shared with participnats
 
 WIP limits can be applied to individuals, teams, or even the entire organisation. They can be set for the whole “In Progress” area of a Kanban board, for specific columns, or for both.
 

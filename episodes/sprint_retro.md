@@ -1,7 +1,7 @@
 ---
 title: "Sprint Retrospective"
-teaching: 20
-exercises: 0
+teaching: 2
+exercises: 8
 ---
 
 ::::::::::::::::::::::::::::::::::::: objectives
@@ -24,7 +24,7 @@ exercises: 0
 
 - Please do not read the notes line by line or display all of the text during the course, as this may overwhelm participants.
 Prepare thoroughly in advance and explain in your own language or use the diagrams where present to explain concepts visually and guide discussion.
-- Keep each challenge time boxed
+- Keep each challenge time boxed; remember too that the timings stated are only a guide. It is likely that the learners will take longer in this chapter in the first sprint, but less time in subsequent sprints as they become accustomed to the course material.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 

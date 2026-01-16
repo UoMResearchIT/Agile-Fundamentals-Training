@@ -61,6 +61,9 @@ The moment a Product Backlog item meets the Definition of Done, an Increment is 
 ## Definition of Ready
 Information needed by the team in order to understand and complete a Product Backlog Item (PBI). Examples include the I.N.V.E.S.T. Criteria. There should be no further conversation or exploration of what is needed for the team to complete the PBI.
 
+## Developer
+A person who works on the Development Team.
+
 ## Development Team
 Also known simply as the Team, it is comprised of people who work on Sprint Backlog Items. It acts as 'one team' and has all the skills needed to produce a working tested increment each Sprint. The development team is:
 
