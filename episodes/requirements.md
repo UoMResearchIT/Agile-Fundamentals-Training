@@ -177,7 +177,7 @@ We’re going to explore each part of the User Story Map and see how it helps us
 
 User personas are fictional representations of your actual users. They help teams deeply understand who they are building for.
 
-**Example:** Consider a 'Rental Booking' product, e.g., Booking.com/Airbnb:
+**Example:** Consider a 'Rental Booking' product, e.g. Booking.com/Airbnb:
 
 The possible personas for Rental Booking product are listed below:
 
