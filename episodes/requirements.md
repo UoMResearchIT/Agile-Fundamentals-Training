@@ -8,7 +8,7 @@ exercises: 45
 :::::::::::::::::::::::::::::::::::::: questions 
 
 What is a Product Vision and how does it guide product development?
-How do we create Product Backlog as a User Story Map?
+How do we create the Product Backlog as a User Story Map?
 How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
@@ -17,7 +17,7 @@ How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 **Main Goal:**
 
-- To get hands-on experience in planning and starting an Agile product development, from understanding the Product Vision to creating and prioritising a collaborative Product Backlog.
+- To get hands-on experience in planning and starting the Agile product development: from understanding the Product Vision to creating and prioritising a collaborative Product Backlog.
 
 **Learning Objectives:**
 
