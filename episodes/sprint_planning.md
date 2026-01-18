@@ -160,7 +160,7 @@ The DoD starts with organisational standards that all teams must follow as a min
 ::::::::::::::::::::::::::::::::::::: challenge
 ## Challenge 2: Create Your Team’s Definition of Done (5 minutes)
 
-> **Note:** This Challenge only needs to be done in Sprint 1. For the rest of Sprints teams will be inspecting and adapting their DoD during [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
+> **Note:** This Challenge only needs to be done in Sprint 1. For the rest of Sprints teams will be inspecting and adapting their DoD during the [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
 
 1. As a team, think about everything that must be completed for a product increment to be usable and valuable.
 Write each activity or condition on a separate sticky note and place them on the board.
