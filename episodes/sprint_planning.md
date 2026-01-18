@@ -70,7 +70,7 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 ## **3.2. Prepare for the Sprint Planning Meeting**
 
-> **Note:** _If you are about to plan your **first sprint**, you can skip this section._
+> **Note:** _If you are about to plan your **first sprint**, you can skip Section 3.2 and head straight to Section 3.3._
 
 Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during [Sprint Retrospective](../learners/reference.md#sprint-retrospective) Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
 
