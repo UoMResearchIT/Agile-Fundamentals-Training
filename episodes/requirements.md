@@ -25,7 +25,7 @@ How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 - Identify and prioritise user personas, in order to prioritise the delivery of a high-value product.
 
-- Learn how to create Product Backlog as a User Story Map by breaking down user activities into Epics and User Stories.
+- Learn how to create the Product Backlog as a User Story Map by breaking down user activities into Epics and User Stories.
 
 - Know how to write actionable User Stories with acceptance criteria using Gherkin syntax.
 
