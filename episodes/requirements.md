@@ -21,7 +21,7 @@ How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 **Learning Objectives:**
 
-- Understanding a Product Vision, including purpose, value, and end users.
+- Understanding a Product Vision, including the product's purpose, value, and end users.
 
 - Identify and prioritise user personas to focus on delivering the highest value first.
 
