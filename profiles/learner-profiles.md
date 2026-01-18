@@ -26,20 +26,20 @@ This document sets out the different [roles](../learners/reference.md#roles) wit
 
 ## Scrum Master
 - The expectations of the [scrum master](../learners/reference.md#scrum-master) are to:
-  - Read and understand all the pre-reading, bringing questions to the in-person sessions where appropriate.
-  - Ensure the process is followed accurately and consistently.
+  - Read and understand all the pre-reading, bringing any questions to the drop-in and discussion sessions where appropriate.
+  - Ensure the Scrum process is followed accurately and consistently.
   - Facilitate key “ceremonies” such as [sprint planning](../learners/reference.md#sprint-planning) and the [sprint retrospective](../learners/reference.md#sprint-retrospective).
   - Ensure tooling is being used properly and thoroughly by all [scrum team](../learners/reference.md#scrum-team) members.
-  - Understand the Agile Methods Handbook content and guide developers in practising its content.
+  - Learn the Agile Methods Handbook content and guide developers in practising its content.
   - Evaluate the course and feedback any issues to the appropriate GitHub trackers (repo templates or the agile course repo).
 
 ## Developer
 - The expectations of the developer are to:
-  - Read and understand all the pre-reading, bringing questions to the in-person sessions where appropriate.
+  - Read and understand all the pre-reading, bringing questions to the drop-in and discussion sessions where appropriate.
   - Contribute actively to discussions and assist with the completion of the tasks in the course material.
   - Participate in all “ceremonies” as part of the scrum team.
-  - Use tooling as described in the course notes.
-  - Understand the Agile Methods Handbook content and practise its content.
+  - Use tooling as explained, during the course.
+  - Learn the Agile Methods Handbook content and practise its content.
   - Evaluate the course and feedback any issues to the appropriate GitHub trackers (repo templates or the agile course repo).
  
 ## Product Owner
