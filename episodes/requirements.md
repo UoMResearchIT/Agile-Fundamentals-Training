@@ -151,8 +151,8 @@ The horizontal layout ('width') maps the user flow:
 The vertical layout represents the depth of each epic:
 
 - User Stories: Detailed work required to complete an epic, stacked vertically beneath the corresponding epic in priority order, with higher-priority items near the top and lower-priority items below.
-- Swimlanes: Horizontal bands that slice the story map vertically, representing planned product releases or iterations (you can see an example in the [USM Structure Diagram](../episodes/fig/USM-Structure.png)). We will cover them in detail in the [2.1.1.5. Prioritisation of User Stories & Release Planning
-](../episodes/requirements.md#2115-prioritisation-of-user-stories--release-planning) section later in this chapter.
+- Swimlanes: Horizontal bands that slice the story map vertically, representing planned product releases or iterations (you can see an example in the [USM Structure Diagram](../episodes/fig/USM-Structure.png)). We will cover them in detail in the [2.2.1.1.5. Prioritisation of User Stories & Release Planning
+](../episodes/requirements.md#22115-prioritisation-of-user-stories--release-planning) section later in this chapter.
 
   
 ::::::::::::::::::::::::::::::::::::: callout
