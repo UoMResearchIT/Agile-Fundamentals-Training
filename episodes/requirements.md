@@ -132,7 +132,7 @@ The backbone forms the foundation with two key elements:
 
 Release Slices represent complete, usable features and make releases manageable:
 
-- First slice contains MVP features.  
+- The first slice contains MVP features.  
 - Later slices include additional features.  
 - Each slice delivers user value.  
 
