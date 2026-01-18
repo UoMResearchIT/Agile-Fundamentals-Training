@@ -185,7 +185,7 @@ The possible personas for Rental Booking product are listed below:
 - Host  
 - Admin 
 
-> The most important persona for The Rental Booking is usually the guest (the traveler) — because they are the primary driver of usage and revenue. Without guests booking, hosts and the platform itself don’t function.
+> The most important persona for The Rental Booking is usually the guest (the traveler) — because they are the primary driver of usage and revenue. Without guests, there will be no bookings and the platform won’t function.
 
 Now that you have identified the different users of the product [(in Challenge 1)](../episodes/requirements.md#challenge-1-understanding-the-product-15-minutes), it’s time to make some tough decisions. In the real world, teams rarely have unlimited time, budget, or resources to satisfy everyone at once. Agile encourages us to focus on delivering the highest value first — which means deciding _whose needs matter most at the start._
 
