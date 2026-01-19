@@ -141,9 +141,9 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 ::::::::::::::::::::::::::::::::::::: 
 
 
-![Bug due to User Story does not Fully Not Meet "Acceptance Criteria"](./fig/USM-Example-Complete-unmet-acceptance-criteria-bug-example-scenario.png){alt='Bug due to User Story does not Fully Not Meet "Acceptance Criteria"'}
+![Bug due to User Story not fully meeting "Acceptance Criteria"](./fig/USM-Example-Complete-unmet-acceptance-criteria-bug-example-scenario.png){alt='Bug due to User Story does not Fully Not Meet "Acceptance Criteria"'}
 
-![Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"](./fig/USM-Example-Complete-new-bug-example-scenario.png){alt='Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"'}
+![Unexpected Bug, even after User Story Fully Meets "Acceptance Criteria"](./fig/USM-Example-Complete-new-bug-example-scenario.png){alt='Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"'}
 
   
 ### 5.3.3. Revisit the Sprint Goal and Check the Alignment of the Completed Work With the Product Vision
