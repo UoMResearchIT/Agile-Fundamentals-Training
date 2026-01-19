@@ -198,7 +198,7 @@ The concept of SMART plays an important role in setting sprint goals. SMART stan
 
 Following SMART ensures that you set attainable goals that provide measurable results and contribute to your larger organizational objectives.
 
-**You can see examples of sprint goals for the "Rental Booking" product in image below:**
+**You can see examples of sprint goals for the "Rental Booking" product in the image below:**
 
 ![Examples of Sprint Goals for Rental Booking product](./fig/USM-Just-Sprint-Goals.png){alt='Examples of Sprint Goals for Rental Booking product'}
 
