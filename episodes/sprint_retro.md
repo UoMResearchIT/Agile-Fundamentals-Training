@@ -65,7 +65,7 @@ Their purpose is to help the team reflect, learn, and continuously improve.
 
   > **For example:** _If the team’s average velocity is 15 story points and there are no expected blockers, the team may commit to user stories totaling around 15 points for the next sprint._
   
-- In the retrospective meeting, use velocity trends to identify what supported or slowed the team’s progress. This can highlight systemic issues, process improvements, or opportunities for better collaboration.
+- In the sprint retrospective meeting, use velocity trends to identify what supported or slowed the team’s progress. This can highlight systemic issues, process improvements, or opportunities for better collaboration.
 
 :::::::::::::::::::::::::::::::::::::
 
