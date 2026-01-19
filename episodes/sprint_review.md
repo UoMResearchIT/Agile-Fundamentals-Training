@@ -185,7 +185,7 @@ Each team member including Scrum Master must point out one thing another teammat
 **Rules:**
 
 1. You only appreciate someone else
-2. Be specific — e.g.,
+2. Be specific. Here are some examples:
 
 **Task-based recognition**
 
