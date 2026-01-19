@@ -138,9 +138,10 @@ Prepare a Retrospective Wall, clearly labelled with the sprint name and three co
 - **What went wrong?**
 - **What changes can we make?** (Actions)
 
-> **Tip:** Done forget to reflect on your Definition of Done (DoD). Did our DoD help us deliver a usable increment? If you learn something new, you can update the DoD during this Challenge
+> **Tip:** Don't forget to reflect on your Definition of Done (DoD). Did our DoD help us deliver a usable increment? If you learned something new, you can update the DoD during this Challenge.
 
-> **Note:** For online participants, use the Sprint Retrospective Area on the [Miro board](https://miro.com/app/board/uXjVGUAP40E=/). For in-person teams, use the physical board/wall provided.
+> **Note:** Online participants: use the Sprint Retrospective Area on the [Miro board](https://miro.com/app/board/uXjVGUAP40E=/).
+In-person teams: use the physical board/wall provided.
 
 
 **Step 2. Gather Input from Team Members**
