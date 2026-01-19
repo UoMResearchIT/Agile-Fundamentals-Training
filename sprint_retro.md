@@ -30,7 +30,7 @@ Prepare thoroughly in advance and explain in your own language or use the diagra
 
 
 ## 6.1. Introduction
-In this episode, you will learn how to prepare for and conduct [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective) meeting, in order to improve the process for future Sprints.
+In this episode, you will learn how to prepare for and conduct a [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective), in order to improve the process for future Sprints.
 
 
 ## 6.2. Sprint Retrospective Meeting
@@ -65,7 +65,7 @@ Their purpose is to help the team reflect, learn, and continuously improve.
 
   > **For example:** _If the team’s average velocity is 15 story points and there are no expected blockers, the team may commit to user stories totaling around 15 points for the next sprint._
   
-- Use velocity trends in the retrospective to identify what supported or slowed the team’s progress. This can highlight systemic issues, process improvements, or opportunities for better collaboration.
+- In the sprint retrospective meeting, use velocity trends to identify what supported or slowed the team’s progress. This can highlight systemic issues, process improvements, or opportunities for better collaboration.
 
 :::::::::::::::::::::::::::::::::::::
 
@@ -138,9 +138,10 @@ Prepare a Retrospective Wall, clearly labelled with the sprint name and three co
 - **What went wrong?**
 - **What changes can we make?** (Actions)
 
-> **Tip:** Done forget to reflect on your Definition of Done (DoD). Did our DoD help us deliver a usable increment? If you learn something new, you can update the DoD during this Challenge
+> **Tip:** Don't forget to reflect on your Definition of Done (DoD). Did our DoD help us deliver a usable increment? If you learned something new, you can update the DoD during this Challenge.
 
-> **Note:** For online participants, use the Sprint Retrospective Area on the [Miro board](https://miro.com/app/board/uXjVGUAP40E=/). For in-person teams, use the physical board/wall provided.
+> **Note:** Online participants: use the Sprint Retrospective Area on the [Miro board](https://miro.com/app/board/uXjVGUAP40E=/).
+In-person teams: use the physical board/wall provided.
 
 
 **Step 2. Gather Input from Team Members**

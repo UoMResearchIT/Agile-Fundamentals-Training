@@ -87,7 +87,7 @@ You are right — **but do not tell them**.
 
 You can adjust your level of “evilness” to suit your style.
 
-It will also hghlight how good their Definition of Done (DoD) is and they need to revisit it if it fails here.
+It will also highlight how good their Definition of Done (DoD) is and they need to revisit it if it fails here.
 
 - You want teams to:
   - Fail first

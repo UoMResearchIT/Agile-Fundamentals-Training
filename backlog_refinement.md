@@ -86,7 +86,7 @@ If the number of items is low and the team does not have enough work for the upc
 
 Throughout this course, your goal has been to work toward a [Minimum Viable Product](../learners/reference.md#minimum-viable-product) (MVP), also referred to as the first release — the smallest version of the product that still delivers real, usable value.
 
-As a recap from the [Product Discovery](../episodes/requirements.md) chapter, you created your product backlog (as a User Story Map) and developed your first release plan focused on your top-priority user identified in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes) (in the [Product Discovery phase](../episodes/requirements.md)). The purpose of this was to help you deliver real, end-to-end value for that single user, allowing you to test assumptions and ensure the product works fully for that user before expanding to others.
+As a recap from the [Product Discovery](../episodes/requirements.md) chapter, you created your product backlog (as a User Story Map) and developed your first release plan focused on your top-priority user identified in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#user-personas) (in the [Product Discovery phase](../episodes/requirements.md)). The purpose of this was to help you deliver real, end-to-end value for that single user, allowing you to test assumptions and ensure the product works fully for that user before expanding to others.
 
 In real-world projects, teams rarely have unlimited time, budget, or resources to satisfy every user at once. Agile encourages you to make strategic choices — deciding which user’s needs will deliver the most value first. This approach helps you focus limited resources where they’ll have the greatest impact. 
 
@@ -110,13 +110,13 @@ In your teams:
 
 2. Decide Whether to Extend
 
-   - If gaps exist or priorities have shifted, move to the next-highest-priority user identified earlier in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes) ([Product Discovery phase](../episodes/requirements.md)).
+   - If gaps exist or priorities have shifted, move to the next-highest-priority user identified earlier in [Challenge 2: Ranking the User Types / Personas for Smart City Product](../episodes/requirements.md#user-personas) ([Product Discovery phase](../episodes/requirements.md)).
    - Extend your User Story Map by adding this user’s activities, epics, and new user stories.
 
 3. Prioritise New Stories
 
    - Apply MoSCoW labels to all new stories, organise them from high priority (Must-have) to low priority (Won’t-have), and decide which stories belong in the MVP.
-   - For any stories added to the MVP, refine them by writing clear descriptions and acceptance criteria using the Gherkin syntax (Given / When / Then) to prepare them for Sprint Planning.
+   - For any stories added to the MVP, refine them by writing clear descriptions and acceptance criteria using the Gherkin syntax (Given / When / Then) (recap [here](../episodes/requirements.md#break-down-epics-into-user-stories)) to prepare them for Sprint Planning.
   
 **Further Instructions**
 

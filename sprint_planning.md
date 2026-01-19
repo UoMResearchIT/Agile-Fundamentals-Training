@@ -70,7 +70,7 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 ## **3.2. Prepare for the Sprint Planning Meeting**
 
-> **Note:** _If you are about to plan your **first sprint**, you can skip this section._
+> **Note:** _If you are about to plan your **first sprint**, you can skip Section 3.2 and head straight to Section 3.3._
 
 Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during [Sprint Retrospective](../learners/reference.md#sprint-retrospective) Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
 
@@ -150,6 +150,7 @@ The DoD starts with organisational standards that all teams must follow as a min
 
 - The DoD is a set of high-level criteria for determining if a product increment is complete. It applies to all product increments and defines the overall quality of a product. 
 - In contrast, acceptance criteria are low-level conditions that apply only to specific user stories or features. AC defines whether a user story is acceptable to a customer.
+- Acceptance criteria are assigned to each [Product Backlog Item (PBI)](../learners/reference.md#product-backlog-item-pbi).
 - **An example of DoD could be:** “All documentation is written and updated.”
 - **An example of AC could be:** “The link to the user documentation is accessible from the navigation menu.”  
 
@@ -160,7 +161,7 @@ The DoD starts with organisational standards that all teams must follow as a min
 ::::::::::::::::::::::::::::::::::::: challenge
 ## Challenge 2: Create Your Team’s Definition of Done (5 minutes)
 
-> **Note:** This Challenge only needs to be done in Sprint 1. For the rest of Sprints teams will be inspecting and adapting their DoD during [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
+> **Note:** This Challenge only needs to be done in Sprint 1. For the rest of Sprints teams will be inspecting and adapting their DoD during the [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
 
 1. As a team, think about everything that must be completed for a product increment to be usable and valuable.
 Write each activity or condition on a separate sticky note and place them on the board.
@@ -198,7 +199,7 @@ The concept of SMART plays an important role in setting sprint goals. SMART stan
 
 Following SMART ensures that you set attainable goals that provide measurable results and contribute to your larger organizational objectives.
 
-**You can see examples of sprint goals for the "Rental Booking" product in image below:**
+**You can see examples of sprint goals for the "Rental Booking" product in the image below:**
 
 ![Examples of Sprint Goals for Rental Booking product](./fig/USM-Just-Sprint-Goals.png){alt='Examples of Sprint Goals for Rental Booking product'}
 
