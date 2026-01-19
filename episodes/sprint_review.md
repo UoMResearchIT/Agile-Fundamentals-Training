@@ -141,9 +141,9 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 ::::::::::::::::::::::::::::::::::::: 
 
 
-![Bug due to User Story does not Fully Not Meet "Acceptance Criteria"](./fig/USM-Example-Complete-unmet-acceptance-criteria-bug-example-scenario.png){alt='Bug due to User Story does not Fully Not Meet "Acceptance Criteria"'}
+![Bug due to User Story not fully meeting "Acceptance Criteria"](./fig/USM-Example-Complete-unmet-acceptance-criteria-bug-example-scenario.png){alt='Bug due to User Story not fully meeting "Acceptance Criteria"'}
 
-![Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"](./fig/USM-Example-Complete-new-bug-example-scenario.png){alt='Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"'}
+![Unexpected Bug, even after User Story Fully Meets "Acceptance Criteria"](./fig/USM-Example-Complete-new-bug-example-scenario.png){alt='Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"'}
 
   
 ### 5.3.3. Revisit the Sprint Goal and Check the Alignment of the Completed Work With the Product Vision
@@ -180,12 +180,12 @@ This provides an opportunity to celebrate the development team's accomplishments
  
 ## CHALLENGE 4: “Spotlight Moment” (2 minutes)
 
-Each team member including Scrum Master must point out one thing another teammate did that they find impressive, whether it’s a task, contribution, or positive behavior.
+Each team member, starting with the Scrum Master, must point out one thing another teammate did that they find impressive, whether it’s a task, contribution, or positive behavior.
 
 **Rules:**
 
 1. You only appreciate someone else
-2. Be specific — e.g.,
+2. Be specific. Here are some examples:
 
 **Task-based recognition**
 

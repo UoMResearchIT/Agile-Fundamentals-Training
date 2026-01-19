@@ -8,7 +8,7 @@ exercises: 45
 :::::::::::::::::::::::::::::::::::::: questions 
 
 What is a Product Vision and how does it guide product development?
-How do we create Product Backlog as a User Story Map?
+How do we create the Product Backlog as a User Story Map?
 How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
@@ -17,15 +17,15 @@ How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 **Main Goal:**
 
-- To get hands-on experience in planning and starting an Agile product development, from understanding the Product Vision to creating and prioritising a collaborative Product Backlog.
+- To get hands-on experience in planning and starting the Agile product development: from understanding the Product Vision to creating and prioritising a collaborative Product Backlog.
 
 **Learning Objectives:**
 
-- Understanding a Product Vision, including purpose, value, and end users.
+- Understanding a Product Vision, including the product's purpose, value, and end users.
 
-- Identify and prioritise user personas to focus on delivering the highest value first.
+- Identify and prioritise user personas, in order to prioritise high value.
 
-- Learn how to create Product Backlog as a User Story Map by breaking down user activities into Epics and User Stories.
+- Learn how to create the Product Backlog as a User Story Map by breaking down user activities into Epics and User Stories.
 
 - Know how to write actionable User Stories with acceptance criteria using Gherkin syntax.
 
@@ -132,7 +132,7 @@ The backbone forms the foundation with two key elements:
 
 Release Slices represent complete, usable features and make releases manageable:
 
-- First slice contains MVP features.  
+- The first slice contains MVP features.  
 - Later slices include additional features.  
 - Each slice delivers user value.  
 
@@ -151,8 +151,8 @@ The horizontal layout ('width') maps the user flow:
 The vertical layout represents the depth of each epic:
 
 - User Stories: Detailed work required to complete an epic, stacked vertically beneath the corresponding epic in priority order, with higher-priority items near the top and lower-priority items below.
-- Swimlanes: Horizontal bands that slice the story map vertically, representing planned product releases or iterations (you can see an example in the [USM Structure Diagram](../episodes/fig/USM-Structure.png)). We will cover them in detail in the [2.1.1.5. Prioritisation of User Stories & Release Planning
-](../episodes/requirements.md#2115-prioritisation-of-user-stories--release-planning) section later in this chapter.
+- Swimlanes: Horizontal bands that slice the story map vertically, representing planned product releases or iterations (you can see an example in the [USM Structure Diagram](../episodes/fig/USM-Structure.png)). We will cover them in detail in the [2.2.1.1.5. Prioritisation of User Stories & Release Planning
+](../episodes/requirements.md#22115-prioritisation-of-user-stories--release-planning) section later in this chapter.
 
   
 ::::::::::::::::::::::::::::::::::::: callout
@@ -177,15 +177,15 @@ We’re going to explore each part of the User Story Map and see how it helps us
 
 User personas are fictional representations of your actual users. They help teams deeply understand who they are building for.
 
-**Example:** Consider a 'Rental Booking' product, e.g., Booking.com/Airbnb:
+**Example:** Consider a 'Rental Booking' product, e.g. Booking.com/Airbnb:
 
 The possible personas for Rental Booking product are listed below:
 
-- Traveler/Guest  
+- Traveller/Guest  
 - Host  
 - Admin 
 
-> The most important persona for The Rental Booking is usually the guest (the traveler) — because they are the primary driver of usage and revenue. Without guests booking, hosts and the platform itself don’t function.
+> The most important persona for The Rental Booking is usually the guest (the traveller) — because they are the primary driver of usage and revenue. Without guests, there will be no bookings and the platform won’t function.
 
 Now that you have identified the different users of the product [(in Challenge 1)](../episodes/requirements.md#challenge-1-understanding-the-product-15-minutes), it’s time to make some tough decisions. In the real world, teams rarely have unlimited time, budget, or resources to satisfy everyone at once. Agile encourages us to focus on delivering the highest value first — which means deciding _whose needs matter most at the start._
 

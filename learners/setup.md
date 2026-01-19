@@ -68,7 +68,7 @@ Minecraft Education is _not currently supported on Linux operating systems_.
 
 ## 2. Prerequisites for Course Facilitators
 
-- See Facilitator responsibilities in learner's profile [here](..profiles/profiles.html#facilitator).
+- See Facilitator responsibilities in learner's profile [here](../profiles/learner-profiles.md#facilitator).
 - You need to switch the course from "Learner View" to "Instructor View", you can find the option on the top right corner. In "Instructor View", you will find additional guidance notes for facilitators in each chapter, including step-by-step guidance and extra details to support you.
 
 ## 3. Course Organisers Guide
