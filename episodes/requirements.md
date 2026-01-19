@@ -23,7 +23,7 @@ How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 - Understanding a Product Vision, including the product's purpose, value, and end users.
 
-- Identify and prioritise user personas, in order to prioritise the delivery of a high-value product.
+- Identify and prioritise user personas, in order to prioritise the delivery of the highest value MVP.
 
 - Learn how to create the Product Backlog as a User Story Map by breaking down user activities into Epics and User Stories.
 
