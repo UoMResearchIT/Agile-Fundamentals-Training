@@ -30,7 +30,7 @@ Prepare thoroughly in advance and explain in your own language or use the diagra
 
 
 ## 6.1. Introduction
-In this episode, you will learn how to prepare for and conduct [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective) meeting, in order to improve the process for future Sprints.
+In this episode, you will learn how to prepare for and conduct a [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective), in order to improve the process for future Sprints.
 
 
 ## 6.2. Sprint Retrospective Meeting
