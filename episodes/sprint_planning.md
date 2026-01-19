@@ -150,6 +150,7 @@ The DoD starts with organisational standards that all teams must follow as a min
 
 - The DoD is a set of high-level criteria for determining if a product increment is complete. It applies to all product increments and defines the overall quality of a product. 
 - In contrast, acceptance criteria are low-level conditions that apply only to specific user stories or features. AC defines whether a user story is acceptable to a customer.
+- Acceptance criteria are assigned to each [Product Backlog Item (PBI)](../learners/reference.md#product-backlog-item-pbi).
 - **An example of DoD could be:** “All documentation is written and updated.”
 - **An example of AC could be:** “The link to the user documentation is accessible from the navigation menu.”  
 
