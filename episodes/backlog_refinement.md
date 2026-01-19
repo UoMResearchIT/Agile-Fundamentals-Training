@@ -116,7 +116,7 @@ In your teams:
 3. Prioritise New Stories
 
    - Apply MoSCoW labels to all new stories, organise them from high priority (Must-have) to low priority (Won’t-have), and decide which stories belong in the MVP.
-   - For any stories added to the MVP, refine them by writing clear descriptions and acceptance criteria using the Gherkin syntax (Given / When / Then) to prepare them for Sprint Planning.
+   - For any stories added to the MVP, refine them by writing clear descriptions and acceptance criteria using the Gherkin syntax (Given / When / Then) (recap [here](../episodes/requirements.md#break-down-epics-into-user-stories)) to prepare them for Sprint Planning.
   
 **Further Instructions**
 
