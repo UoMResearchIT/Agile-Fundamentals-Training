@@ -30,7 +30,6 @@ This document sets out the different [roles](../learners/reference.md#roles) wit
   - Ensure the Scrum process is followed accurately and consistently.
   - Facilitate key “ceremonies” such as [sprint planning](../learners/reference.md#sprint-planning) and the [sprint retrospective](../learners/reference.md#sprint-retrospective).
   - Ensure tooling is being used properly and thoroughly by all [scrum team](../learners/reference.md#scrum-team) members.
-  - Learn the Agile Methods Handbook content and guide developers in practising its content.
   - Evaluate the course and feedback any issues to the appropriate GitHub trackers (repo templates or the agile course repo).
 
 ## Developer
@@ -39,7 +38,6 @@ This document sets out the different [roles](../learners/reference.md#roles) wit
   - Contribute actively to discussions and assist with the completion of the tasks in the course material.
   - Participate in all “ceremonies” as part of the scrum team.
   - Use tooling as explained, during the course.
-  - Learn the Agile Methods Handbook content and practise its content.
   - Evaluate the course and feedback any issues to the appropriate GitHub trackers (repo templates or the agile course repo).
  
 ## Product Owner
