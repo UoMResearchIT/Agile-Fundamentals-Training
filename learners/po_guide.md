@@ -1,6 +1,6 @@
 # 🏙️ Neighborhood Smart City LEGO/Minecraft Simulation – Product Vision & Product Owner's (P.O.) Guide
 
-> [!NOTE]   
+> **NOTE**  
 > This guide is not a checklist and not a script.
 > It is **for the P.O. only** and **should NOT be shared directly with participants**.
 
@@ -30,16 +30,22 @@ You do **not** need to implement everything described here.
 
 ### Vision Statement
 
-> We want to build a structured neighborhood-scale smart city where teams can experiment safely with urban planning. Shiza (City Planner) can organize zones efficiently, Rachel (Business Owner) can strategically place shops, and Fateh (Citizen) enjoys convenient homes, schools, parks, and markets.
+> UrbanSim Corp wants to build a structured, neighborhood-scale smart city where teams can safely experiment with urban planning.
+Shiza (City Planner) can organize zones efficiently; Rachel (Business Owner) can strategically place shops; Fateh (Citizen) enjoys convenient homes, schools, parks, hospitals, banks, and markets.
 
 ### Problem Statement
 
-Neighborhoods face:
+Neighborhoods often face:
 
-* Traffic congestion at intersections  
-* Uneven distribution of homes and civic buildings  
-* Poor placement of schools, hospitals, and parks  
-* Inefficient road layouts  
+- Uneven distribution of homes and civic buildings  
+- Poor placement of schools, hospitals, parks, and banks  
+- Inefficient road layouts  
+
+**Simulation allows teams to:**  
+- Experiment with road design and connectivity  
+- Place residential, commercial, and civic zones  
+- Learn urban planning and resource allocation through hands-on LEGO building
+
 
 ---
 
@@ -53,6 +59,7 @@ Responsible for:
 - Designing roads
 - Ensuring connectivity
 - Linking the neighborhood to the main city
+- Planning civic amenities such as schools, parks, hospitals, and banks
 
 ### Rachel – Business Owner (Secondary)
 Responsible for:
@@ -64,7 +71,7 @@ Responsible for:
 Responsible for:
 - Living in residential zones
 - Ensuring housing fairness
-- Accessing shared civic buildings
+- Accessing shared civic buildings, parks, hospitals, banks, and markets
 
 ---
 
@@ -96,6 +103,13 @@ Responsible for:
 - Shops may not be placed inside residential-only zones
 - All shops must directly touch a road
 
+### Civic Amenities Rules (New)
+- **Parks, Hospitals, and Banks** must be placed to ensure accessibility for all residential zones
+- Each residential zone must have access to **at least one of each amenity**
+- Shiza is responsible for placement; Fateh uses and interacts with amenities
+- Amenities must be visually distinguishable (LEGO baseplates, markers, or special builds)
+
+
 ---
 
 ## 4. User Story Map
@@ -121,6 +135,17 @@ Responsible for:
 | 1.2.1 | Build Wide Main Roads | As Shiza, I want main roads to be wide so they act as primary connectors. | Main roads are visibly wider than internal roads. |
 | 1.2.2 | Build Internal Roads | As Shiza, I want each zone to have internal roads for access. | Roads exist within zones and connect to main roads. |
 | 1.2.3 | Avoid Dead-End Zones | As Shiza, I want zones to avoid dead ends. | Zones have through-roads or multiple exits. |
+
+### Activity: Place Civic Amenities 
+
+#### Epic: Plan and Place Schools, Parks, Hospitals, Banks
+
+| ID | Title | User Story | Acceptance Criteria |
+|----|------|-----------|-------------------|
+| 1.3.1 | Place Schools Between Zones | As Shiza, I want schools placed between two zones so they serve residents efficiently. | Each school serves exactly two residential zones. |
+| 1.3.2 | Place Parks | As Shiza, I want parks accessible to all residential zones. | Each residential zone has at least one park nearby. |
+| 1.3.3 | Place Hospitals | As Shiza, I want hospitals reachable from all zones. | Every residential zone has access to at least one hospital. |
+| 1.3.4 | Place Banks | As Shiza, I want banks available to all residents. | Every residential zone has access to at least one bank. |
 
 
 ## 4.2 Rachel – Business Owner
@@ -164,9 +189,13 @@ Responsible for:
 
 | ID | Title | User Story | Acceptance Criteria |
 |----|------|-----------|-------------------|
-| 3.2.1 | Place Schools Between Zones | As Fateh, I want schools placed between zones. | Schools sit at zone boundaries. |
+| 3.2.1 | Access Schools | As Fateh, I want schools placed between zones. | Schools sit at zone boundaries. |
 | 3.2.2 | Limit School Coverage | As Fateh, I want no school to serve more than two zones. | Each school connects to only two zones. |
-| 3.2.3 | Ensure Universal Access | As Fateh, I want every zone to have school access. | No residential zone lacks a school. |
+| 3.2.3 | Ensure School Access | As Fateh, I want every zone to have school access. | No residential zone lacks a school. |
+| 3.2.4 | Access Parks | As Fateh, I want parks nearby. | Every residential zone has access to at least one park. |
+| 3.2.5 | Access Hospitals | As Fateh, I want hospitals accessible. | Every residential zone has access to at least one hospital. |
+| 3.2.6 | Access Banks | As Fateh, I want banks accessible. | Every residential zone has access to at least one bank. |
+
 
 ---
 
@@ -174,24 +203,25 @@ Responsible for:
 
 ### MVP – Core Neighborhood Layout
 
-**Release Goal** (I.N.V.E.S.T): Create a fully connected neighborhood with clear zoning and basic services that meets all fundamental structural rules.
+**Release Goal** (SMART) Build a fully connected neighborhood with clearly defined zones, residential housing, main roads, schools, and parks so participants can start exploring basic urban planning concepts in the first sprint.
 
-- Shiza: 1.1.1, 1.1.2, 1.1.3
-- Rachel: 2.1.1, 2.1.2
-- Fateh: 3.1.1, 3.1.3
+- Shiza: 1.1.1, 1.1.2, 1.1.3, 1.3.1, 1.3.2 
+- Rachel: 2.1.1, 2.1.2 
+- Fateh: 3.1.1, 3.1.3, 3.2.1, 3.2.4 
 
 ### Release 2 – Standards & Consistency
 
-**Release Goal** (I.N.V.E.S.T): Introduce planning discipline by enforcing consistency, ratios, and boundaries.
+**Release Goal** Standardize road layouts and zoning rules while adding hospitals and banks so every residential zone has fair access to essential civic amenities by the end of the second sprint.
 
-- Shiza: 1.2.1, 1.2.2, 1.2.3
+- Shiza: 1.2.1, 1.2.2, 1.2.3, 1.3.3, 1.3.4
 - Rachel: 2.1.3, 2.2.2
-- Fateh: 3.1.2, 3.2.1
+- Fateh: 3.1.2, 3.2.2, 3.2.5, 3.2.6
 
 ### Release 3 – Balanced Expansion
 
-**Release Goal** (I.N.V.E.S.T): Expand the neighborhood while maintaining all existing rules.
+**Release Goal** Expand the neighborhood with additional zones and commercial areas while maintaining all existing rules for connectivity, housing consistency, and civic accessibility in the final sprint.
 
-- Shiza: Zone expansion using same rules
-- Rachel: 2.2.1, 2.2.3
-- Fateh: 3.2.2, 3.2.3
+- Shiza: Zone expansion using same rules  
+- Rachel: 2.2.1, 2.2.3  
+- Fateh: 3.2.3  
+
