@@ -103,11 +103,12 @@ Responsible for:
 - Shops may not be placed inside residential-only zones
 - All shops must directly touch a road
 
-### Civic Amenities Rules (New)
+### Civic Amenities Rules
 - **Parks, Hospitals, and Banks** must be placed to ensure accessibility for all residential zones
 - Each residential zone must have access to **at least one of each amenity**
 - Shiza is responsible for placement; Fateh uses and interacts with amenities
 - Amenities must be visually distinguishable (LEGO baseplates, markers, or special builds)
+- All amenities of the same type must follow a uniform design and occupy an equal footprint, ensuring fairness, visual consistency, and easy recognition across the neighborhood. For example: all parks use the same baseplate size and layout, all hospitals follow the same building model, and all banks use an identical structure. No amenity of the same type may be larger, more detailed, or visually dominant than another
 
 
 ---
