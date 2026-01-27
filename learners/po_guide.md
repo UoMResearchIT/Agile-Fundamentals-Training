@@ -230,25 +230,28 @@ Responsible for:
 
 ### MVP – Core Neighborhood Layout
 
-**Release Goal** (SMART) Build a fully connected neighborhood with clearly defined zones, residential housing, main roads, schools, and parks so participants can start exploring basic urban planning concepts in the first sprint.
+**Release Goal** (SMART)
+Build a fully connected neighborhood with clearly defined zones, main and internal roads, residential housing, schools, parks, and initial shops along main roads so participants can start exploring basic urban planning and business placement in the first sprint.
 
-- Shiza: 1.1.1, 1.1.2, 1.1.3, 1.3.1, 1.3.2 
-- Rachel: 2.1.1, 2.1.2 
-- Fateh: 3.1.1, 3.1.3, 3.2.1, 3.2.4 
+* **Shiza:** 1.1.1, 1.1.2, 1.1.3, 1.2.1, 1.2.2, 1.3.1, 1.3.2, 1.3.3, 1.3.4
+* **Rachel:** 2.1.1
+* **Fateh:** 3.1.1, 3.1.2, 3.2.1, 3.2.4, 3.2.5, 3.2.6
 
 ### Release 2 – Standards & Consistency
 
-**Release Goal** Standardize road layouts and zoning rules while adding hospitals and banks so every residential zone has fair access to essential civic amenities by the end of the second sprint.
+**Release Goal** (SMART)
+Standardize road layouts and zoning rules, optimize school coverage, and organize commercial areas into clusters so every residential zone has fair access to essential civic amenities and shops are visually grouped and separated from homes by the end of the second sprint.
 
-- Shiza: 1.2.1, 1.2.2, 1.2.3, 1.3.3, 1.3.4
-- Rachel: 2.1.3, 2.2.2
-- Fateh: 3.1.2, 3.2.2, 3.2.5, 3.2.6
+* **Shiza:** 1.2.3
+* **Rachel:** 2.1.2, 2.1.3
+* **Fateh:** 3.1.3, 3.2.2
+
 
 ### Release 3 – Balanced Expansion
 
-**Release Goal** Expand the neighborhood with additional zones and commercial areas while maintaining all existing rules for connectivity, housing consistency, and civic accessibility in the final sprint.
+**Release Goal** (SMART)
+Finalize the commercial areas by enforcing consistent shop design, road accessibility, and clear commercial boundaries, while maintaining connectivity, housing consistency, and civic accessibility in the final sprint.
 
-- Shiza: Zone expansion using same rules  
-- Rachel: 2.2.1, 2.2.3  
-- Fateh: 3.2.3  
-
+* **Shiza:** Any further zone adjustments following same planning rules
+* **Rachel:** 2.2.1, 2.2.2, 2.2.3
+* **Fateh:** (no additional stories; focus is on maintenance of previous civic access)
