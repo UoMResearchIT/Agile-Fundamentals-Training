@@ -7,9 +7,9 @@ exercises: 45
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
-What is a Product Vision and how does it guide product development?
-How do we create the Product Backlog as a User Story Map?
-How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
+- What is a Product Vision and how does it guide product development?
+- How do we create the Product Backlog as a User Story Map?
+- How do we prioritise User Stories and plan the Minimum Viable Product (MVP)?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
