@@ -58,17 +58,16 @@ Minecraft Education is _not currently supported on Linux operating systems_.
 ### 2. Create an account on Miro
 
 1. Create your account on [Miro](https://miro.com/login/) if you don't have one, so that you can be assigned tasks on the boards, and your participation in the course can be tracked.  If you don't create an account then you will still be able to access the board but anything you do on the board will be difficult to keep track of.
+    
+2. Join the [Agile Training UoM team on Miro](https://miro.com/welcomeonboard/RERiaEQ4czdwdDFVL0VTeWxQdUltNXRsMVBCaEdlQWpWZ1lQT28yWERyck9wd2pLaC9XVTJ6VStoMCtoZzJ3WHNVOHRVQ0FkdmxIWVZGUzE5Y3dPd0FHdThMaXB3QkVaK2NiZUVRWDdWdzNkTE5pNXZKYkxHN2x5WlJ5aTNSaHZzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=18847921485) 
  
-2. Click through to the [Agile methods for dRTPs test](https://miro.com/app/board/uXjVGUAP40E=/) board and read up on the instructions for use.
-   
-3. Join the [Agile Training team on Miro](https://miro.com/welcomeonboard/RERiaEQ4czdwdDFVL0VTeWxQdUltNXRsMVBCaEdlQWpWZ1lQT28yWERyck9wd2pLaC9XVTJ6VStoMCtoZzJ3WHNVOHRVQ0FkdmxIWVZGUzE5Y3dPd0FHdThMaXB3QkVaK2NiZUVRWDdWdzNkTE5pNXZKYkxHN2x5WlJ5aTNSaHZzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=18847921485)
- 
+3. Once your access request has been sent and accepted, you can then click through to the [Agile methods for dRTPs test](https://miro.com/app/board/uXjVGUAP40E=/) board and read up on the instructions for use.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
 ## 2. Prerequisites for Course Facilitators
 
-- See Facilitator responsibilities in learner's profile [here](../profiles/learner-profiles.md#facilitator).
+- See Facilitator responsibilities in learner's profile [here](../profiles/profiles.html#facilitator).
 - You need to switch the course from "Learner View" to "Instructor View", you can find the option on the top right corner. In "Instructor View", you will find additional guidance notes for facilitators in each chapter, including step-by-step guidance and extra details to support you.
 
 ## 3. Course Organisers Guide

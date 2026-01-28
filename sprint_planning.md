@@ -305,6 +305,7 @@ Follow the steps of the Planning Poker game outlined above (1–4).
 
 **Further Instructions:**
 
+- Online participants: Use the Planning Poker tool on the [Miro board](https://miro.com/app/board/uXjVGUAP40E=/) to do this (instructions for how to play are on the board itself).
 - If a consensus cannot be reached after a few rounds, set the story aside and create a secondary task to clarify it later.
 - **Scrum Masters:** Ensure all team members participate, explain their reasoning, identify any risks that could make the story complex, and work toward a collaborative decision after listening to everyone.
 

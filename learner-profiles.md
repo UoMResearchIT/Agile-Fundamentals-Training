@@ -12,7 +12,7 @@ This document sets out the different [roles](../learners/reference.md#roles) wit
 
 ### Acting as Product Owner (P.O.)
 - If no course participant is designated as the [Product Owner](../learners/reference.md#product-owner), the facilitators will assume the P.O. role during the workshop.
-- You can find detailed Product Owner responsibilities [here](../profiles/learner-profiles.md#product-owner).
+- You can find detailed Product Owner responsibilities [here](../profiles/profiles.html#product-owner).
 
 ### Fostering an Inclusive and Collaborative Learning Environment
 - Facilitators must create an environment where learners, both new and returning, feel encouraged to contribute and collaborate.
