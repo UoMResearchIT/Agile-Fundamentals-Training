@@ -31,7 +31,7 @@ You do **not** need to implement everything described here.
 ### Vision Statement
 
 > UrbanSim Corp wants to build a structured, neighborhood-scale smart city where teams can safely experiment with urban planning.
-Shiza (City Planner) can organize zones efficiently; Rachel (Business Owner) can strategically place shops; Fateh (Citizen) enjoys convenient homes, schools, parks, hospitals, banks, and markets.
+Shiza (City Planner) can organize zones efficiently; Rachel (Local Business Owner) can strategically place shops; Fateh (Citizen) enjoys convenient homes, schools, parks, hospitals, banks, and markets.
 
 ### Problem Statement
 
@@ -61,7 +61,7 @@ Responsible for:
 - Linking the neighborhood to the main city
 - Planning civic amenities such as schools, parks, hospitals, and banks
 
-### Rachel – Business Owner (Secondary)
+### Rachel – Local Business Owner (Secondary)
 Responsible for:
 - Placing shops
 - Maintaining commercial order
@@ -176,7 +176,7 @@ Responsible for:
 
 ---
 
-## 4.2 Rachel – Business Owner
+## 4.2 Rachel – Local Business Owner
 
 ### Activity: Place Commercial Buildings
 
