@@ -26,12 +26,17 @@ You do **not** need to implement everything described here.
 
 
 
-## 1. Product Vision (Neighborhood Smart City)
+## 1. Product Vision (A City Neighborhood Prototype)
 
 ### Vision Statement
 
-> UrbanSim Corp wants to build a structured, neighborhood-scale smart city where teams can safely experiment with urban planning.
-Shiza (City Planner) can organize zones efficiently; Rachel (Local Business Owner) can strategically place shops; Fateh (Citizen) enjoys convenient homes, schools, parks, hospitals, banks, and markets.
+> UrbanSim PLC wants your team to build a structured, Lego/Minecraft city neighborhood, where they (as Stakeholders) can view prototypes.
+>
+>Shiza (City Planner) can organize zones efficiently;
+<br>
+>Rachel (Local Business Owner) can strategically place shops; 
+<br>
+>Fateh (Citizen) enjoys convenient homes, schools, parks, hospitals, banks, and markets.
 
 ### Problem Statement
 
