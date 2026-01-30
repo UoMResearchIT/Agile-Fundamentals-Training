@@ -31,12 +31,9 @@ You do **not** need to implement everything described here.
 ### Vision Statement
 
 > UrbanSim PLC wants your team to build a structured, Lego/Minecraft city neighborhood, where they (as Stakeholders) can view prototypes.
->
->Shiza (City Planner) can organize zones efficiently;
-<br>
->Rachel (Local Business Owner) can strategically place shops; 
-<br>
->Fateh (Citizen) enjoys convenient homes, schools, parks, hospitals, banks, and markets.
+> - Shiza (City Planner) can organize zones efficiently;
+> - Rachel (Local Business Owner) can strategically place shops; 
+> - Fateh (Citizen) enjoys convenient homes, schools, parks, hospitals, banks, and markets.
 
 ### Problem Statement
 
