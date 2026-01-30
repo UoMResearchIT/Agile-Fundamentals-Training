@@ -18,7 +18,7 @@ As P.O., you are free to:
 You do **not** need to implement everything described here.
 
 - Use this guide as inspiration and a starting point.
-- If you want to be creative, experiment, or try a different approach — **do it**.
+- If you want to be creative, experiment, or try a different approach: **do it**.
 - If you are unsure what to do next, this guide provides safe examples you can follow.
 - Do not provide all the information to participants at once. Allow them to ask questions and discover the product gradually, so they learn how to explore and understand a product through inquiry, just like in the real world.
 
@@ -68,13 +68,14 @@ Responsible for:
 
 ### Rachel – Local Business Owner (Secondary)
 Responsible for:
+- Representing the businesses that will open shops or markets in the city
 - Placing shops
 - Maintaining commercial order
 - Expanding commercial areas consistently
 
 ### Fateh – Citizen (Secondary)
 Responsible for:
-- Living in residential zones
+- Representing the citizens who will eventually be living in residential zones in the neighbourhood
 - Ensuring housing fairness
 - Accessing shared civic buildings, parks, hospitals, banks, and markets
 
