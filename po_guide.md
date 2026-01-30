@@ -1,4 +1,4 @@
-# 🏙️ Neighborhood Smart City LEGO/Minecraft Simulation – Product Vision & Product Owner's (P.O.) Guide
+# 🏙️ City Neighbourhood Prototyping in Lego/Minecraft – Product Vision & Product Owner's (P.O.) Guide
 
 > **NOTE**  
 > This guide is not a checklist and not a script.
@@ -18,7 +18,7 @@ As P.O., you are free to:
 You do **not** need to implement everything described here.
 
 - Use this guide as inspiration and a starting point.
-- If you want to be creative, experiment, or try a different approach — **do it**.
+- If you want to be creative, experiment, or try a different approach: **do it**.
 - If you are unsure what to do next, this guide provides safe examples you can follow.
 - Do not provide all the information to participants at once. Allow them to ask questions and discover the product gradually, so they learn how to explore and understand a product through inquiry, just like in the real world.
 
@@ -26,12 +26,14 @@ You do **not** need to implement everything described here.
 
 
 
-## 1. Product Vision (Neighborhood Smart City)
+## 1. Product Vision (A City Neighborhood Prototype)
 
 ### Vision Statement
 
-> UrbanSim Corp wants to build a structured, neighborhood-scale smart city where teams can safely experiment with urban planning.
-Shiza (City Planner) can organize zones efficiently; Rachel (Business Owner) can strategically place shops; Fateh (Citizen) enjoys convenient homes, schools, parks, hospitals, banks, and markets.
+> UrbanSim PLC wants your team to build a structured, Lego/Minecraft city neighborhood, where they (as Stakeholders) can view prototypes.
+> - Shiza (City Planner) can organize zones efficiently;
+> - Rachel (Local Business Owner) can strategically place shops; 
+> - Fateh (Citizen) enjoys convenient homes, schools, parks, hospitals, banks, and markets.
 
 ### Problem Statement
 
@@ -41,7 +43,7 @@ Neighborhoods often face:
 - Poor placement of schools, hospitals, parks, and banks  
 - Inefficient road layouts  
 
-**Simulation allows teams to:**  
+**The Prototype allows teams to:**  
 - Experiment with road design and connectivity  
 - Place residential, commercial, and civic zones  
 - Learn urban planning and resource allocation through hands-on LEGO building
@@ -61,15 +63,16 @@ Responsible for:
 - Linking the neighborhood to the main city
 - Planning civic amenities such as schools, parks, hospitals, and banks
 
-### Rachel – Business Owner (Secondary)
+### Rachel – Local Business Owner (Secondary)
 Responsible for:
+- Representing the businesses that will open shops or markets in the city
 - Placing shops
 - Maintaining commercial order
 - Expanding commercial areas consistently
 
 ### Fateh – Citizen (Secondary)
 Responsible for:
-- Living in residential zones
+- Representing the citizens who will eventually be living in residential zones in the neighbourhood
 - Ensuring housing fairness
 - Accessing shared civic buildings, parks, hospitals, banks, and markets
 
@@ -176,7 +179,7 @@ Responsible for:
 
 ---
 
-## 4.2 Rachel – Business Owner
+## 4.2 Rachel – Local Business Owner
 
 ### Activity: Place Commercial Buildings
 
