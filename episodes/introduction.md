@@ -19,7 +19,7 @@ exercises: 0
 | ------------- | ----------------------------------------------------------|
 | **PART 1: Agile Basics** | 
 | 9:15-9:45     | Introduction to Agile |
-| **PART 2: Simulation** |
+| **PART 2: Practical Work** |
 | 9:45-9:50     | Setup/Adjustment Time |
 | 9:50-10:50    | [Product Discovery](../episodes/requirements.md) |
 | 10:50-11:05   | Coffee & Questions |
