@@ -1,4 +1,4 @@
-# 🏙️ Neighborhood Smart City LEGO/Minecraft Simulation – Product Vision & Product Owner's (P.O.) Guide
+# 🏙️ City Neighbourhood Prototyping in Lego/Minecraft – Product Vision & Product Owner's (P.O.) Guide
 
 > **NOTE**  
 > This guide is not a checklist and not a script.
@@ -46,7 +46,7 @@ Neighborhoods often face:
 - Poor placement of schools, hospitals, parks, and banks  
 - Inefficient road layouts  
 
-**Simulation allows teams to:**  
+**The Prototype allows teams to:**  
 - Experiment with road design and connectivity  
 - Place residential, commercial, and civic zones  
 - Learn urban planning and resource allocation through hands-on LEGO building
