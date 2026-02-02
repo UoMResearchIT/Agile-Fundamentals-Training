@@ -8,7 +8,7 @@
 
 ## Important Note for P.O.
 
-The course facitators will clarify that:
+The course facilitators will clarify that:
 
 - Lego/Minecraft is used as it is a good medium for making prototypes: It is easy to manipulate and update in short sprints.
 - The developers are LEGO/MINECRAFT DEVELOPERS, and NOT software developers.
