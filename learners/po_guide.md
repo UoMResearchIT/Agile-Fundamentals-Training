@@ -70,13 +70,12 @@ Responsible for:
 - Linking the neighbourhood to the main city
 - Planning civic amenities such as schools, parks, hospitals, and banks
 
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::callout
 
-## **Note:** In case people ask why the Planner is designated as the primary persona rather than the Citizen or local Business owner, here’s the justification:
 
-The Planner is the key role because they use the prototype and are responsible for ensuring compliance with the needs and regulations of residents and local business owners.
+> **Note for PO:** _In case people ask why the Planner is designated as the primary persona rather than the Citizen or local Business owner, below is the justification:_
 
-Since the main zones and skeleton (which the Planner requires) won’t exist, it would be unclear how citizen stakeholders could provide feedback, or how local business owner representatives could decide where to place their shops near roads, etc.
+> The Planner is the key role because they use the prototype and are responsible for ensuring compliance with the needs and regulations of residents and local business owners.
+> Since the main zones and skeleton (which the Planner requires) won’t exist, it would be unclear how citizen stakeholders could provide feedback, or how local business owner representatives could decide where to place their shops near roads, etc.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
