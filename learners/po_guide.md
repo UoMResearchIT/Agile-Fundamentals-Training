@@ -8,9 +8,10 @@
 
 ## Important Note for P.O.
 
-The facitators will clarify that:
+The course facitators will clarify that:
+
 - Lego/Minecraft is used as it is a good medium for making prototypes: It is easy to manipulate and update in short sprints.
-- The developers are expert LEGO/MINECRAFT DEVELOPERS, and NOT software developers.
+- The developers are LEGO/MINECRAFT DEVELOPERS, and NOT software developers.
 - The city prototype building is ONLY A GAME, there is no need to know about urban planning, or think about building regulations, or any other details that the Product Owner does not mention.
 - The participants should suspend any knowledge they do have of City / Urban planning or similar and remember that building/adjusting the prototype is just a game, to teach Agile and Scrum methods.
 
@@ -37,6 +38,7 @@ You do **not** need to implement everything described here.
 ### Vision Statement
 
 > UrbanSim PLC wants your team to build a structured, Lego/Minecraft city neighbourhood, where they (as Stakeholders) can view prototypes, so that:
+> 
 > - Shiza (City Planner) can visualise the neighbourhood zones;
 > - Rachel (Local Business Owner representative) can visualise the strategic placement of shops and other businesses; 
 > - Fateh (representing all citizens) can visualise a conviently designed residential neighbourhood and connected amenities.
@@ -73,6 +75,7 @@ Responsible for:
 
 
 > **Note for PO:** _In case people ask why the Planner is designated as the primary persona rather than the Citizen or local Business owner, here is the justification:_
+> 
 > - The Planner is the key role because they use the prototype and are responsible for ensuring compliance with the needs and regulations of residents and local business owners.
 > - Since the main zones and skeleton (which the Planner requires) won’t exist, it would be unclear how citizen stakeholders could provide feedback, or how local business owner representatives could decide where to place their shops near roads, etc.
 
