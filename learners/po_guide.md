@@ -14,7 +14,7 @@ The facitators will clarify that:
 - The city prototype building is ONLY A GAME, there is no need to know about urban planning, or think about building regulations, or any other details that the Product Owner does not mention.
 - The participants should suspend any knowledge they do have of City / Urban planning or similar and remember that building/adjusting the prototype is just a game, to teach Agile and Scrum methods.
 
-As P.O., you are free to:
+As the P.O. you are free to:
 
 * Bring new ideas
 * Introduce new features
@@ -25,7 +25,7 @@ You do **not** need to implement everything described here.
 
 - Use this guide as inspiration and a starting point.
 - If you want to be creative, experiment, or try a different approach: **do it**.
-- If you are unsure what to do next, this guide provides safe examples you can follow.
+- If you are unsure what to do next, this guide provides examples you can follow.
 - Do not provide all the information to participants at once. Allow them to ask questions and discover the product gradually, so they learn how to explore and understand a product through inquiry, just like in the real world.
 
 :::::::::::::::::::::::::::::::::::::
