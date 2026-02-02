@@ -171,7 +171,7 @@ The user story map is built on several key components that work together to crea
 -	User Stories 
 -	Release Slices
   
-We’re going to explore each part of the User Story Map and see how it helps us build a Product Backlog. To make things easier to follow, we’ll use a sample product — ‘The Rental Booking Product’ (similar to Booking.com or Airbnb) — just to show you how each step works. This is only for illustration. After each step, you’ll then practise by applying the same method to our real product, Smart City. By the end, you’ll have created your own initial Product Backlog as a User Story Map.
+We’re going to explore each part of the User Story Map and see how it helps us build a Product Backlog. To make things easier to follow, we’ll use a sample product — ‘The Rental Booking Product’ (similar to Booking.com or Airbnb) — just to show you how each step works. This is only for illustration. After each step, you’ll then practise by applying the same method to our real product. By the end, you’ll have created your own initial Product Backlog as a User Story Map.
 
 #### 2.2.1.1.1. User Personas
 
@@ -191,7 +191,7 @@ Now that you have identified the different users of the product [(in Challenge 1
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Ranking the User Types / Personas for Smart City Product (5 minutes)
+## Challenge 2: Ranking the User Types / Personas for the required product (5 minutes)
 
 As a team, **rank the identified users by importance**.
 
@@ -301,13 +301,13 @@ Connecting user stories to the higher-level activities and epics on your map pro
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 3: Create User Story Map for Smart City Product (15 minutes)
+## Challenge 3: Create User Story Map for the product (15 minutes)
 
 In your teams, have a go at the P.O. role
 
 **Step 1: Brainstorm User Activities**
 
-- Focus on the _top-priority user persona_ (from [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-mins)).  
+- Focus on the _top-priority user persona_ (from [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-the-required-product-5-minutes).  
 - Identify the _big things_ this user needs to do (Activities).  
 - Arrange Activities _left-to-right_ in chronological order , this creates the **“backbone”** of the story map.  
 
@@ -435,7 +435,7 @@ During this lesson, you focused on discovering user journeys, planning releases,
 
 In real-world projects, teams rarely have unlimited time, budget, or resources to satisfy every user at once. By concentrating on the top-priority persona, you learn how to make strategic decisions under constraints, ensuring limited effort delivers the most value and insight.
 
-In the upcoming lessons, you’ll extend value to the additional essential personas identified in [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-smart-city-product-5-minutes). This ensures the product evolves into a balanced, ecosystem-ready solution that supports all critical users.
+In the upcoming lessons, you’ll extend value to the additional essential personas identified in [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-the-required-product-5-minutes). This ensures the product evolves into a balanced, ecosystem-ready solution that supports all critical users.
 
 In short, release planning helps you make tough choices about what to deliver first, what to deliver next, and what can wait — ensuring the product grows in a sustainable and valuable way.
 
