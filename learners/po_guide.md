@@ -76,7 +76,6 @@ Responsible for:
 > - The Planner is the key role because they use the prototype and are responsible for ensuring compliance with the needs and regulations of residents and local business owners.
 > - Since the main zones and skeleton (which the Planner requires) won’t exist, it would be unclear how citizen stakeholders could provide feedback, or how local business owner representatives could decide where to place their shops near roads, etc.
 
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 ### Rachel – Local Business Owner (Secondary)
