@@ -50,6 +50,7 @@ Neighbourhoods often face:
 - Inefficient road layouts  
 
 **The Prototype allow the project team to:**  
+
 - Visualise the neighbourhood design and connectivity (in a medium (Lego/Minecraft) that is easy to update in short sprints).
 - Decide how they will eventually place residential, commercial, and civic zones when they build the real-life city. (Real-life building work takes place after this current project.)
 
@@ -62,6 +63,7 @@ Neighbourhoods often face:
 
 ### Shiza – City Planner (Primary)
 Responsible for:
+
 - Ensuring the required zones are well positioned
 - Designing roads
 - Ensuring connectivity
@@ -70,11 +72,13 @@ Responsible for:
 
 ### Rachel – Local Business Owner (Secondary)
 Responsible for:
+
 - Representing the businesses that will open shops or markets in the city
 - Ensuring shops / businesses are well placed.
 
 ### Fateh – Citizen (Secondary)
 Responsible for:
+
 - Representing the citizens who will eventually be living in residential zones in the neighbourhood
 - Ensuring housing fairness
 - Ensuring shared civic buildings, parks, hospitals, banks, and markets are accessible.
