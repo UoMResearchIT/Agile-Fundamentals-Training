@@ -37,11 +37,11 @@ You do **not** need to implement everything described here.
 
 ### Vision Statement
 
-> UrbanSim PLC wants your team to build a structured, Lego/Minecraft city neighbourhood, where they (as Stakeholders) can view prototypes, so that:
+> UrbanBuild PLC wants your team to build a structured, Lego/Minecraft city neighbourhood, where they (as Stakeholders) can view prototypes, so that:
 > 
-> - Shiza (City Planner) can visualise the neighbourhood zones;
-> - Rachel (Local Business Owner representative) can visualise the strategic placement of shops and other businesses; 
-> - Fateh (representing all citizens) can visualise a conviently designed residential neighbourhood and connected amenities.
+> - A **City Planner** can visualise the neighbourhood zones;
+> - A **Local Business Owner representative** can visualise the strategic placement of shops and other businesses; 
+> - A **Citizen** (representative of all citizens) can visualise a conveniently designed residential neighbourhood and connected amenities.
 
 ### Problem Statement
 
@@ -63,7 +63,7 @@ Neighbourhoods often face:
 
 ## 2. Personas
 
-### Shiza – City Planner (Primary)
+### City Planner (Primary)
 Responsible for:
 
 - Ensuring the required zones are well positioned
@@ -81,13 +81,13 @@ Responsible for:
 
 
 
-### Rachel – Local Business Owner (Secondary)
+### Local Business Owner (Secondary)
 Responsible for:
 
 - Representing the businesses that will open shops or markets in the city
 - Ensuring shops / businesses are well placed.
 
-### Fateh – Citizen (Secondary)
+### Citizen (Secondary)
 Responsible for:
 
 - Representing the citizens who will eventually be living in residential zones in the neighbourhood
@@ -127,7 +127,7 @@ Responsible for:
 ### Civic Amenities Rules
 - **Parks, Hospitals, and Banks** must be placed to ensure accessibility for all residential zones
 - Each residential zone must have access to **at least one of each amenity**
-- Shiza is responsible for placement; Fateh uses and interacts with amenities
+- The **City Planner** is responsible for placement; **the Citizen** uses and interacts with amenities
 - Amenities must be visually distinguishable (for example Lego/Minecraft baseplates, markers, or special builds)
 - All amenities of the same type must follow a uniform design and occupy an equal footprint, ensuring fairness, visual consistency, and easy recognition across the neighbourhood. For example: all parks use the same baseplate size and layout, all hospitals follow the same building model, and all banks use an identical structure. No amenity of the same type may be larger, more detailed, or visually dominant than another
 
@@ -137,7 +137,7 @@ Responsible for:
 ## 4. User Story Map 
 
 
-## 4.1 Shiza – City Planner
+## 4.1 – City Planner
 
 ### Activity: Design Neighbourhood Structure
 
@@ -147,14 +147,14 @@ Responsible for:
 
 | ID    | Title                          | User Story                                                                                    | Acceptance Criteria                                               |
 | ----- | ------------------------------ | --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| 1.1.1 | Create Clearly Defined Zones   | As Shiza, I want to divide the neighbourhood into clear zones so that the layout is organized. | Zones are visually separated using baseplates or boundary bricks. |
-| 1.1.2 | Ensure All Zones Are Connected | As Shiza, I want all zones to be connected by roads so no area is isolated.                   | Every zone has at least one road connection.                      |
+| 1.1.1 | Create Clearly Defined Zones   | As a City Planner, I want to divide the neighbourhood into clear zones so that the layout is organized. | Zones are visually separated using baseplates or boundary bricks. |
+| 1.1.2 | Ensure All Zones Are Connected | As a City Planner, I want all zones to be connected by roads so no area is isolated.                   | Every zone has at least one road connection.                      |
 
 #### Epic 2: Connect Neighbourhood to City
 
 | ID    | Title                     | User Story                                                       | Acceptance Criteria                               |
 | ----- | ------------------------- | ---------------------------------------------------------------- | ------------------------------------------------- |
-| 1.1.3 | Connect to Main City Road | As Shiza, I want the neighbourhood connected to a main city road. | At least one wide road connects to the city road. |
+| 1.1.3 | Connect to Main City Road | As a City Planner, I want the neighbourhood connected to a main city road. | At least one wide road connects to the city road. |
 
 ---
 
@@ -166,14 +166,14 @@ Responsible for:
 
 | ID    | Title                 | User Story                                                                | Acceptance Criteria                                 |
 | ----- | --------------------- | ------------------------------------------------------------------------- | --------------------------------------------------- |
-| 1.2.1 | Build Wide Main Roads | As Shiza, I want main roads to be wide so they act as primary connectors. | Main roads are visibly wider than internal roads.   |
-| 1.2.2 | Build Internal Roads  | As Shiza, I want each zone to have internal roads for access.             | Roads exist within zones and connect to main roads. |
+| 1.2.1 | Build Wide Main Roads | As a City Planner, I want main roads to be wide so they act as primary connectors. | Main roads are visibly wider than internal roads.   |
+| 1.2.2 | Build Internal Roads  | As a City Planner, I want each zone to have internal roads for access.             | Roads exist within zones and connect to main roads. |
 
 #### Epic 2: Road Efficiency
 
 | ID    | Title                | User Story                                 | Acceptance Criteria                         |
 | ----- | -------------------- | ------------------------------------------ | ------------------------------------------- |
-| 1.2.3 | Avoid Dead-End Zones | As Shiza, I want zones to avoid dead ends. | Zones have through-roads or multiple exits. |
+| 1.2.3 | Avoid Dead-End Zones | As a City Planner, I want zones to avoid dead ends. | Zones have through-roads or multiple exits. |
 
 ---
 
@@ -185,19 +185,19 @@ Responsible for:
 
 | ID    | Title                       | User Story                                                                             | Acceptance Criteria                                 |
 | ----- | --------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------- |
-| 1.3.1 | Place Schools Between Zones | As Shiza, I want schools placed between two zones so they serve residents efficiently. | Each school serves exactly two residential zones.   |
-| 1.3.2 | Place Parks                 | As Shiza, I want parks accessible to all residential zones.                            | Each residential zone has at least one park nearby. |
+| 1.3.1 | Place Schools Between Zones | As a City Planner, I want schools placed between two zones so they serve residents efficiently. | Each school serves exactly two residential zones.   |
+| 1.3.2 | Place Parks                 | As a City Planner, I want parks accessible to all residential zones.                            | Each residential zone has at least one park nearby. |
 
 #### Epic 2: Hospitals and Banks
 
 | ID    | Title           | User Story                                           | Acceptance Criteria                                         |
 | ----- | --------------- | ---------------------------------------------------- | ----------------------------------------------------------- |
-| 1.3.3 | Place Hospitals | As Shiza, I want hospitals reachable from all zones. | Every residential zone has access to at least one hospital. |
-| 1.3.4 | Place Banks     | As Shiza, I want banks available to all residents.   | Every residential zone has access to at least one bank.     |
+| 1.3.3 | Place Hospitals | As a City Planner, I want hospitals reachable from all zones. | Every residential zone has access to at least one hospital. |
+| 1.3.4 | Place Banks     | As a City Planner, I want banks available to all residents.   | Every residential zone has access to at least one bank.     |
 
 ---
 
-## 4.2 Rachel – Local Business Owner
+## 4.2 – Local Business Owner
 
 ### Activity: Place Commercial Buildings
 
@@ -207,21 +207,21 @@ Responsible for:
 
 | ID    | Title                     | User Story                                                          | Acceptance Criteria                             |
 | ----- | ------------------------- | ------------------------------------------------------------------- | ----------------------------------------------- |
-| 2.1.1 | Place Shops on Main Roads | As Rachel, I want shops along main roads so they are easy to find.  | Shops are adjacent to wide roads.               |
-| 2.1.2 | Cluster Shops Together    | As Rachel, I want shops grouped together to form a commercial area. | Shops are placed next to each other.            |
-| 2.1.3 | Separate Shops from Homes | As Rachel, I want shops kept out of residential zones.              | Shops are not placed in residential-only zones. |
+| 2.1.1 | Place Shops on Main Roads | As a Local Business Owner, I want shops along main roads so they are easy to find.  | Shops are adjacent to wide roads.               |
+| 2.1.2 | Cluster Shops Together    | As a Local Business Owner, I want shops grouped together to form a commercial area. | Shops are placed next to each other.            |
+| 2.1.3 | Separate Shops from Homes | As a Local Business Owner, I want shops kept out of residential zones.              | Shops are not placed in residential-only zones. |
 
 #### Epic 2: Expansion & Standards
 
 | ID    | Title                          | User Story                                          | Acceptance Criteria                        |
 | ----- | ------------------------------ | --------------------------------------------------- | ------------------------------------------ |
-| 2.2.1 | Add Shops Consistently         | As Rachel, I want new shops to match existing ones. | All shops follow the same design.          |
-| 2.2.2 | Keep Shops Road-Accessible     | As Rachel, I want every shop to touch a road.       | Each shop is directly connected to a road. |
-| 2.2.3 | Maintain Commercial Boundaries | As Rachel, I want clear commercial boundaries.      | Commercial zones are visually marked.      |
+| 2.2.1 | Add Shops Consistently         | As a Local Business Owner, I want new shops to match existing ones. | All shops follow the same design.          |
+| 2.2.2 | Keep Shops Road-Accessible     | As a Local Business Owner, I want every shop to touch a road.       | Each shop is directly connected to a road. |
+| 2.2.3 | Maintain Commercial Boundaries | As a Local Business Owner, I want clear commercial boundaries.      | Commercial zones are visually marked.      |
 
 ---
 
-## 4.3 Fateh – Citizen
+## 4.3 – Citizen
 
 ### Activity: Live in Organized Residential Areas
 
@@ -231,19 +231,19 @@ Responsible for:
 
 | ID    | Title                    | User Story                                           | Acceptance Criteria                      |
 | ----- | ------------------------ | ---------------------------------------------------- | ---------------------------------------- |
-| 3.1.1 | Live in Identical Houses | As Fateh, I want houses in my zone to be identical.  | All houses use the same Lego/Minecraft model.      |
-| 3.1.2 | Equal Housing Per Zone   | As Fateh, I want equal housing density across zones. | Each zone has the same number of houses. |
+| 3.1.1 | Live in Identical Houses | As a Citizen, I want houses in my zone to be identical.  | All houses use the same Lego/Minecraft model.      |
+| 3.1.2 | Equal Housing Per Zone   | As a Citizen, I want equal housing density across zones. | Each zone has the same number of houses. |
 
 #### Epic 2: Civic Access
 
 | ID    | Title                      | User Story                                               | Acceptance Criteria                                         |
 | ----- | -------------------------- | -------------------------------------------------------- | ----------------------------------------------------------- |
-| 3.1.3 | Share Schools Across Zones | As Fateh, I want schools shared between zones.           | One school serves exactly two zones.                        |
-| 3.2.1 | Access Schools             | As Fateh, I want schools placed between zones.           | Schools sit at zone boundaries.                             |
-| 3.2.2 | Limit School Coverage      | As Fateh, I want no school to serve more than two zones. | Each school connects to only two zones.                     |
-| 3.2.4 | Access Parks               | As Fateh, I want parks nearby.                           | Every residential zone has access to at least one park.     |
-| 3.2.5 | Access Hospitals           | As Fateh, I want hospitals accessible.                   | Every residential zone has access to at least one hospital. |
-| 3.2.6 | Access Banks               | As Fateh, I want banks accessible.                       | Every residential zone has access to at least one bank.     |
+| 3.1.3 | Share Schools Across Zones | As a Citizen, I want schools shared between zones.           | One school serves exactly two zones.                        |
+| 3.2.1 | Access Schools             | As a Citizen, I want schools placed between zones.           | Schools sit at zone boundaries.                             |
+| 3.2.2 | Limit School Coverage      | As a Citizen, I want no school to serve more than two zones. | Each school connects to only two zones.                     |
+| 3.2.4 | Access Parks               | As a Citizen, I want parks nearby.                           | Every residential zone has access to at least one park.     |
+| 3.2.5 | Access Hospitals           | As a Citizen, I want hospitals accessible.                   | Every residential zone has access to at least one hospital. |
+| 3.2.6 | Access Banks               | As a Citizen, I want banks accessible.                       | Every residential zone has access to at least one bank.     |
 
 ---
 
@@ -254,18 +254,18 @@ Responsible for:
 **Release Goal** (SMART)
 Build a fully connected neighbourhood with clearly defined zones, main and internal roads, residential housing, schools, parks, and initial shops along main roads so participants can start exploring basic urban planning and business placement in the first sprint.
 
-* **Shiza:** 1.1.1, 1.1.2, 1.1.3, 1.2.1, 1.2.2, 1.3.1, 1.3.2, 1.3.3, 1.3.4
-* **Rachel:** 2.1.1
-* **Fateh:** 3.1.1, 3.1.2, 3.2.1, 3.2.4, 3.2.5, 3.2.6
+* **City Planner:** 1.1.1, 1.1.2, 1.1.3, 1.2.1, 1.2.2, 1.3.1, 1.3.2, 1.3.3, 1.3.4
+* **Local Business Owner:** 2.1.1
+* **Citizen:** 3.1.1, 3.1.2, 3.2.1, 3.2.4, 3.2.5, 3.2.6
 
 ### Release 2 – Standards & Consistency
 
 **Release Goal** (SMART)
 Standardize road layouts and zoning rules, optimize school coverage, and organize commercial areas into clusters so every residential zone has fair access to essential civic amenities and shops are visually grouped and separated from homes by the end of the second sprint.
 
-* **Shiza:** 1.2.3
-* **Rachel:** 2.1.2, 2.1.3
-* **Fateh:** 3.1.3, 3.2.2
+* **City Planner:** 1.2.3
+* **Local Business Owner:** 2.1.2, 2.1.3
+* **Citizen:** 3.1.3, 3.2.2
 
 
 ### Release 3 – Balanced Expansion
@@ -273,6 +273,6 @@ Standardize road layouts and zoning rules, optimize school coverage, and organiz
 **Release Goal** (SMART)
 Finalize the commercial areas by enforcing consistent shop design, road accessibility, and clear commercial boundaries, while maintaining connectivity, housing consistency, and civic accessibility in the final sprint.
 
-* **Shiza:** Any further zone adjustments following same planning rules
-* **Rachel:** 2.2.1, 2.2.2, 2.2.3
-* **Fateh:** (no additional stories; focus is on maintenance of previous civic access)
+* **City Planner:** Any further zone adjustments following same planning rules
+* **Local Business Owner:** 2.2.1, 2.2.2, 2.2.3
+* **Citizen:** (no additional stories; focus is on maintenance of previous civic access)
