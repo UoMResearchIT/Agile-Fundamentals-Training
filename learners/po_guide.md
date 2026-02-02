@@ -41,7 +41,7 @@ You do **not** need to implement everything described here.
 > 
 > - A **City Planner** can visualise the neighbourhood zones;
 > - A **Local Business Owner representative** can visualise the strategic placement of shops and other businesses; 
-> - A **Citizen** can visualise a conviently designed residential neighbourhood and connected amenities.
+> - A **Citizen** (representative of all citizens) can visualise a conveniently designed residential neighbourhood and connected amenities.
 
 ### Problem Statement
 
