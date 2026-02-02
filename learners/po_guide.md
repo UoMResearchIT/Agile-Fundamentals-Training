@@ -49,19 +49,26 @@ Neighbourhoods often face:
 
 - Uneven distribution of homes and civic buildings  
 - Poor placement of schools, hospitals, parks, and banks  
-- Inefficient road layouts  
+- Inefficient road layouts
 
-**The Prototype allow the project team to:**  
+**The Prototype will allow the project team to:**  
 
 - Visualise the neighbourhood design and connectivity (in a medium (Lego/Minecraft) that is easy to update in short sprints).
 - Decide how they will eventually place residential, commercial, and civic zones when they build the real-life city. (Real-life building work takes place after this current project.)
 
+**The P.O. will represent the Stakeholders**
+
+- We will imagine, that the PO has a regular focus-group with the stakeholders and represents them all when attending any scrum meetings they are involved in.
+- This focus group includes 1 city planner, 1 citizen who represents all citizens and 1 local business owner, representing all business owners.
+- **Optionally**: these 3 stakeholders could attend the sprint review meetings (as they might in real-world sprint reviews), but the P.O. would need to role play them.
+
+
+## 2. Personas
 
 ---
 
 > **Note for PO:** Avoid explicitly stating which persona is primary or secondary. Allow participants to uncover this by asking questions. This helps them learn how to elicit requirements, think critically, and gain confidence in understanding stakeholder needs without relying on given answers.
 
-## 2. Personas
 
 ### City Planner (Primary)
 Responsible for:
