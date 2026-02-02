@@ -37,7 +37,7 @@ You do **not** need to implement everything described here.
 
 ### Vision Statement
 
-> UrbanSim PLC wants your team to build a structured, Lego/Minecraft city neighbourhood, where they (as Stakeholders) can view prototypes, so that:
+> UrbanBuild PLC wants your team to build a structured, Lego/Minecraft city neighbourhood, where they (as Stakeholders) can view prototypes, so that:
 > 
 > - A **City Planner** can visualise the neighbourhood zones;
 > - A **Local Business Owner representative** can visualise the strategic placement of shops and other businesses; 
