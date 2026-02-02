@@ -9,9 +9,9 @@
 ## Important Note for P.O.
 
 The facitators will clarify that:
-- Lego/Minecraft is used as it is medium that is easy to manipulate and update in short sprints.
+- Lego/Minecraft is used as it is a good medium for making prototypes: It is easy to manipulate and update in short sprints.
 - The developers are expert LEGO/MINECRAFT DEVELOPERS, and NOT software developers.
-- The city prototype building is ONLY A GAME, there is no need to know about urban planning, or think about building regulations, or any other details that the product owner does not mention.
+- The city prototype building is ONLY A GAME, there is no need to know about urban planning, or think about building regulations, or any other details that the Product Owner does not mention.
 - The participants should suspend any knowledge they do have of City / Urban planning or similar and remember that building/adjusting the prototype is just a game, to teach Agile and Scrum methods.
 
 As P.O., you are free to:
