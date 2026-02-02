@@ -8,7 +8,13 @@
 
 ## Important Note for P.O.
 
-As P.O., you are free to:
+The facitators will clarify that:
+- Lego/Minecraft is used as it is a good medium for making prototypes: It is easy to manipulate and update in short sprints.
+- The developers are expert LEGO/MINECRAFT DEVELOPERS, and NOT software developers.
+- The city prototype building is ONLY A GAME, there is no need to know about urban planning, or think about building regulations, or any other details that the Product Owner does not mention.
+- The participants should suspend any knowledge they do have of City / Urban planning or similar and remember that building/adjusting the prototype is just a game, to teach Agile and Scrum methods.
+
+As the P.O. you are free to:
 
 * Bring new ideas
 * Introduce new features
@@ -19,34 +25,34 @@ You do **not** need to implement everything described here.
 
 - Use this guide as inspiration and a starting point.
 - If you want to be creative, experiment, or try a different approach: **do it**.
-- If you are unsure what to do next, this guide provides safe examples you can follow.
+- If you are unsure what to do next, this guide provides examples you can follow.
 - Do not provide all the information to participants at once. Allow them to ask questions and discover the product gradually, so they learn how to explore and understand a product through inquiry, just like in the real world.
 
 :::::::::::::::::::::::::::::::::::::
 
 
 
-## 1. Product Vision (A City Neighborhood Prototype)
+## 1. Product Vision (A City Neighbourhood Prototype)
 
 ### Vision Statement
 
-> UrbanSim PLC wants your team to build a structured, Lego/Minecraft city neighborhood, where they (as Stakeholders) can view prototypes.
-> - Shiza (City Planner) can organize zones efficiently;
-> - Rachel (Local Business Owner) can strategically place shops; 
-> - Fateh (Citizen) enjoys convenient homes, schools, parks, hospitals, banks, and markets.
+> UrbanSim PLC wants your team to build a structured, Lego/Minecraft city neighbourhood, where they (as Stakeholders) can view prototypes, so that:
+> - Shiza (City Planner) can visualise the neighbourhood zones;
+> - Rachel (Local Business Owner representative) can visualise the strategic placement of shops and other businesses; 
+> - Fateh (representing all citizens) can visualise a conviently designed residential neighbourhood and connected amenities.
 
 ### Problem Statement
 
-Neighborhoods often face:
+Neighbourhoods often face:
 
 - Uneven distribution of homes and civic buildings  
 - Poor placement of schools, hospitals, parks, and banks  
 - Inefficient road layouts  
 
-**The Prototype allows teams to:**  
-- Experiment with road design and connectivity  
-- Place residential, commercial, and civic zones  
-- Learn urban planning and resource allocation through hands-on LEGO building
+**The Prototype allow the project team to:**  
+
+- Visualise the neighbourhood design and connectivity (in a medium (Lego/Minecraft) that is easy to update in short sprints).
+- Decide how they will eventually place residential, commercial, and civic zones when they build the real-life city. (Real-life building work takes place after this current project.)
 
 
 ---
@@ -57,24 +63,34 @@ Neighborhoods often face:
 
 ### Shiza – City Planner (Primary)
 Responsible for:
-- Creating zones
+
+- Ensuring the required zones are well positioned
 - Designing roads
 - Ensuring connectivity
-- Linking the neighborhood to the main city
+- Linking the neighbourhood to the main city
 - Planning civic amenities such as schools, parks, hospitals, and banks
+
+
+
+> **Note for PO:** _In case people ask why the Planner is designated as the primary persona rather than the Citizen or local Business owner, here is the justification:_
+> - The Planner is the key role because they use the prototype and are responsible for ensuring compliance with the needs and regulations of residents and local business owners.
+> - Since the main zones and skeleton (which the Planner requires) won’t exist, it would be unclear how citizen stakeholders could provide feedback, or how local business owner representatives could decide where to place their shops near roads, etc.
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
 
 ### Rachel – Local Business Owner (Secondary)
 Responsible for:
+
 - Representing the businesses that will open shops or markets in the city
-- Placing shops
-- Maintaining commercial order
-- Expanding commercial areas consistently
+- Ensuring shops / businesses are well placed.
 
 ### Fateh – Citizen (Secondary)
 Responsible for:
+
 - Representing the citizens who will eventually be living in residential zones in the neighbourhood
 - Ensuring housing fairness
-- Accessing shared civic buildings, parks, hospitals, banks, and markets
+- Ensuring shared civic buildings, parks, hospitals, banks, and markets are accessible.
 
 ---
 
@@ -88,7 +104,7 @@ Responsible for:
 ### Road Rules
 - Main roads must be **visibly wider** than internal roads
 - Each zone must connect to a road
-- The neighborhood must connect to **at least one main city road**
+- The neighbourhood must connect to **at least one main city road**
 - Dead-end zones are not allowed
 
 ### Housing Rules
@@ -110,8 +126,8 @@ Responsible for:
 - **Parks, Hospitals, and Banks** must be placed to ensure accessibility for all residential zones
 - Each residential zone must have access to **at least one of each amenity**
 - Shiza is responsible for placement; Fateh uses and interacts with amenities
-- Amenities must be visually distinguishable (LEGO baseplates, markers, or special builds)
-- All amenities of the same type must follow a uniform design and occupy an equal footprint, ensuring fairness, visual consistency, and easy recognition across the neighborhood. For example: all parks use the same baseplate size and layout, all hospitals follow the same building model, and all banks use an identical structure. No amenity of the same type may be larger, more detailed, or visually dominant than another
+- Amenities must be visually distinguishable (for example Lego/Minecraft baseplates, markers, or special builds)
+- All amenities of the same type must follow a uniform design and occupy an equal footprint, ensuring fairness, visual consistency, and easy recognition across the neighbourhood. For example: all parks use the same baseplate size and layout, all hospitals follow the same building model, and all banks use an identical structure. No amenity of the same type may be larger, more detailed, or visually dominant than another
 
 
 ---
@@ -121,22 +137,22 @@ Responsible for:
 
 ## 4.1 Shiza – City Planner
 
-### Activity: Design Neighborhood Structure
+### Activity: Design Neighbourhood Structure
 
-*Goal: Plan the overall layout of the neighborhood.*
+*Goal: Plan the overall layout of the neighbourhood.*
 
 #### Epic 1: Plan Zones
 
 | ID    | Title                          | User Story                                                                                    | Acceptance Criteria                                               |
 | ----- | ------------------------------ | --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| 1.1.1 | Create Clearly Defined Zones   | As Shiza, I want to divide the neighborhood into clear zones so that the layout is organized. | Zones are visually separated using baseplates or boundary bricks. |
+| 1.1.1 | Create Clearly Defined Zones   | As Shiza, I want to divide the neighbourhood into clear zones so that the layout is organized. | Zones are visually separated using baseplates or boundary bricks. |
 | 1.1.2 | Ensure All Zones Are Connected | As Shiza, I want all zones to be connected by roads so no area is isolated.                   | Every zone has at least one road connection.                      |
 
-#### Epic 2: Connect Neighborhood to City
+#### Epic 2: Connect Neighbourhood to City
 
 | ID    | Title                     | User Story                                                       | Acceptance Criteria                               |
 | ----- | ------------------------- | ---------------------------------------------------------------- | ------------------------------------------------- |
-| 1.1.3 | Connect to Main City Road | As Shiza, I want the neighborhood connected to a main city road. | At least one wide road connects to the city road. |
+| 1.1.3 | Connect to Main City Road | As Shiza, I want the neighbourhood connected to a main city road. | At least one wide road connects to the city road. |
 
 ---
 
@@ -213,7 +229,7 @@ Responsible for:
 
 | ID    | Title                    | User Story                                           | Acceptance Criteria                      |
 | ----- | ------------------------ | ---------------------------------------------------- | ---------------------------------------- |
-| 3.1.1 | Live in Identical Houses | As Fateh, I want houses in my zone to be identical.  | All houses use the same LEGO model.      |
+| 3.1.1 | Live in Identical Houses | As Fateh, I want houses in my zone to be identical.  | All houses use the same Lego/Minecraft model.      |
 | 3.1.2 | Equal Housing Per Zone   | As Fateh, I want equal housing density across zones. | Each zone has the same number of houses. |
 
 #### Epic 2: Civic Access
@@ -231,10 +247,10 @@ Responsible for:
 
 ## 5. Release Plan
 
-### MVP – Core Neighborhood Layout
+### MVP – Core Neighbourhood Layout
 
 **Release Goal** (SMART)
-Build a fully connected neighborhood with clearly defined zones, main and internal roads, residential housing, schools, parks, and initial shops along main roads so participants can start exploring basic urban planning and business placement in the first sprint.
+Build a fully connected neighbourhood with clearly defined zones, main and internal roads, residential housing, schools, parks, and initial shops along main roads so participants can start exploring basic urban planning and business placement in the first sprint.
 
 * **Shiza:** 1.1.1, 1.1.2, 1.1.3, 1.2.1, 1.2.2, 1.3.1, 1.3.2, 1.3.3, 1.3.4
 * **Rachel:** 2.1.1
