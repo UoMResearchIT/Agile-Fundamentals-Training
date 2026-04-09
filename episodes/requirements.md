@@ -163,19 +163,19 @@ Key Point: Width shows the sequence of the user journey on the User Story Map, w
 
 ### 2.2.1.1. Core Components of User Story Map Structure
 
-The user story map is built on several key components that work together to create a comprehensive view of your product. 
+A User Story Map is composed of several essential elements that, when combined, give a clear and complete picture of your product:
 
--	User Personas
--	User Activities
--	Epics
--	User Stories 
--	Release Slices
+- **User Personas**: Representations of the different types of users your product serves.
+- **User Activities**: The main actions users take to achieve their goals.
+- **Epics**: Large groups of related tasks or features that support user activities.
+- **User Stories**: Specific, actionable pieces of work that describe what the user needs.
+- **Release Slices**: Horizontal groupings of stories that plan incremental product releases.
   
 We’re going to explore each part of the User Story Map and see how it helps us build a Product Backlog. To make things easier to follow, we’ll use a sample product — ‘The Rental Booking Product’ (similar to Booking.com or Airbnb) — just to show you how each step works. This is only for illustration. After each step, you’ll then practise by applying the same method to our real product. By the end, you’ll have created your own initial Product Backlog as a User Story Map.
 
-#### 2.2.1.1.1. User Personas
+### Define User Personas
 
-User personas are fictional representations of your actual users. They help teams deeply understand who they are building for.
+We start our User Story Map by defining the User personas. _User Personas are fictional representations of your actual users. They help teams deeply understand who they are building for_ [[Atlassian](https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853)].
 
 **Example:** Consider a 'Rental Booking' product, e.g. Booking.com/Airbnb:
 
@@ -208,43 +208,43 @@ Decide:
 :::::::::::::::::::::::::::::::::::::
 
 
-#### 2.2.1.1.2. Define User Activities
+### Define User Activities
 
-As mentioned earlier, the backbone of the story map consists of the main things users do when interacting with the product. These high-level user activities form the structure. This is also called users’ Goals.
+The backbone of a User Story Map represents the key actions users take while interacting with product. These top-level actions, often referred to as user goals, provide the framework for organising the rest of the map.
 
 How to define effective user activities?
 
--	Focus on the user’s goals, not just features
--	Arrange activities horizontally in the order users would complete them
--	Group related activities together for better organisation
+- **Center on user goals:** Think about what the user is trying to achieve, not just the features you plan to build.
+- **Sequence logically:** Lay out activities in the order a user would naturally perform them.
+- **Organize related actions:** Group similar activities together to create a clear, structured view.
 
-User activities create the “why” behind your development efforts, while the lower-level details fill in the “what” and “how.”
+User activities explain the purpose behind your development "why", while the underlying tasks and user stories provide the specific steps and details needed to deliver it.
 
 **Example:** User activities for the the 'Rental Booking' product are demonstrated in the picture below:
 
 ![User Activities for Rental Booking product](./fig/USM-Activities.png){alt='User Activities for Rental Booking product.'} 
 
 
-#### 2.2.1.1.3. Identify Epics (Steps) from User Activities
+### Identify Epics (Steps) from User Activities
 
-Under each user activity, you’ll identify the specific features (epics) required to support that activity.
+Beneath every user activity, you define the larger features or work areas called epics that help achieve that activity.
 
--	Epics are large bodies of work that take multiple sprints to complete. 
-  
-By identifying epics, you can:
+-	Epics are large bodies of work, often spanning multiple sprints.
 
--	Understand the full scope of work required
--	Prioritise development based on user value
--	Allocate resources more effectively
+Defining epics allows you to:
+
+- See the full scope of work involved
+- Prioritize tasks based on the value they deliver to users
+- Plan and allocate resources more effectively
 
 **Example:** Epics for the 'Rental Booking' product — see the row labeled "Epics" in diagram below
 
 ![Epics for the Rental Booking product](./fig/USM-ActivitiesAndEpics.png){alt='Epics for the Rental Booking product.'} 
 
 
-#### 2.2.1.1.4. Break Down Epics into User Stories
+### Break Down Epics into User Stories
 
-User stories capture specific features or requirements from the user’s perspective. They describe the “who, what, and why” of each piece of functionality. Epics group related User Stories into higher-level feature areas. Breaking down an Epic into User Stories helps the team define smaller, actionable pieces of work that can be planned, developed, and delivered incrementally.
+User stories describe specific features or requirements from the perspective of the user. They explain who needs it, what they need, and why it matters. Epics group related User Stories into higher-level feature areas. Breaking down an Epic into User Stories helps the team define smaller, actionable pieces of work that can be planned, developed, and delivered incrementally.
 
 **Example:** Break down of Epics into User Stories for the 'Rental Booking' product
 
@@ -330,7 +330,7 @@ In your teams, have a go at the P.O. role
 :::::::::::::::::::::::::::::::::::::
 
 
-#### 2.2.1.1.5. Prioritisation of User Stories & Release Planning 
+### Prioritisation of User Stories & Release Planning 
 
 As so far we have created our User Story Map and identified our User Activities, Epics, and User Stories, in this section we will learn:
 
