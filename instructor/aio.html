@@ -564,7 +564,7 @@ any links that you are not going to use.
  -->
 </section></section><section id="aio-requirements"><p>Content from <a href="requirements.html">Getting a Scrum Project Started</a></p>
 <hr>
-<p>Last updated on 2026-02-02 |
+<p>Last updated on 2026-04-09 |
 
         <a href="https://github.com/UoMResearchIT/Agile-Fundamentals-Training/edit/main/episodes/requirements.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 60 minutes</p>
@@ -626,7 +626,7 @@ structure, and start an Agile product incrementally.</p></li>
   INSTRUCTOR NOTE: BEFORE YOU BEGIN
   </h3>
 </button>
-<div id="collapseInstructor1" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor1" aria-labelledby="headingInstructor1">
+<div id="collapseInstructor1" class="accordion-collapse collapse" aria-labelledby="headingInstructor1" data-bs-parent="#accordionInstructor1">
 <div class="accordion-body">
 <p><strong>This chapter is intentionally detailed to support your
 preparation.</strong></p>
@@ -770,49 +770,53 @@ detailed breakdowns of these actions.</p>
 </figure><p><strong>1. The Backbone</strong></p>
 <p>The backbone forms the foundation with two key elements:</p>
 <ul>
-<li>
-<strong>User Activities</strong>: Main user actions.<br>
-</li>
-<li>
-<strong>Steps (Epics)</strong>: Major feature groups supporting
-activities.</li>
+<li>User Activities</li>
+<li>Steps (Epics)</li>
 </ul>
 <p><strong>2. Release Slices</strong></p>
-<p>Release Slices represent complete, usable features and make releases
-manageable:</p>
+<p>Release slices help organize your work into complete, usable features
+that can be delivered incrementally:</p>
 <ul>
-<li>The first slice contains MVP features.<br>
-</li>
-<li>Later slices include additional features.<br>
-</li>
-<li>Each slice delivers user value.</li>
+<li>The first slice should include the minimum set of features (MVP)
+that solves the core user problem.</li>
+<li>Subsequent slices add additional features over time.</li>
+<li>Each slice should deliver clear value to the user.</li>
 </ul>
 <blockquote>
 <p>Your first slice (MVP) should focus on solving the <strong>user’s
 core problem</strong>.</p>
 </blockquote>
-<p><strong>3. Horizontal Organisation: Following the User’s
-Journey</strong></p>
-<p>The horizontal layout (‘width’) maps the user flow:</p>
+<p><strong>3. Horizontal Organisation: Mapping Width (the User’s
+Journey)</strong></p>
+<p>The horizontal axis of a User Story Map represents the sequence of
+steps users take as they interact with your product—think of it as the
+width of the journey.</p>
 <ul>
-<li>Activities: High-level goals in the user journey, arranged left to
-right to show the sequence of steps.</li>
-<li>Epics: Detailed steps within each activity, also arranged left to
-right beneath their corresponding activity to show the order of
-work.</li>
+<li>
+<strong>Activities:</strong> Represent the high-level goals in the
+user journey, arranged <em>left to right</em> in the order users
+complete them.</li>
+<li>
+<strong>Epics:</strong> Break down each activity into more detailed
+steps, also arranged <em>left to right</em> beneath their corresponding
+activity to reflect the order of work.</li>
 </ul>
 <p><strong>4. Vertical Organisation: Mapping Depth</strong></p>
-<p>The vertical layout represents the depth of each epic:</p>
+<p>The vertical layout represents the ‘depth’ of each epic (what it
+takes to make each step happen):</p>
 <ul>
-<li>User Stories: Detailed work required to complete an epic, stacked
-vertically beneath the corresponding epic in priority order, with
-higher-priority items near the top and lower-priority items below.</li>
-<li>Swimlanes: Horizontal bands that slice the story map vertically,
-representing planned product releases or iterations (you can see an
-example in the <a href="../fig/USM-Structure.png">USM Structure
-Diagram</a>). We will cover them in detail in the <a href="requirements.html#22115-prioritisation-of-user-stories--release-planning">2.2.1.1.5.
-Prioritisation of User Stories &amp; Release Planning</a> section later
-in this chapter.</li>
+<li>
+<strong>User Stories:</strong> Detailed work required to complete an
+epic, <em>stacked vertically beneath</em> the corresponding epic in
+priority order, with higher-priority items near the top and
+lower-priority items below.</li>
+<li>
+<strong>Swimlanes:</strong> Horizontal bands that slice the story
+map vertically, representing planned product releases or iterations (you
+can see an example in the <a href="../fig/USM-Structure.png">USM Structure
+Diagram</a>). We will cover them in detail in the <a href="requirements.html#prioritisation-of-user-stories--release-planning">Prioritisation
+of User Stories &amp; Release Planning</a> section later in this
+chapter.</li>
 </ul>
 <div id="callout1" class="callout">
 <div class="callout-square">
@@ -821,24 +825,34 @@ in this chapter.</li>
 <span class="callout-header">Callout</span>
 <div class="callout-inner">
 <div class="callout-content">
-<p>Key Point: Width shows the sequence of the user journey on the User
-Story Map, while Depth shows the detailed work required at each
-step.</p>
+<p><strong>Key Point:</strong> “Width” shows the sequence of the user
+journey on the User Story Map, while “Depth” shows the detailed work
+required at each step.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="section level3">
-<h3 id="core-components-of-user-story-map-structure">2.2.1.1. Core Components of User Story Map Structure<a class="anchor" aria-label="anchor" href="#core-components-of-user-story-map-structure"></a>
+<h3 id="core-components-of-user-story-map-structure">2.2.2. Core Components of User Story Map Structure<a class="anchor" aria-label="anchor" href="#core-components-of-user-story-map-structure"></a>
 </h3>
-<p>The user story map is built on several key components that work
-together to create a comprehensive view of your product.</p>
+<p>A User Story Map is composed of several essential elements that, when
+combined, give a clear and complete picture of your product:</p>
 <ul>
-<li>User Personas</li>
-<li>User Activities</li>
-<li>Epics</li>
-<li>User Stories</li>
-<li>Release Slices</li>
+<li>
+<strong>User Personas</strong>: Representations of the different
+types of users your product serves.</li>
+<li>
+<strong>User Activities</strong>: The main actions users take to
+achieve their goals.</li>
+<li>
+<strong>Epics</strong>: Large groups of related tasks or features
+that support user activities.</li>
+<li>
+<strong>User Stories</strong>: Specific, actionable pieces of work
+that describe what the user needs.</li>
+<li>
+<strong>Release Slices</strong>: Horizontal groupings of stories
+that plan incremental product releases.</li>
 </ul>
 <p>We’re going to explore each part of the User Story Map and see how it
 helps us build a Product Backlog. To make things easier to follow, we’ll
@@ -848,10 +862,11 @@ only for illustration. After each step, you’ll then practise by applying
 the same method to our real product. By the end, you’ll have created
 your own initial Product Backlog as a User Story Map.</p>
 <div class="section level4">
-<h4 id="user-personas">2.2.1.1.1. User Personas<a class="anchor" aria-label="anchor" href="#user-personas"></a>
+<h4 id="define-user-personas">1. Define User Personas<a class="anchor" aria-label="anchor" href="#define-user-personas"></a>
 </h4>
-<p>User personas are fictional representations of your actual users.
-They help teams deeply understand who they are building for.</p>
+<p>We start our User Story Map by defining the User personas. <em>User
+Personas are fictional representations of your actual users. They help
+teams deeply understand who they are building for</em> [<a href="https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853" class="external-link">Atlassian</a>].</p>
 <p><strong>Example:</strong> Consider a ‘Rental Booking’ product,
 e.g. Booking.com/Airbnb:</p>
 <p>The possible personas for Rental Booking product are listed
@@ -908,40 +923,46 @@ involved.</li>
 </div>
 </div>
 <div class="section level4">
-<h4 id="define-user-activities">2.2.1.1.2. Define User Activities<a class="anchor" aria-label="anchor" href="#define-user-activities"></a>
+<h4 id="define-user-activities">2. Define User Activities<a class="anchor" aria-label="anchor" href="#define-user-activities"></a>
 </h4>
-<p>As mentioned earlier, the backbone of the story map consists of the
-main things users do when interacting with the product. These high-level
-user activities form the structure. This is also called users’
-Goals.</p>
+<p>The backbone of a User Story Map represents the key actions users
+take while interacting with product. These top-level actions, often
+referred to as user goals, provide the framework for organising the rest
+of the map.</p>
 <p>How to define effective user activities?</p>
 <ul>
-<li>Focus on the user’s goals, not just features</li>
-<li>Arrange activities horizontally in the order users would complete
-them</li>
-<li>Group related activities together for better organisation</li>
+<li>
+<strong>Center on user goals:</strong> Think about what the user is
+trying to achieve, not just the features you plan to build.</li>
+<li>
+<strong>Sequence logically:</strong> Lay out activities in the order
+a user would naturally perform them.</li>
+<li>
+<strong>Organize related actions:</strong> Group similar activities
+together to create a clear, structured view.</li>
 </ul>
-<p>User activities create the “why” behind your development efforts,
-while the lower-level details fill in the “what” and “how.”</p>
+<p>User activities explain the purpose behind your development “why”,
+while the underlying tasks and user stories provide the specific steps
+and details needed to deliver it.</p>
 <p><strong>Example:</strong> User activities for the the ‘Rental
 Booking’ product are demonstrated in the picture below:</p>
 <figure><img src=".././fig/USM-Activities.png" alt="User Activities for Rental Booking product." class="figure mx-auto d-block"><div class="figcaption">User Activities for Rental Booking product</div>
 </figure>
 </div>
 <div class="section level4">
-<h4 id="identify-epics-steps-from-user-activities">2.2.1.1.3. Identify Epics (Steps) from User Activities<a class="anchor" aria-label="anchor" href="#identify-epics-steps-from-user-activities"></a>
+<h4 id="identify-epics-steps-from-user-activities">3. Identify Epics (Steps) from User Activities<a class="anchor" aria-label="anchor" href="#identify-epics-steps-from-user-activities"></a>
 </h4>
-<p>Under each user activity, you’ll identify the specific features
-(epics) required to support that activity.</p>
+<p>Beneath every user activity, you define the larger features or work
+areas called epics that help achieve that activity.</p>
 <ul>
-<li>Epics are large bodies of work that take multiple sprints to
-complete.</li>
+<li>Epics are large bodies of work, often spanning multiple
+sprints.</li>
 </ul>
-<p>By identifying epics, you can:</p>
+<p>Defining epics allows you to:</p>
 <ul>
-<li>Understand the full scope of work required</li>
-<li>Prioritise development based on user value</li>
-<li>Allocate resources more effectively</li>
+<li>See the full scope of work involved</li>
+<li>Prioritize tasks based on the value they deliver to users</li>
+<li>Plan and allocate resources more effectively</li>
 </ul>
 <p><strong>Example:</strong> Epics for the ‘Rental Booking’ product —
 see the row labeled “Epics” in diagram below</p>
@@ -949,11 +970,11 @@ see the row labeled “Epics” in diagram below</p>
 </figure>
 </div>
 <div class="section level4">
-<h4 id="break-down-epics-into-user-stories">2.2.1.1.4. Break Down Epics into User Stories<a class="anchor" aria-label="anchor" href="#break-down-epics-into-user-stories"></a>
+<h4 id="break-down-epics-into-user-stories">4. Break Down Epics into User Stories<a class="anchor" aria-label="anchor" href="#break-down-epics-into-user-stories"></a>
 </h4>
-<p>User stories capture specific features or requirements from the
-user’s perspective. They describe the “who, what, and why” of each piece
-of functionality. Epics group related User Stories into higher-level
+<p>User stories describe specific features or requirements from the
+perspective of the user. They explain who needs it, what they need, and
+why it matters. Epics group related User Stories into higher-level
 feature areas. Breaking down an Epic into User Stories helps the team
 define smaller, actionable pieces of work that can be planned,
 developed, and delivered incrementally.</p>
@@ -1080,10 +1101,10 @@ involved.</li>
 </div>
 </div>
 </div>
-<div class="section level4">
-<h4 id="prioritisation-of-user-stories-release-planning">2.2.1.1.5. Prioritisation of User Stories &amp; Release
-Planning<a class="anchor" aria-label="anchor" href="#prioritisation-of-user-stories-release-planning"></a>
-</h4>
+</div>
+<div class="section level3">
+<h3 id="prioritisation-of-user-stories-release-planning">2.2.3. Prioritisation of User Stories &amp; Release Planning<a class="anchor" aria-label="anchor" href="#prioritisation-of-user-stories-release-planning"></a>
+</h3>
 <p>As so far we have created our User Story Map and identified our User
 Activities, Epics, and User Stories, in this section we will learn:</p>
 <ul>
@@ -1096,7 +1117,9 @@ horizontal bands that represent planned product releases or iterations.
 They allow us to visually organise the backlog and decide what to build
 first. By slicing the story map into swimlanes, we can separate the MVP
 features from those that can be delivered in later releases.</p>
-<p><strong>1. Prioritise stories using MoSCoW</strong></p>
+<div class="section level4">
+<h4 id="prioritise-stories-using-moscow">1. Prioritise stories using MoSCoW<a class="anchor" aria-label="anchor" href="#prioritise-stories-using-moscow"></a>
+</h4>
 <p>In order to identify which stories are most important and should be
 worked on first, we will prioritise them using MoSCoW labels.</p>
 <ul>
@@ -1117,7 +1140,11 @@ a priority for the project.</li>
 Booking product’</p>
 <figure><img src=".././fig/USM-MUSCOW-labelled.png" alt="Prioritised User Stories with MoSCoW labels for Rental Booking product." class="figure mx-auto d-block"><div class="figcaption">Prioritised User Stories with MoSCoW labels for
 Rental Booking product</div>
-</figure><p><strong>2. Organise User Stories from Top to Bottom</strong></p>
+</figure>
+</div>
+<div class="section level4">
+<h4 id="organise-user-stories-from-top-to-bottom">2. Organise User Stories from Top to Bottom<a class="anchor" aria-label="anchor" href="#organise-user-stories-from-top-to-bottom"></a>
+</h4>
 <p>After prioritisng we will arrange the MoSCoW categories into
 swimlanes so each release delivers cohesive user value. The highest
 priority (Must-have labelled) stories will go into top lane.</p>
@@ -1139,7 +1166,11 @@ may be revisited later</li>
 for ‘Rental Booking product’</p>
 <figure><img src=".././fig/USM-MUSCOW-labelled-arranged.png" alt="Organised User Stories with MoSCoW labels for Rental Booking product." class="figure mx-auto d-block"><div class="figcaption">Organised User Stories with MoSCoW labels for
 Rental Booking product</div>
-</figure><p><strong>3. Plan Release</strong></p>
+</figure>
+</div>
+<div class="section level4">
+<h4 id="plan-release">3. Plan Release<a class="anchor" aria-label="anchor" href="#plan-release"></a>
+</h4>
 <p>Now that we’ve prioritised our stories and organised them into
 swimlanes, the next step is to think about how we release value to our
 users. Release planning is not only about finding the MVP — it’s about
@@ -2297,7 +2328,7 @@ any links that you are not going to use.
   INSTRUCTOR NOTE: BEFORE YOU BEGIN
   </h3>
 </button>
-<div id="collapseInstructor1" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor1" aria-labelledby="headingInstructor1">
+<div id="collapseInstructor1" class="accordion-collapse collapse" aria-labelledby="headingInstructor1" data-bs-parent="#accordionInstructor1">
 <div class="accordion-body">
 <ul>
 <li><p>Please do not read the notes line by line or display all of the
@@ -2713,7 +2744,7 @@ plans for continuous improvement.<br>
   INSTRUCTOR NOTE: BEFORE YOU BEGIN
   </h3>
 </button>
-<div id="collapseInstructor1" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor1" aria-labelledby="headingInstructor1">
+<div id="collapseInstructor1" class="accordion-collapse collapse" aria-labelledby="headingInstructor1" data-bs-parent="#accordionInstructor1">
 <div class="accordion-body">
 <ul>
 <li>Please do not read the notes line by line or display all of the text
@@ -2810,7 +2841,7 @@ better collaboration.</p></li>
   Instructor Notes: Practising Sprint Velocity Calculation
   </h3>
 </button>
-<div id="collapseInstructor2" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor2" aria-labelledby="headingInstructor2">
+<div id="collapseInstructor2" class="accordion-collapse collapse" aria-labelledby="headingInstructor2" data-bs-parent="#accordionInstructor2">
 <div class="accordion-body">
 <p>Ensure that participants practise calculating their sprint velocity
 in at least <strong>one sprint</strong>. Then encourage the team to
@@ -3341,17 +3372,31 @@ any links that you are not going to use.
 <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
         </div>
+<p>The following resources were used for reference and inspiration in
+creating this course content.</p>
 <ul>
-<li><a href="https://www.lego4scrum.com/" class="external-link uri">https://www.lego4scrum.com/</a></li>
-<li><a href="https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853" class="external-link uri">https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853</a></li>
-<li><a href="https://www.avion.io/what-is-user-story-mapping/" class="external-link uri">https://www.avion.io/what-is-user-story-mapping/</a></li>
-<li><a href="https://www.scrum.org/resources/blog/definition-done-dod-explanation-and-example?utm_source=google&amp;utm_medium=adwords&amp;utm_id=psmii&amp;adgroup=%7Bgroupid%7D&amp;gad_source=1&amp;gad_campaignid=21115698175&amp;gbraid=0AAAAADyZLu90vL1ONemLwivzQyV9CRq5r&amp;gclid=CjwKCAjwnN3OBhA8EiwAfpTYeoLgyPC2m-p_l54jaTvfmcumtE2f15zuaqFMBV8jxeon8aulaWinZxoCWUAQAvD_BwE" class="external-link uri">https://www.scrum.org/resources/blog/definition-done-dod-explanation-and-example?utm_source=google&amp;utm_medium=adwords&amp;utm_id=psmii&amp;adgroup={groupid}&amp;gad_source=1&amp;gad_campaignid=21115698175&amp;gbraid=0AAAAADyZLu90vL1ONemLwivzQyV9CRq5r&amp;gclid=CjwKCAjwnN3OBhA8EiwAfpTYeoLgyPC2m-p_l54jaTvfmcumtE2f15zuaqFMBV8jxeon8aulaWinZxoCWUAQAvD_BwE</a></li>
-<li><a href="https://www.atlassian.com/agile/scrum/sprint-planning" class="external-link uri">https://www.atlassian.com/agile/scrum/sprint-planning</a></li>
-<li><a href="https://www.atlassian.com/agile/scrum/sprint-reviews" class="external-link uri">https://www.atlassian.com/agile/scrum/sprint-reviews</a></li>
-<li><a href="https://www.scrum.org/learning-series/sprint-retrospective/making-your-sprint-retrospectives-more-effective" class="external-link uri">https://www.scrum.org/learning-series/sprint-retrospective/making-your-sprint-retrospectives-more-effective</a></li>
-<li><a href="https://www.atlassian.com/team-playbook/plays/retrospective" class="external-link uri">https://www.atlassian.com/team-playbook/plays/retrospective</a></li>
-<li><a href="https://www.atlassian.com/agile/scrum/retrospectives" class="external-link uri">https://www.atlassian.com/agile/scrum/retrospectives</a></li>
-<li><a href="https://www.atlassian.com/agile/scrum/backlogs" class="external-link uri">https://www.atlassian.com/agile/scrum/backlogs</a></li>
+<li><a href="https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853" class="external-link">Atlassian
+Community – Understanding Structure of the User Story Map</a></li>
+<li><a href="https://www.avion.io/what-is-user-story-mapping/" class="external-link">Avion –
+What is User Story Mapping?</a></li>
+<li><a href="https://www.lego4scrum.com/" class="external-link">LEGO4Scrum – LEGO4Scrum
+Handbook</a></li>
+<li><a href="https://www.scrum.org/resources/product-backlog-refinement" class="external-link">Scrum.org
+– Product Backlog Refinement</a></li>
+<li><a href="https://www.atlassian.com/agile/scrum/sprint-planning" class="external-link">Atlassian –
+Sprint Planning</a></li>
+<li><a href="https://www.atlassian.com/agile/scrum/sprint-reviews" class="external-link">Atlassian –
+Sprint Reviews</a></li>
+<li><a href="https://www.atlassian.com/agile/scrum/retrospectives" class="external-link">Atlassian –
+Retrospectives</a></li>
+<li><a href="https://www.atlassian.com/team-playbook/plays/retrospective" class="external-link">Atlassian
+Team Playbook – Retrospective Guide</a></li>
+<li><a href="https://www.atlassian.com/agile/scrum/backlogs" class="external-link">Atlassian –
+Product Backlog</a></li>
+<li><a href="https://www.scrum.org/resources/blog/definition-done-dod-explanation-and-example?utm_source=google&amp;utm_medium=adwords&amp;utm_id=psmii&amp;adgroup=%7Bgroupid%7D&amp;gad_source=1&amp;gad_campaignid=21115698175&amp;gbraid=0AAAAADyZLu90vL1ONemLwivzQyV9CRq5r&amp;gclid=CjwKCAjwnN3OBhA8EiwAfpTYeoLgyPC2m-p_l54jaTvfmcumtE2f15zuaqFMBV8jxeon8aulaWinZxoCWUAQAvD_BwE" class="external-link">Scrum.org
+– Definition of Done (DoD)</a></li>
+<li><a href="https://www.scrum.org/learning-series/sprint-retrospective/making-your-sprint-retrospectives-more-effective" class="external-link">Scrum.org
+– Sprint Retrospective Practices</a></li>
 </ul></section>
 </div>
     </main>
