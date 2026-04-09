@@ -11,7 +11,7 @@
 carpentry: 'incubator'
 
 # Overall title for pages.
-title: 'Agile methods for dRTPs'
+title: 'Agile Fundamentals'
 
 # Date the lesson was created (YYYY-MM-DD, this is empty by default)
 created: '2025-11-27'
@@ -69,6 +69,7 @@ episodes:
 - sprint_review.md
 - sprint_retro.md
 - backlog_refinement.md
+- references_citation.md
 
 # Information for Learners
 learners:
