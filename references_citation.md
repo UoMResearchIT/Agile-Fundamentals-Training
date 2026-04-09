@@ -1,0 +1,13 @@
+---
+title: "References"
+---
+- https://www.lego4scrum.com/
+- https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853
+- https://www.avion.io/what-is-user-story-mapping/
+- https://www.scrum.org/resources/blog/definition-done-dod-explanation-and-example?utm_source=google&utm_medium=adwords&utm_id=psmii&adgroup={groupid}&gad_source=1&gad_campaignid=21115698175&gbraid=0AAAAADyZLu90vL1ONemLwivzQyV9CRq5r&gclid=CjwKCAjwnN3OBhA8EiwAfpTYeoLgyPC2m-p_l54jaTvfmcumtE2f15zuaqFMBV8jxeon8aulaWinZxoCWUAQAvD_BwE
+- https://www.atlassian.com/agile/scrum/sprint-planning
+- https://www.atlassian.com/agile/scrum/sprint-reviews
+- https://www.scrum.org/learning-series/sprint-retrospective/making-your-sprint-retrospectives-more-effective
+- https://www.atlassian.com/team-playbook/plays/retrospective
+- https://www.atlassian.com/agile/scrum/retrospectives
+- https://www.atlassian.com/agile/scrum/backlogs
