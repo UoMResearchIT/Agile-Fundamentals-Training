@@ -139,20 +139,20 @@ Release slices help organize your work into complete, usable features that can b
 > Your first slice (MVP) should focus on solving the **user’s core problem**.
 
 
-**3. Horizontal Organisation: Following the User’s Journey**
+**3. Horizontal Organisation: Mapping Width (the User’s Journey)**
 
-The horizontal layout ('width') maps the user flow:
+The horizontal axis of a User Story Map represents the sequence of steps users take as they interact with your product—think of it as the width of the journey.
 
 - **Activities:** Represent the high-level goals in the user journey, arranged _left to right_ in the order users complete them.
 - **Epics:** Break down each activity into more detailed steps, also arranged _left to right_ beneath their corresponding activity to reflect the order of work.
 
 **4. Vertical Organisation: Mapping Depth**
 
-The vertical layout represents the 'depth' of each epic:
+The vertical layout represents the 'depth' of each epic (what it takes to make each step happen):
 
 - **User Stories:** Detailed work required to complete an epic, _stacked vertically beneath_ the corresponding epic in priority order, with higher-priority items near the top and lower-priority items below.
-- **Swimlanes:** Horizontal bands that slice the story map vertically, representing planned product releases or iterations (you can see an example in the [USM Structure Diagram](../episodes/fig/USM-Structure.png)). We will cover them in detail in the [2.2.1.1.5. Prioritisation of User Stories & Release Planning
-](../episodes/requirements.md#22115-prioritisation-of-user-stories--release-planning) section later in this chapter.
+- **Swimlanes:** Horizontal bands that slice the story map vertically, representing planned product releases or iterations (you can see an example in the [USM Structure Diagram](../episodes/fig/USM-Structure.png)). We will cover them in detail in the [Prioritisation of User Stories & Release Planning
+](../episodes/requirements.md#prioritisation-of-user-stories--release-planning) section later in this chapter.
 
   
 ::::::::::::::::::::::::::::::::::::: callout
