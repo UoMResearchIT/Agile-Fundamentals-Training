@@ -86,7 +86,7 @@ If the number of items is low and the team does not have enough work for the upc
 
 **Keep an eye on the MVP’s progress after each sprint**
 
-If the number of items is low and the team does not have enough work for the upcoming sprint, consider extending the scope by adding stories for another persona. Otherwise, this section given below can be skipped.
+If the number of items is low and the team does not have enough work for the upcoming sprint, consider extending the scope by adding stories for another persona. Otherwise, this section (**6.2. Extending MVP Value Across Users**) given below can be skipped.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
