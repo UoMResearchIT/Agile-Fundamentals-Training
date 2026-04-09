@@ -124,17 +124,17 @@ A User Story Map consists of two main layers. The top layer (backbone) displays 
 
 The backbone forms the foundation with two key elements:
 
-- **User Activities**: Main user actions.  
-- **Steps (Epics)**: Major feature groups supporting activities.
+- User Activities
+- Steps (Epics)
 
 
 **2. Release Slices**
 
-Release Slices represent complete, usable features and make releases manageable:
+Release slices help organize your work into complete, usable features that can be delivered incrementally:
 
-- The first slice contains MVP features.  
-- Later slices include additional features.  
-- Each slice delivers user value.  
+- The first slice should include the minimum set of features (MVP) that solves the core user problem.
+- Subsequent slices add additional features over time.
+- Each slice should deliver clear value to the user.  
 
 > Your first slice (MVP) should focus on solving the **user’s core problem**.
 
@@ -143,21 +143,21 @@ Release Slices represent complete, usable features and make releases manageable:
 
 The horizontal layout ('width') maps the user flow:
 
-- Activities: High-level goals in the user journey, arranged left to right to show the sequence of steps.
-- Epics: Detailed steps within each activity, also arranged left to right beneath their corresponding activity to show the order of work.
+- **Activities:** Represent the high-level goals in the user journey, arranged _left to right_ in the order users complete them.
+- **Epics:** Break down each activity into more detailed steps, also arranged _left to right_ beneath their corresponding activity to reflect the order of work.
 
 **4. Vertical Organisation: Mapping Depth**
 
-The vertical layout represents the depth of each epic:
+The vertical layout represents the 'depth' of each epic:
 
-- User Stories: Detailed work required to complete an epic, stacked vertically beneath the corresponding epic in priority order, with higher-priority items near the top and lower-priority items below.
-- Swimlanes: Horizontal bands that slice the story map vertically, representing planned product releases or iterations (you can see an example in the [USM Structure Diagram](../episodes/fig/USM-Structure.png)). We will cover them in detail in the [2.2.1.1.5. Prioritisation of User Stories & Release Planning
+- **User Stories:** Detailed work required to complete an epic, _stacked vertically beneath_ the corresponding epic in priority order, with higher-priority items near the top and lower-priority items below.
+- **Swimlanes:** Horizontal bands that slice the story map vertically, representing planned product releases or iterations (you can see an example in the [USM Structure Diagram](../episodes/fig/USM-Structure.png)). We will cover them in detail in the [2.2.1.1.5. Prioritisation of User Stories & Release Planning
 ](../episodes/requirements.md#22115-prioritisation-of-user-stories--release-planning) section later in this chapter.
 
   
 ::::::::::::::::::::::::::::::::::::: callout
 
-Key Point: Width shows the sequence of the user journey on the User Story Map, while Depth shows the detailed work required at each step.
+**Key Point:** "Width" shows the sequence of the user journey on the User Story Map, while "Depth" shows the detailed work required at each step.
 
 ::::::::::::::::::::::::::::::::::::: 
 
