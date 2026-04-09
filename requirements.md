@@ -124,58 +124,58 @@ A User Story Map consists of two main layers. The top layer (backbone) displays 
 
 The backbone forms the foundation with two key elements:
 
-- **User Activities**: Main user actions.  
-- **Steps (Epics)**: Major feature groups supporting activities.
+- User Activities
+- Steps (Epics)
 
 
 **2. Release Slices**
 
-Release Slices represent complete, usable features and make releases manageable:
+Release slices help organize your work into complete, usable features that can be delivered incrementally:
 
-- The first slice contains MVP features.  
-- Later slices include additional features.  
-- Each slice delivers user value.  
+- The first slice should include the minimum set of features (MVP) that solves the core user problem.
+- Subsequent slices add additional features over time.
+- Each slice should deliver clear value to the user.  
 
 > Your first slice (MVP) should focus on solving the **user’s core problem**.
 
 
-**3. Horizontal Organisation: Following the User’s Journey**
+**3. Horizontal Organisation: Mapping Width (the User’s Journey)**
 
-The horizontal layout ('width') maps the user flow:
+The horizontal axis of a User Story Map represents the sequence of steps users take as they interact with your product—think of it as the width of the journey.
 
-- Activities: High-level goals in the user journey, arranged left to right to show the sequence of steps.
-- Epics: Detailed steps within each activity, also arranged left to right beneath their corresponding activity to show the order of work.
+- **Activities:** Represent the high-level goals in the user journey, arranged _left to right_ in the order users complete them.
+- **Epics:** Break down each activity into more detailed steps, also arranged _left to right_ beneath their corresponding activity to reflect the order of work.
 
 **4. Vertical Organisation: Mapping Depth**
 
-The vertical layout represents the depth of each epic:
+The vertical layout represents the 'depth' of each epic (what it takes to make each step happen):
 
-- User Stories: Detailed work required to complete an epic, stacked vertically beneath the corresponding epic in priority order, with higher-priority items near the top and lower-priority items below.
-- Swimlanes: Horizontal bands that slice the story map vertically, representing planned product releases or iterations (you can see an example in the [USM Structure Diagram](../episodes/fig/USM-Structure.png)). We will cover them in detail in the [2.2.1.1.5. Prioritisation of User Stories & Release Planning
-](../episodes/requirements.md#22115-prioritisation-of-user-stories--release-planning) section later in this chapter.
+- **User Stories:** Detailed work required to complete an epic, _stacked vertically beneath_ the corresponding epic in priority order, with higher-priority items near the top and lower-priority items below.
+- **Swimlanes:** Horizontal bands that slice the story map vertically, representing planned product releases or iterations (you can see an example in the [USM Structure Diagram](../episodes/fig/USM-Structure.png)). We will cover them in detail in the [Prioritisation of User Stories & Release Planning
+](../episodes/requirements.md#prioritisation-of-user-stories--release-planning) section later in this chapter.
 
   
 ::::::::::::::::::::::::::::::::::::: callout
 
-Key Point: Width shows the sequence of the user journey on the User Story Map, while Depth shows the detailed work required at each step.
+**Key Point:** "Width" shows the sequence of the user journey on the User Story Map, while "Depth" shows the detailed work required at each step.
 
 ::::::::::::::::::::::::::::::::::::: 
 
-### 2.2.1.1. Core Components of User Story Map Structure
+### 2.2.2. Core Components of User Story Map Structure
 
-The user story map is built on several key components that work together to create a comprehensive view of your product. 
+A User Story Map is composed of several essential elements that, when combined, give a clear and complete picture of your product:
 
--	User Personas
--	User Activities
--	Epics
--	User Stories 
--	Release Slices
+- **User Personas**: Representations of the different types of users your product serves.
+- **User Activities**: The main actions users take to achieve their goals.
+- **Epics**: Large groups of related tasks or features that support user activities.
+- **User Stories**: Specific, actionable pieces of work that describe what the user needs.
+- **Release Slices**: Horizontal groupings of stories that plan incremental product releases.
   
 We’re going to explore each part of the User Story Map and see how it helps us build a Product Backlog. To make things easier to follow, we’ll use a sample product — ‘The Rental Booking Product’ (similar to Booking.com or Airbnb) — just to show you how each step works. This is only for illustration. After each step, you’ll then practise by applying the same method to our real product. By the end, you’ll have created your own initial Product Backlog as a User Story Map.
 
-#### 2.2.1.1.1. User Personas
+#### 1. Define User Personas
 
-User personas are fictional representations of your actual users. They help teams deeply understand who they are building for.
+We start our User Story Map by defining the User personas. _User Personas are fictional representations of your actual users. They help teams deeply understand who they are building for_ [[Atlassian](https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853)].
 
 **Example:** Consider a 'Rental Booking' product, e.g. Booking.com/Airbnb:
 
@@ -208,43 +208,43 @@ Decide:
 :::::::::::::::::::::::::::::::::::::
 
 
-#### 2.2.1.1.2. Define User Activities
+#### 2. Define User Activities
 
-As mentioned earlier, the backbone of the story map consists of the main things users do when interacting with the product. These high-level user activities form the structure. This is also called users’ Goals.
+The backbone of a User Story Map represents the key actions users take while interacting with product. These top-level actions, often referred to as user goals, provide the framework for organising the rest of the map.
 
 How to define effective user activities?
 
--	Focus on the user’s goals, not just features
--	Arrange activities horizontally in the order users would complete them
--	Group related activities together for better organisation
+- **Center on user goals:** Think about what the user is trying to achieve, not just the features you plan to build.
+- **Sequence logically:** Lay out activities in the order a user would naturally perform them.
+- **Organize related actions:** Group similar activities together to create a clear, structured view.
 
-User activities create the “why” behind your development efforts, while the lower-level details fill in the “what” and “how.”
+User activities explain the purpose behind your development "why", while the underlying tasks and user stories provide the specific steps and details needed to deliver it.
 
 **Example:** User activities for the the 'Rental Booking' product are demonstrated in the picture below:
 
 ![User Activities for Rental Booking product](./fig/USM-Activities.png){alt='User Activities for Rental Booking product.'} 
 
 
-#### 2.2.1.1.3. Identify Epics (Steps) from User Activities
+#### 3. Identify Epics (Steps) from User Activities
 
-Under each user activity, you’ll identify the specific features (epics) required to support that activity.
+Beneath every user activity, you define the larger features or work areas called epics that help achieve that activity.
 
--	Epics are large bodies of work that take multiple sprints to complete. 
-  
-By identifying epics, you can:
+-	Epics are large bodies of work, often spanning multiple sprints.
 
--	Understand the full scope of work required
--	Prioritise development based on user value
--	Allocate resources more effectively
+Defining epics allows you to:
+
+- See the full scope of work involved
+- Prioritize tasks based on the value they deliver to users
+- Plan and allocate resources more effectively
 
 **Example:** Epics for the 'Rental Booking' product — see the row labeled "Epics" in diagram below
 
 ![Epics for the Rental Booking product](./fig/USM-ActivitiesAndEpics.png){alt='Epics for the Rental Booking product.'} 
 
 
-#### 2.2.1.1.4. Break Down Epics into User Stories
+#### 4. Break Down Epics into User Stories
 
-User stories capture specific features or requirements from the user’s perspective. They describe the “who, what, and why” of each piece of functionality. Epics group related User Stories into higher-level feature areas. Breaking down an Epic into User Stories helps the team define smaller, actionable pieces of work that can be planned, developed, and delivered incrementally.
+User stories describe specific features or requirements from the perspective of the user. They explain who needs it, what they need, and why it matters. Epics group related User Stories into higher-level feature areas. Breaking down an Epic into User Stories helps the team define smaller, actionable pieces of work that can be planned, developed, and delivered incrementally.
 
 **Example:** Break down of Epics into User Stories for the 'Rental Booking' product
 
@@ -330,7 +330,7 @@ In your teams, have a go at the P.O. role
 :::::::::::::::::::::::::::::::::::::
 
 
-#### 2.2.1.1.5. Prioritisation of User Stories & Release Planning 
+### 2.2.3. Prioritisation of User Stories & Release Planning 
 
 As so far we have created our User Story Map and identified our User Activities, Epics, and User Stories, in this section we will learn:
 
@@ -340,7 +340,7 @@ As so far we have created our User Story Map and identified our User Activities,
 
 To support this, we use **Swimlanes**.  Swimlanes are horizontal bands that represent planned product releases or iterations. They allow us to visually organise the backlog and decide what to build first. By slicing the story map into swimlanes, we can separate the MVP features from those that can be delivered in later releases.
 
-**1.	Prioritise stories using MoSCoW**
+#### 1.	Prioritise stories using MoSCoW
    
 In order to identify which stories are most important and should be worked on first, we will prioritise them using MoSCoW labels.
 
@@ -354,7 +354,7 @@ In order to identify which stories are most important and should be worked on fi
 ![Prioritised User Stories with MoSCoW labels for Rental Booking product](./fig/USM-MUSCOW-labelled.png){alt='Prioritised User Stories with MoSCoW labels for Rental Booking product.'} 
 
 
-**2. Organise User Stories from Top to Bottom**
+#### 2. Organise User Stories from Top to Bottom
 
 After prioritisng we will arrange the MoSCoW categories into swimlanes so each release delivers cohesive user value. The highest priority (Must-have labelled) stories will go into top lane.
 
@@ -368,7 +368,7 @@ After prioritisng we will arrange the MoSCoW categories into swimlanes so each r
 ![Organised User Stories with MoSCoW labels for Rental Booking product](./fig/USM-MUSCOW-labelled-arranged.png){alt='Organised User Stories with MoSCoW labels for Rental Booking product.'} 
 
 
-**3. Plan Release**
+#### 3. Plan Release
 
 Now that we’ve prioritised our stories and organised them into swimlanes, the next step is to think about how we release value to our users. Release planning is not only about finding the MVP — it’s about shaping a roadmap of incremental deliveries that keep adding value over time.
 
