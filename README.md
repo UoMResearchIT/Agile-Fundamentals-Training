@@ -1,18 +1,20 @@
-# Agile Methods for dRTPs
+# Agile Fundamentals
 This lesson is a template lesson that uses [The Carpentries Workbench][workbench].
 
 ## Lesson Description
 ### Purpose
-This training lesson is a hackathon for one or more groups of RSEs to put Agile and Scrum methods into practice with hands-on exercises. These exercises involve working collaboratively in development teams, each with a Scrum Master, to create and improve the front-end of a pet show event planning web application. The emphasis is not on the software produced but the process which is followed and how participants work together. 
+This training session is a hackathon for both technical and non-technical Digital Research Technical Professionals (dRTPs) to apply Agile and Scrum methodologies through hands-on exercises. Participants work collaboratively in Agile teams, taking on key Scrum roles such as Scrum Master, Developer (LEGO/Minecraft builder), and Product Owner, to design and build a neighbourhood smart city using LEGO or Minecraft.
+
+The focus is not on the final smart city itself, but on learning how to effectively work as an Agile team and follow the Scrum process in practice, including collaboration, communication, and iterative delivery throughout the exercise.
 
 ### Learning Outcomes
 1.	Understand the agile workflow and its constituent steps and inputs and outputs.
 2.	Know the divisions of responsibility and ownership of the elements of the process.
-3.	Work confidently with Git and GitHub as part of the Agile process in a consistent manner.
+3.	Work confidently as a SCrum Team.
 4.	Gain familiarity and confidence in agile activities and the key components of iterations.
 
 ### Target Audience
-A typical learner for this course is a digital Research Technical Professionals or anyone new to the Agile. This course is for both developers and Project Managers.
+A typical learner for this course is a both technical and non-technical dRTP roles or anyone new to the Agile. This course is for both developers and Project Managers.
 For the course event, the participants divide into one or more teams, each consisting of a scrum master and 3 developers. Developer and Scrum Master roles can be swapped over after ecah sprint.
 
 
@@ -34,10 +36,10 @@ This indicates that the maintainers will welcome pull requests fixing such issue
 
 ## Contributors
 
-1. Adina Rahim
-2. Ann Gledson
-3. Andrew Gait
-4. Chandima Samarakoon mudiyanselage
+1. Adina Rahim ([GitHub Profile](https://github.com/Adina-Rahim))
+2. Ann Gledson ([GitHub Profile](https://github.com/AnnAnnFryingPan))
+3. Andrew Gait ([GitHub Profile](https://github.com/andrewgait))
+4. Chandima Samarakoon mudiyanselage ([GitHub Profile](https://github.com/chandima131))
 
 ## Maintainers
 
