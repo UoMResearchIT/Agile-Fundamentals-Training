@@ -366,7 +366,7 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
 ::::::::::::::::::::::::::::::::::::
 
 
-![The Sprint Backlog](./fig/sprint_backlog.png){alt='Sprint Backlog visualisation from slides'}
+![The Sprint Backlog](./fig/sprint_backlog.png){alt='Sprint Backlog visualisation from slides'} [Image Source: _Agile Methods for RSEs_ (internal course material, RSE Department, RIT, University of Manchester)]
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
