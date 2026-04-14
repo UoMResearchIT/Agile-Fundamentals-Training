@@ -41,11 +41,11 @@ exercises: 0
 As we explained in the PART 1 of this course, [Scrum](../learners/reference.md#scrum) encourages the mindset where change is the norm and allows the software development process to embrace that change.
 The Scrum methodology fulfils this philosophy by using Sprint Cycles. Each [Iteration](../learners/reference.md#iteration) (sprint) last 2-4 weeks, and gives the [Stakeholders](../learners/reference.md#stakeholder) and [Product Owner](../learners/reference.md#product-owner) a chance to update priorities for the following sprint.
 
-![Scrum Development Cycle](./fig/scrum_development.png){alt='Scrum Development, from slides'}
+![Scrum Development Cycle](./fig/scrum_development.png){alt='Scrum Development, from slides'}[Image Source: _Agile Methods for RSEs_ (internal course material, RSE Department, RIT, University of Manchester)]
 
 The following slide, shows the key [Scrum Roles](../learners/reference.md#scrum-roles). 
 
-![Scrum Roles](./fig/scrum_roles.png){alt='Scrum Roles, from slides'}
+![Scrum Roles](./fig/scrum_roles.png){alt='Scrum Roles, from slides'} [Image Source: _Agile Methods for RSEs_ (internal course material, RSE Department, RIT, University of Manchester)]
 
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
