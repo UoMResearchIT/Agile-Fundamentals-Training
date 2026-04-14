@@ -5,8 +5,9 @@ title: "References"
 The following resources were used for reference and inspiration in creating this course content.
 
 - [Atlassian Community – Understanding Structure of the User Story Map](https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853)
+- Agile Methods for RSEs (internal course material, RSE Department, RIT, University of Manchester)
 - [Avion – What is User Story Mapping?](https://www.avion.io/what-is-user-story-mapping/)
-- [LEGO4Scrum – LEGO4Scrum Handbook](https://www.lego4scrum.com/)
+- [LEGO4Scrum – LEGO4Scrum](https://www.lego4scrum.com/)
 - [Scrum.org – Product Backlog Refinement](https://www.scrum.org/resources/product-backlog-refinement)
 - [Atlassian – Sprint Planning](https://www.atlassian.com/agile/scrum/sprint-planning)
 - [Atlassian – Sprint Reviews](https://www.atlassian.com/agile/scrum/sprint-reviews)
