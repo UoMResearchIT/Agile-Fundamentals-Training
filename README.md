@@ -1,21 +1,28 @@
 # Agile Fundamentals
-This lesson is a template lesson that uses [The Carpentries Workbench][workbench].
 
-## Lesson Description
+This lesson uses the [Carpentries Workbench][workbench] as a template structure. The content of this lesson is original and not part of The Carpentries Workbench materials.
+
 ### Purpose
 This training session is a hackathon for both technical and non-technical Digital Research Technical Professionals (dRTPs) to apply Agile and Scrum methodologies through hands-on exercises. Participants work collaboratively in Agile teams, taking on key Scrum roles such as Scrum Master, Developer (LEGO/Minecraft builder), and Product Owner, to design and build a neighbourhood smart city using LEGO or Minecraft.
 
 The focus is not on the final smart city itself, but on learning how to effectively work as an Agile team and follow the Scrum process in practice, including collaboration, communication, and iterative delivery throughout the exercise.
 
+### Learning Objectives
+
+For detailed learning objectives of this course, please refer to [Learning Objectives](learning_objectives.md).
+
 ### Learning Outcomes
-1.	Understand the agile workflow and its constituent steps and inputs and outputs.
-2.	Know the divisions of responsibility and ownership of the elements of the process.
-3.	Work confidently as a SCrum Team.
-4.	Gain familiarity and confidence in agile activities and the key components of iterations.
+
+1. Understand the agile workflow, including key ceremonies, inputs, and outputs.  
+2. Create and manage product backlogs, including epics and user stories.  
+3. Participate effectively in Scrum activities such as sprint planning, review, retrospective, and refinement.  
+4. Apply agile estimation, prioritisation techniques, and iterative delivery practices within a Scrum team.  
 
 ### Target Audience
-A typical learner for this course is a both technical and non-technical dRTP roles or anyone new to the Agile. This course is for both developers and Project Managers.
-For the course event, the participants divide into one or more teams, each consisting of a scrum master and 3 developers. Developer and Scrum Master roles can be swapped over after ecah sprint.
+
+A typical learner for this course may come from both technical and non-technical dRTP roles, or be anyone new to Agile. The course is suitable for both developers and project managers.
+
+During the course, participants are divided into Scrum teams, each consisting of a Scrum Master and three developers. The Scrum Master and developer roles may be rotated after each sprint, allowing participants to experience different responsibilities within the team.
 
 
 ## Contributing Information
@@ -43,7 +50,7 @@ This indicates that the maintainers will welcome pull requests fixing such issue
 
 ## Maintainers
 
-Maintainers of this lesson (in alphabetical order) are:
+Current and Past maintainers of this lesson (in alphabetical order) are:
 
 **2025 - now**
 
