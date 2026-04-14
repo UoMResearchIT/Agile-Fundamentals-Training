@@ -24,41 +24,39 @@ A typical learner for this course may come from both technical and non-technical
 
 During the course, participants are divided into Scrum teams, each consisting of a Scrum Master and three developers. The Scrum Master and developer roles may be rotated after each sprint, allowing participants to experience different responsibilities within the team.
 
-
 ## Contributing Information
-We welcome all contributions to improve the lesson! Maintainers will do their best to help you if you have any
-questions, concerns, or experience any difficulties along the way.
 
-We'd like to ask you to familiarise yourself with our [Contribution Guide](CONTRIBUTING.md) and have a look at
-the [more detailed guidelines][lesson-example] on proper formatting, instructions on compiling and rendering the lesson locally, and 
-making any changes and adding new content or episodes.
+We welcome all contributions to improve this project. Maintainers will do their best to support contributors and respond to questions, issues, or difficulties.
 
-Please see the current list of [issues][issues] for ideas for contributing to this
-repository. For making your contribution, we use the GitHub flow, which is
-nicely explained in the chapter [Contributing to a Project](http://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project) in Pro Git
-by Scott Chacon.
-Look for tags ![good_first_issue](https://img.shields.io/badge/-good%20first%20issue-blueviolet.svg) or
-![help_wanted](https://img.shields.io/badge/-help%20wanted-green.svg). 
-This indicates that the maintainers will welcome pull requests fixing such issues.
+Before contributing, please read the [Contribution Guide](CONTRIBUTING.md) in this repository.
 
-## Contributors
+To get started, please check the current list of "issues" for ideas and open tasks.
 
-1. Adina Rahim ([GitHub Profile](https://github.com/Adina-Rahim))
-2. Ann Gledson ([GitHub Profile](https://github.com/AnnAnnFryingPan))
-3. Andrew Gait ([GitHub Profile](https://github.com/andrewgait))
-4. Chandima Samarakoon mudiyanselage ([GitHub Profile](https://github.com/chandima131))
+We use the GitHub flow for contributions:
+
+- Create a branch for your changes  
+- Make and commit your edits  
+- Push the branch to your fork  
+- Submit a pull request  
+
+Issues labelled ![good_first_issue](https://img.shields.io/badge/-good%20first%20issue-blueviolet.svg) or
+![help_wanted](https://img.shields.io/badge/-help%20wanted-green.svg) are especially suitable for new contributors and are actively encouraged.
+
+## Core Team
+
+1. [Adina Rahim](https://github.com/Adina-Rahim) - Creator, Designer
+2. [Ann Gledson](https://github.com/AnnAnnFryingPan) - Contributor
+3. [Andrew Gait](https://github.com/andrewgait) - Contributor
+4. [Chandima Samarakoon Mudiyanselage](https://github.com/chandima131) - Contributor
 
 ## Maintainers
 
-Current and Past maintainers of this course are:
+This section records current and past maintainers of this course.
 
-**2025 - now**
+**2025 - Present**
 
 1. [Adina Rahim](https://github.com/Adina-Rahim)
 
-## Course Designer
-
-This course is designed by [Adina Rahim](https://github.com/Adina-Rahim)
 
 ## Contact
 
