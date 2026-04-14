@@ -1,4 +1,4 @@
-# Agile Fundamentals
+# Agile Fundamentals ([🔗 Access Published Website](https://fluffy-carnival-z2my5yg.pages.github.io/))
 
 This lesson uses the [Carpentries Workbench](https://github.com/carpentries/sandpaper-docs/) as a template structure. The content of this lesson is original and not part of The Carpentries Workbench materials.
 
@@ -62,6 +62,12 @@ This section records current and past maintainers of this course.
 
 - [Adina Rahim](https://github.com/Adina-Rahim)
 
+## Guide for Course Facilitators and Organisers
+
+This course has been designed to provide detailed guidance for both facilitators and those planning to organise the course.
+
+- Find the facilitators’ guide [here](learners/setup.md#2-prerequisites-for-course-facilitators).
+- Find the organisers’ guide [here](learners/organiser_guide.md).
 
 ## 📬 Contact
 
@@ -70,9 +76,9 @@ If you have any questions, contact [@Adina-Rahim](https://github.com/Adina-Rahim
 ## ⚖️ License
 
 Instructional material from this training course is made available under the
-[Creative Commons Attribution, cc-by-human - CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) licence.
 
-All text, diagrams, and images created within this repository by the "_course developer_" are licensed under CC BY 4.0 unless otherwise stated. Third-party images remain under their original licenses and are credited where applicable.
+All text, diagrams, and images created within this repository by the [course developer](https://github.com/Adina-Rahim) are licensed under CC BY-NC-SA 4.0 unless otherwise stated. Third-party images remain under their original licenses and are credited where applicable.
 
 For more information, see [LICENSE.md](LICENSE.md).
 
