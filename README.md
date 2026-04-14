@@ -1,4 +1,4 @@
-# Agile Fundamentals
+# Agile Fundamentals ([🔗 Access Published Website](https://fluffy-carnival-z2my5yg.pages.github.io/))
 
 This lesson uses the [Carpentries Workbench](https://github.com/carpentries/sandpaper-docs/) as a template structure. The content of this lesson is original and not part of The Carpentries Workbench materials.
 
@@ -72,7 +72,7 @@ If you have any questions, contact [@Adina-Rahim](https://github.com/Adina-Rahim
 Instructional material from this training course is made available under the
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) licence.
 
-All text, diagrams, and images created within this repository by the "_course developer_" are licensed under CC BY 4.0 unless otherwise stated. Third-party images remain under their original licenses and are credited where applicable.
+All text, diagrams, and images created within this repository by the [_course developer_](#-course-design--development) are licensed under CC BY 4.0 unless otherwise stated. Third-party images remain under their original licenses and are credited where applicable.
 
 For more information, see [LICENSE.md](LICENSE.md).
 
