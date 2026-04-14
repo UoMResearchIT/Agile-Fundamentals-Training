@@ -144,7 +144,7 @@ What are some best practices for creating a definition of done?
 
 The DoD starts with organisational standards that all teams must follow as a minimum. That infers that teams can add to the organisational DoD but cannot omit items from it. If multiple teams work on one product, they comply with the same DoD, but each team might have additional items in their DoD.
 
-![Example DoD based on an example provided by Don McGreal](./fig/example-of-DoD.png){alt='Example DoD based on an example provided by Don McGreal.'}
+![Example DoD based on an example provided by Don McGreal](./fig/example-of-DoD.png){alt='Example DoD based on an example provided by Don McGreal.'} [[Image Source]](https://www.scrum.org/resources/blog/definition-done-dod-explanation-and-example?utm_source=google&utm_medium=adwords&utm_id=psmii&adgroup=%7Bgroupid%7D&gad_source=1&gad_campaignid=21115698175&gbraid=0AAAAADyZLu90vL1ONemLwivzQyV9CRq5r&gclid=CjwKCAjwnN3OBhA8EiwAfpTYeoLgyPC2m-p_l54jaTvfmcumtE2f15zuaqFMBV8jxeon8aulaWinZxoCWUAQAvD_BwE)
 
 **Difference between DoD and Acceptance Criteria (AC)**
 
@@ -154,7 +154,7 @@ The DoD starts with organisational standards that all teams must follow as a min
 - **An example of DoD could be:** “All documentation is written and updated.”
 - **An example of AC could be:** “The link to the user documentation is accessible from the navigation menu.”  
 
-![The relationship between DoD and AC](./fig/DoD.png){alt='The relationship between DoD and AC'}
+![The relationship between DoD and AC](./fig/DoD.png){alt='The relationship between DoD and AC'} [[Image Source]](https://www.scrum.org/resources/blog/definition-done-dod-explanation-and-example?utm_source=google&utm_medium=adwords&utm_id=psmii&adgroup=%7Bgroupid%7D&gad_source=1&gad_campaignid=21115698175&gbraid=0AAAAADyZLu90vL1ONemLwivzQyV9CRq5r&gclid=CjwKCAjwnN3OBhA8EiwAfpTYeoLgyPC2m-p_l54jaTvfmcumtE2f15zuaqFMBV8jxeon8aulaWinZxoCWUAQAvD_BwE)
 
 > **Note:** For further details on DoD you can watch this [Video](https://www.scrum.org/resources/crafting-definition-done)
 
