@@ -50,7 +50,7 @@ This indicates that the maintainers will welcome pull requests fixing such issue
 
 ## Maintainers
 
-Current and Past maintainers of this lesson (in alphabetical order) are:
+Current and Past maintainers of this course are:
 
 **2025 - now**
 
@@ -64,7 +64,6 @@ This course is designed by [Adina Rahim](https://github.com/Adina-Rahim)
 
 If you have any questions, contact [@Adina-Rahim](https://github.com/Adina-Rahim)
 
-
 ## License
 Instructional material from this lesson is made available under the
 [Creative Commons Attribution][cc-by-human] ([CC BY 4.0][cc-by-legal]) licence. Except where
@@ -72,3 +71,7 @@ otherwise noted, example programs and software included as part of this lesson a
 under the [MIT licence][mit-license]. For more information, see [LICENSE.md](LICENSE.md).
 
 [workbench]: https://carpentries.github.io/sandpaper-docs/
+
+## References
+
+The [following resources](episodes/references_citation.md) were used for reference and inspiration in creating this course content.
