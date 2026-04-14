@@ -42,24 +42,21 @@ We use the GitHub flow for contributions:
 Issues labelled ![good_first_issue](https://img.shields.io/badge/-good%20first%20issue-blueviolet.svg) or
 ![help_wanted](https://img.shields.io/badge/-help%20wanted-green.svg) are especially suitable for new contributors and are actively encouraged.
 
-## Contributors
+## Core Team
 
-1. Adina Rahim ([GitHub Profile](https://github.com/Adina-Rahim))
-2. Ann Gledson ([GitHub Profile](https://github.com/AnnAnnFryingPan))
-3. Andrew Gait ([GitHub Profile](https://github.com/andrewgait))
-4. Chandima Samarakoon mudiyanselage ([GitHub Profile](https://github.com/chandima131))
+1. [Adina Rahim](https://github.com/Adina-Rahim) - Creator, Designer
+2. [Ann Gledson](https://github.com/AnnAnnFryingPan) - Contributor
+3. [Andrew Gait](https://github.com/andrewgait) - Contributor
+4. [Chandima Samarakoon Mudiyanselage](https://github.com/chandima131) - Contributor
 
 ## Maintainers
 
-Current and Past maintainers of this course are:
+This section records current and past maintainers of this course.
 
-**2025 - now**
+**2025 - Present**
 
 1. [Adina Rahim](https://github.com/Adina-Rahim)
 
-## Course Designer
-
-This course is designed by [Adina Rahim](https://github.com/Adina-Rahim)
 
 ## Contact
 
