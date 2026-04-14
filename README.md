@@ -63,12 +63,17 @@ This section records current and past maintainers of this course.
 If you have any questions, contact [@Adina-Rahim](https://github.com/Adina-Rahim)
 
 ## License
-Instructional material from this lesson is made available under the
-[Creative Commons Attribution][cc-by-human] ([CC BY 4.0][cc-by-legal]) licence. Except where
-otherwise noted, example programs and software included as part of this lesson are made available
-under the [MIT licence][mit-license]. For more information, see [LICENSE.md](LICENSE.md).
 
-[workbench]: https://carpentries.github.io/sandpaper-docs/
+Instructional material from this training course is made available under the
+[Creative Commons Attribution, cc-by-human - CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
+
+All text, diagrams, and images created within this repository by the author are
+licensed under CC BY 4.0 unless otherwise stated. Third-party images remain under their original licenses and are credited where applicable.
+
+Except where otherwise noted, example programs and software included as part of
+this lesson are made available under the [MIT licence][mit-license].
+
+For more information, see [LICENSE.md](LICENSE.md).
 
 ## References
 
