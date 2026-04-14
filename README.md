@@ -62,6 +62,12 @@ This section records current and past maintainers of this course.
 
 - [Adina Rahim](https://github.com/Adina-Rahim)
 
+## Guide for Course Facilitators and Organisers
+
+This course has been designed to provide detailed guidance for both facilitators and those planning to organise the course.
+
+- Find the facilitators’ guide [here](learners/setup.md#2-prerequisites-for-course-facilitators).
+- Find the organisers’ guide [here](learners/organiser_guide.md).
 
 ## 📬 Contact
 
@@ -72,7 +78,7 @@ If you have any questions, contact [@Adina-Rahim](https://github.com/Adina-Rahim
 Instructional material from this training course is made available under the
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) licence.
 
-All text, diagrams, and images created within this repository by the [_course developer_](#-course-design--development) are licensed under CC BY 4.0 unless otherwise stated. Third-party images remain under their original licenses and are credited where applicable.
+All text, diagrams, and images created within this repository by the [course developer](https://github.com/Adina-Rahim) are licensed under CC BY-NC-SA 4.0 unless otherwise stated. Third-party images remain under their original licenses and are credited where applicable.
 
 For more information, see [LICENSE.md](LICENSE.md).
 
