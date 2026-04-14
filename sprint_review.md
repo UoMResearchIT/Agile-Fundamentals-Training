@@ -46,7 +46,7 @@ In a sprint review, the [Scrum Team](../learners/reference.md#scrum-team) and st
 ::::::::::::::::::::::::::::::::::::: 
 
 
-![The Sprint Review meeting](./fig/sprint_review_meeting.png){alt='Sprint Review Meeting visualisation from slides'}
+![The Sprint Review meeting](./fig/sprint_review_meeting.png){alt='Sprint Review Meeting visualisation from slides'}[Image Source: _Agile Methods for RSEs_ (internal course material, RSE Department, RIT, University of Manchester)]
 
 ## 5.3. Conduct a Sprint Review Meeting
 
