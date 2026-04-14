@@ -1,6 +1,6 @@
 # Agile Fundamentals
 
-This lesson uses the [Carpentries Workbench][workbench] as a template structure. The content of this lesson is original and not part of The Carpentries Workbench materials.
+This lesson uses the [Carpentries Workbench][https://github.com/carpentries/sandpaper-docs/] as a template structure. The content of this lesson is original and not part of The Carpentries Workbench materials.
 
 ### Purpose
 This training session is a hackathon for both technical and non-technical Digital Research Technical Professionals (dRTPs) to apply Agile and Scrum methodologies through hands-on exercises. Participants work collaboratively in Agile teams, taking on key Scrum roles such as Scrum Master, Developer (LEGO/Minecraft builder), and Product Owner, to design and build a neighbourhood smart city using LEGO or Minecraft.
