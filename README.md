@@ -70,7 +70,7 @@ If you have any questions, contact [@Adina-Rahim](https://github.com/Adina-Rahim
 ## ⚖️ License
 
 Instructional material from this training course is made available under the
-[Creative Commons Attribution, cc-by-human - CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) licence.
 
 All text, diagrams, and images created within this repository by the "_course developer_" are licensed under CC BY 4.0 unless otherwise stated. Third-party images remain under their original licenses and are credited where applicable.
 
