@@ -91,7 +91,7 @@ Ensure that participants practise calculating their sprint velocity in at least 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
-![The Sprint Retrospective meeting](./fig/sprint_retro_meeting.png){alt='Sprint Retrospective Meeting visualisation from slides'} [Image Source: _Agile Methods for RSEs_ (internal course material, RSE Department, RIT, University of Manchester)]
+![The Sprint Retrospective meeting](./fig/sprint_retro.png){alt='Sprint Retrospective Meeting visualisation from slides'} [Image Source: Agile Methods for RSE, designed and developed by Ann Gledson and Adrian Harwood. Available at: (private course material, RSE Department, RIT, University of Manchester)]
 
 
 
