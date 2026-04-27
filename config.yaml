@@ -16,17 +16,17 @@ title: 'Agile Fundamentals'
 # Date the lesson was created (YYYY-MM-DD, this is empty by default)
 created: '2025-11-27'
 
-designed by: Adina Rahim
+designed and developed by: Adina Rahim
 
 # Comma-separated list of keywords for the lesson
-keywords: 'agile, scrum, kanban, dRTPs, software, lesson'
+keywords: 'agile, scrum, kanban, dRTPs, software, lesson, lego, minecraft'
 
 # Life cycle stage of the lesson
 # possible values: pre-alpha, alpha, beta, stable
 life_cycle: 'stable'
 
 # License of the lesson
-license: 'CC-BY 4.0'
+license: 'CC BY-NC-SA 4.0'
 
 # Link to the source repository for this lesson
 source: 'https://github.com/UoMResearchIT/Agile-Fundamentals-Training'

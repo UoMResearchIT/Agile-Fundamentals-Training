@@ -57,7 +57,7 @@ Sprint planning should be constrained to no more than two hours for each week of
 
 
 Here is a reminder of the slide that visualises the [Sprint Planning](../learners/reference.md#sprint-planning) meeting. 
-![The Sprint Planning meeting](./fig/sprint_planning_from_slide.png){alt='Sprint Planning visualisation from slides'}
+![The Sprint Planning meeting](./fig/sprint_planning_from_slide.png){alt='Sprint Planning visualisation from slides'} [Image Source: Agile Methods for RSE, designed and developed by Ann Gledson and Adrian Harwood. Available at: (private course material, RSE Department, RIT, University of Manchester)]
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -345,7 +345,7 @@ The process so far defining the Sprint Goal, selecting candidate backlog items, 
 
 Referring back to the introductory presentation, we can see that we now have the information required to create the kanban style sprint backlog, as shown below:
 
-![The Sprint Backlog Kanban Board](./fig/sprint_backlog_kanban.png){alt='Kanban Style Sprint Backlog visualisation from slides'}
+![The Sprint Backlog Kanban Board](./fig/sprint_backlog_kanban.png){alt='Kanban Style Sprint Backlog visualisation from slides'} [Image Source: Agile Methods for RSE, designed and developed by Ann Gledson and Adrian Harwood. Available at: (private course material, RSE Department, RIT, University of Manchester)]
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
