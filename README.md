@@ -3,9 +3,21 @@
 This lesson uses the [Carpentries Workbench](https://github.com/carpentries/sandpaper-docs/) as a template structure. The content of this lesson is original and not part of The Carpentries Workbench materials.
 
 ### Purpose
-This training session is a hackathon for both technical and non-technical Digital Research Technical Professionals (dRTPs) to apply Agile and Scrum methodologies through hands-on exercises. Participants work collaboratively in Agile teams, taking on key Scrum roles such as Scrum Master, Developer (LEGO/Minecraft builder), and Product Owner, to design and build a neighbourhood smart city using LEGO or Minecraft.
+This one-day training session is a hands-on hackathon designed for both technical and non-technical Digital Research Technical Professionals (dRTPs). The aim is to develop practical understanding of Agile and Scrum methodologies through immersive, collaborative exercises.
 
-The focus is not on the final smart city itself, but on learning how to effectively work as an Agile team and follow the Scrum process in practice, including collaboration, communication, and iterative delivery throughout the exercise.
+Participants work in Agile teams and rotate through key Scrum roles, including Scrum Master, Product Owner, and Developer (using LEGO or Minecraft as the build medium). Together, they design and construct a neighbourhood “smart city” in iterative cycles.
+
+The primary focus of the session is not the final product itself, but the experience of working effectively as an Agile team. Emphasis is placed on applying Scrum principles in practice, including:
+
+- Team collaboration and communication
+- Role-based responsibilities within Scrum
+- Iterative planning and delivery
+- Continuous feedback and adaptation
+- Approach and Tools
+
+This course is intentionally tool-agnostic. During the workshop, participants use physical Post-it notes in in-person sessions and Miro boards in virtual settings to support Agile ceremonies and workflow visualisation.
+
+However, the course materials and exercises are not dependent on any specific software. This ensures that the principles learned are fully transferable and can be applied using any Agile tooling environment, such as GitLab, Jira, Trello, or equivalent platforms.
 
 ### 📚 Learning Objectives
 
@@ -81,6 +93,14 @@ Instructional material from this training course is made available under the
 All text, diagrams, and images created within this repository by the [course developer](https://github.com/Adina-Rahim) are licensed under CC BY-NC-SA 4.0 unless otherwise stated. Third-party images remain under their original licenses and are credited where applicable.
 
 For more information, see [LICENSE.md](LICENSE.md).
+
+## How to cite this course
+
+If you use or reference this material, please cite it as follows:
+
+> *Agile Fundamentals*, designed and developed by Adina Rahim.  
+> Available at: [repository link]
+
 
 ## 📖 References/Further Reading
 
