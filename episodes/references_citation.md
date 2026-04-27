@@ -4,10 +4,11 @@ title: "References"
 
 The following resources were used for reference and inspiration in creating this course content.
 
-- Agile Methods for RSEs (internal course material, RSE Department, RIT, University of Manchester)
+- Agile Methods for RSE, designed and developed by Ann Gledson and Adrian Harwood. Available at: [private course material, RSE Department, RIT, University of Manchester].
 - [Atlassian Community – Understanding Structure of the User Story Map](https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853)
 - [Avion – What is User Story Mapping?](https://www.avion.io/what-is-user-story-mapping/)
 - [LEGO4Scrum – LEGO4Scrum](https://www.lego4scrum.com/)
+- [Lego Scrum Game 2017, UTS Software Engineering](https://www.youtube.com/watch?v=Wy5F1XyNt74)
 - [Scrum.org – Product Backlog Refinement](https://www.scrum.org/resources/product-backlog-refinement)
 - [Atlassian – Sprint Planning](https://www.atlassian.com/agile/scrum/sprint-planning)
 - [Atlassian – Sprint Reviews](https://www.atlassian.com/agile/scrum/sprint-reviews)
