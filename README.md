@@ -82,6 +82,6 @@ All text, diagrams, and images created within this repository by the [course dev
 
 For more information, see [LICENSE.md](LICENSE.md).
 
-## 📖 References
+## 📖 References/Further Reading
 
 The [following resources](episodes/references_citation.md) were used for reference and inspiration in creating this course content.
