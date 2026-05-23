@@ -18,23 +18,21 @@ exercises: 0
 | Time          | Item                                                      |
 | ------------- | ----------------------------------------------------------|
 | **PART 1: Agile Basics** | 
-| 9:15-9:45     | [Introduction to Agile](https://livemanchesterac.sharepoint.com/:p:/r/sites/UOM-ITS-Research-IT-RSEOperationalExcellence/Shared%20Documents/RSE%20Operational%20Excellence/Agile%20Working%20Group/Agile%20Fundamentals%20Course/Agile%20Fundamentals%20Updated%20Slides%20(Post%20in-person%20Dry%20Run)/Introduction-to-Agile%20(Part%201).pptx?d=wa94ebbcb4d4f40f9830e7c9ba9991309&csf=1&web=1&e=w9oORV)|
+| 9:30-10:00     | [Introduction to Agile](https://livemanchesterac.sharepoint.com/:p:/r/sites/UOM-ITS-Research-IT-RSEOperationalExcellence/Shared%20Documents/RSE%20Operational%20Excellence/Agile%20Working%20Group/Agile%20Fundamentals%20Course/Agile%20Fundamentals%20Updated%20Slides%20(Post%20in-person%20Dry%20Run)/Introduction-to-Agile%20(Part%201).pptx?d=wa94ebbcb4d4f40f9830e7c9ba9991309&csf=1&web=1&e=w9oORV)|
 | **PART 2: Practical Work** |
-| 9:45-9:50     | Setup/Adjustment Time |
-| 9:50-10:50    | [Product Discovery](../episodes/requirements.md) |
-| 10:50-11:05   | Coffee & Questions |
-| 11:05-11:35   | Sprint 1: [Planning](../episodes/sprint_planning.md) |
-| 11:35-11:45   | Sprint 1: [Development Work](../episodes/sprint_development.md) |
-| 11:45-11:55   | Sprint 1: [Review](../episodes/sprint_retro.md) |
-| 11:55-12:05   | Sprint 1: [Retrospective](../episodes/sprint_review.md) |
-| 12:05-12:15   | Catch-up and Questions |
-| 12:15-13:05   | Lunch |
-| 13:05-14:05   | Sprint 2 ([Backlog Refinement](../episodes/backlog_refinement.md) 10 mins, Planning 20 mins, Dev 10 mins, Review & Retro 20 mins) |
-| 14:05-14:15   | Coffee & Questions |
-| 14:15-15:15   | Sprint 3 (Same timings as Sprint 2) |
-| 15:15-15:20   | Quick Break |
-| 15:20-16:20   | Sprint 4 (Same timings as Sprint 2) |
-| 16:20-16:30   | Course Recap & Close |
+| 10:05-10:10     | Setup/Adjustment Time |
+| 10:10-11:10    | [Product Discovery](../episodes/requirements.md) |
+| **11:10-11:20**   | **Coffee & Questions** |
+| 11:20-11:50   | Sprint 1: [Planning](../episodes/sprint_planning.md) |
+| 11:50-12:05   | Sprint 1: [Development Work](../episodes/sprint_development.md) |
+| 12:05-12:25   | Sprint 1: [Review](../episodes/sprint_retro.md) |
+| **12:25-13:15**   | **Lunch & Netwroking** |
+| 13:15-13:30   | Sprint 1: [Retrospective](../episodes/sprint_review.md) |
+| 13:30-14:40   | Sprint 2 ([Backlog Refinement](../episodes/backlog_refinement.md) 10 mins, Planning 20 mins, Dev 15 mins, Review 15 mins, Retro 10 mins) |
+| **14:40-14:50**   | **Coffee & Questions** |
+| 14:50-16:00   | Sprint 3 ([Backlog Refinement](../episodes/backlog_refinement.md) 10 mins, Planning 20 mins, Dev 15 mins, Review 15 mins, Retro 10 mins)  |
+| **16:00-16:07**  | **Quick Break** |
+| 16:07-16:30   | Course Recap & Close |
 
 
 ## Scrum Development Cycle Overview
