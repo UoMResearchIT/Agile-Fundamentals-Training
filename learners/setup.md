@@ -57,11 +57,11 @@ Minecraft Education is _not currently supported on Linux operating systems_.
 
 ### 2. Create an account on Miro
 
-1. Create your account on [Miro](https://miro.com/login/) if you don't have one, so that you can be assigned tasks on the boards, and your participation in the course can be tracked.  If you don't create an account then you will still be able to access the board but anything you do on the board will be difficult to keep track of.
+1. Create your account on [Miro](https://miro.com/login/) if you don't have one, using the email address that you signed up to the course with, so that you can be assigned tasks on the boards, and your participation in the course can be tracked.  If you don't create an account then you will still be able to access the board but anything you do on the board will be difficult to keep track of.
     
-2. Join the [Agile Training UoM team on Miro](https://miro.com/welcomeonboard/RERiaEQ4czdwdDFVL0VTeWxQdUltNXRsMVBCaEdlQWpWZ1lQT28yWERyck9wd2pLaC9XVTJ6VStoMCtoZzJ3WHNVOHRVQ0FkdmxIWVZGUzE5Y3dPd0FHdThMaXB3QkVaK2NiZUVRWDdWdzNkTE5pNXZKYkxHN2x5WlJ5aTNSaHZzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=18847921485) 
+2. The facilitator of your group during the training will then add you to the correct team for the duration of the training.
  
-3. Once your access request has been sent and accepted, you can then click through to the [Agile methods for dRTPs test](https://miro.com/app/board/uXjVGUAP40E=/) board and read up on the instructions for use.
+3. Once your access request has been sent and accepted, you will be able to log in to the board for your training day (which should be labelled with your group and the date of the training) and read up on the instructions for use.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -70,6 +70,11 @@ Minecraft Education is _not currently supported on Linux operating systems_.
 - See Facilitator responsibilities in learner's profile [here](../profiles/profiles.html#facilitator).
 - You need to switch the course from "Learner View" to "Instructor View", you can find the option on the top right corner. In "Instructor View", you will find additional guidance notes for facilitators in each chapter, including step-by-step guidance and extra details to support you.
 
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
 ## 3. Course Organisers Guide
 
-If you are the organiser of this course and require information on how to run it and the necessary requirements, please refer to the Organiser’s Guide [here](../learners/organiser_guide.md).
+If you are a facilitator organiser of this course and require information on how to run it and the necessary requirements for running in-person and online, please refer to the Organiser’s Guide [here](../learners/organiser_guide.md).
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
