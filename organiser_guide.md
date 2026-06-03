@@ -1,4 +1,8 @@
-# Preparing the Learning Environment for In-Person Workshops
+# Preparing the Learning Environment
+
+This page has guides for setting up the in-person learning environment and the online learning environments in Minecraft and Miro.
+
+# In-Person Workshops
 
 This guide explains how to set up the room and materials for an in-person workshop.  
 
@@ -103,3 +107,26 @@ Recommended:
 ## 4. Product Owner's Guide
 
 The PO Guide (which contains the Product Vision and all the details required to perform the PO role effectively) should be shared with individuals performing the PO role. The guide should not be shared directly with course participants. You can find it [here](../learners/po_guide.md).
+
+# Online Workshops
+
+## 1. Creating a Miro board
+
+You will need to follow these steps in order to create a team on Miro which you can then copy a board template into.
+
+- If you don't have one already, [get a Miro account](https://miro.com/signup).
+- Once you have an account, create a team that is named appropriately for the training event e.g. "Agile Training UoM Group D".
+- You will then need to join the [Agile Training UoM backup team](https://miro.com/welcome/NlhrZlp2RHdwRStNS3hwYmZWNWR6MHMveDJydVNJMFUxT1IxOGZGdmNuMkZWR2pHbVhYWVFMMXJwZ3lPZ3VvVWRsQnl3NXNOMU5VMUx2NjZBYnlyVFFHdThMaXB3QkVaK2NiZUVRWDdWdzNMREJiMzNINGVJT3I1bDRRa01sRUJyVmtkMG5hNDA3dVlncnBvRVB2ZXBnPT0hdjE=?share_link_id=748452522239); if this link doesn't work, contact the lead facilitator who should be able to invite you directly via email. (IMPORTANT: you need to do this **after** creating your own team, as otherwise you won't be able to create your own team).
+- Once you have joined this team, you should then be able to move the board called "Agile fundamentals for dRTPs boards" into your team by clicking on the three dots to the right, selecting "Move to Team" and then choosing your team by opening the drop down list.
+- This will remove the board from the backup account; please make a new copy in the backup account with the same name "Agile fundamentals for dRTPs boards" by clicking on the three dots for the "Backup copy" version, selecting Duplicate, and naming it appropriately.
+- Then you should change into your team e.g. "Agile Training UoM Group D", where there should be one board.  Duplicate this board and name it for the date of the training e.g. "Agile fundamentals for dRTPS boards Group D 08.06.26". This is the board you will share with the learners during the training.
+
+## 2. Creating a world in Minecraft
+
+Follow these steps to create a world in Minecraft Education.
+
+- Download Minecraft account as described on the setup page.
+- Once you have logged in successfully, click on "PLAY".
+- Click on "CREATE NEW"; in the options, use the default "Creative" mode and "Peaceful" difficulty, and give your world an appropriate name.
+- Click on "Host" to become the host so that you can share a link.
+- Once you are in the game, open the menu by pressing the **Escape** key, select the right-hand of the two tabs, and click "Share Link" to find the link which you can then share with the learners in your group.
