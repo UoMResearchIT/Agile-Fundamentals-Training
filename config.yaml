@@ -29,7 +29,7 @@ life_cycle: 'stable'
 license: 'CC BY-NC-SA 4.0'
 
 # Link to the source repository for this lesson
-source: 'https://github.com/UoMResearchIT/Agile-Fundamentals-Training/blob/main/citation.md'
+source: 'https://uomresearchit.github.io/Agile-Fundamentals-Training/citation.html'
 
 # Default branch of your lesson
 branch: 'main'
@@ -77,6 +77,7 @@ learners:
 - organiser_guide.md
 - reference.md
 - po_guide.md
+- citation.md
 
 
 
