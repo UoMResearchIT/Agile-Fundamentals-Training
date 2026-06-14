@@ -99,8 +99,8 @@ For more information, see [LICENSE.md](LICENSE.md).
 
 If you use or reference this material, please cite it as follows:
 
-> Agile Fundamentals (University of Manchester), designed and developed by Adina Rahim.
-> Available at: [repository link]
+> Agile Fundamentals (University of Manchester), designed and developed by [Adina Rahim](https://github.com/Adina-Rahim).
+> Available at: https://uomresearchit.github.io/Agile-Fundamentals-Training/index.html
 
 
 ## 📖 References/Further Reading
