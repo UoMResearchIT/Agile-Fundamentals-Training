@@ -105,4 +105,4 @@ If you use or reference this material, please cite it as follows:
 
 ## 📖 References/Further Reading
 
-The [following resources](episodes/references_citation.md) were used for reference and inspiration in creating this course content.
+The [following resources](episodes/references_external.md) were used for reference and inspiration in creating this course content.
