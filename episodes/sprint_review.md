@@ -46,7 +46,7 @@ In a sprint review, the [Scrum Team](../learners/reference.md#scrum-team) and st
 ::::::::::::::::::::::::::::::::::::: 
 
 
-![The Sprint Review meeting](./fig/sprint_review.png){alt='Sprint Review Meeting visualisation from slides'}[Image Source: Agile Methods for RSE, designed and developed by Ann Gledson and Adrian Harwood (private course material, RSE Department, RIT, University of Manchester)]
+![The Sprint Review meeting](./fig/sprint_review.png){alt='Sprint Review Meeting visualisation from slides'}[Image Source: Agile Methods for RSE](../episodes/references_citation.md)
 
 ## 5.3. Conduct a Sprint Review Meeting
 
