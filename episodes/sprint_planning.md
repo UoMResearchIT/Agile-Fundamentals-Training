@@ -57,7 +57,7 @@ Sprint planning should be constrained to no more than two hours for each week of
 
 
 Here is a reminder of the slide that visualises the [Sprint Planning](../learners/reference.md#sprint-planning) meeting. 
-![The Sprint Planning meeting](./fig/sprint_planning_from_slide.png){alt='Sprint Planning visualisation from slides'} [Image Source: Agile Methods for RSE](../episodes/references_citation.md)
+![The Sprint Planning meeting](./fig/sprint_planning_from_slide.png){alt='Sprint Planning visualisation from slides'} [Image Source: Agile Methods for RSE](../episodes/references_external.md)
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -345,7 +345,7 @@ The process so far defining the Sprint Goal, selecting candidate backlog items, 
 
 Referring back to the introductory presentation, we can see that we now have the information required to create the kanban style sprint backlog, as shown below:
 
-![The Sprint Backlog Kanban Board](./fig/sprint_backlog_kanban.png){alt='Kanban Style Sprint Backlog visualisation from slides'} [Image Source: Agile Methods for RSE](../episodes/references_citation.md)
+![The Sprint Backlog Kanban Board](./fig/sprint_backlog_kanban.png){alt='Kanban Style Sprint Backlog visualisation from slides'} [Image Source: Agile Methods for RSE](../episodes/references_external.md)
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
@@ -366,7 +366,7 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
 ::::::::::::::::::::::::::::::::::::
 
 
-![The Sprint Backlog](./fig/sprint_backlog.png){alt='Sprint Backlog visualisation from slides'} [Image Source: Agile Methods for RSE](../episodes/references_citation.md)
+![The Sprint Backlog](./fig/sprint_backlog.png){alt='Sprint Backlog visualisation from slides'} [Image Source: Agile Methods for RSE](../episodes/references_external.md)
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
