@@ -97,7 +97,8 @@ For more information, see [LICENSE.md](LICENSE.md).
 
 ## How to cite this course
 
-Please see the [citation page](https://github.com/UoMResearchIT/Agile-Fundamentals-Training/blob/main/citation.md) for how to reference this course.
+> Rahim, A. (2026). Agile Fundamentals [Training course]. Research IT, University of Manchester.
+> Available at: https://uomresearchit.github.io/Agile-Fundamentals-Training/
 
 ## 📖 References/Further Reading
 

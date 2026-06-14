@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this course, please cite it as below."
+
+title: "Agile Fundamentals"
+version: "1.0.0"
+date-released: 2026-06-14
+
+type: training course
+
+authors:
+  - family-names: Rahim
+    given-names: Adina
+    affiliation: Research IT, University of Manchester
+
+repository-code: https://github.com/UoMResearchIT/Agile-Fundamentals-Training
+url: https://uomresearchit.github.io/Agile-Fundamentals-Training/
+
+license: CC-BY-NC-SA-4.0
