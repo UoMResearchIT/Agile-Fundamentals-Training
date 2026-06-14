@@ -97,10 +97,7 @@ For more information, see [LICENSE.md](LICENSE.md).
 
 ## How to cite this course
 
-Please see the citation page for how to reference this course:
-
-👉 https://github.com/UoMResearchIT/Agile-Fundamentals-Training/blob/main/citation.md
-
+Please see the [citation page](https://github.com/UoMResearchIT/Agile-Fundamentals-Training/blob/main/citation.md) for how to reference this course.
 
 ## 📖 References/Further Reading
 
