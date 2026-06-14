@@ -97,10 +97,9 @@ For more information, see [LICENSE.md](LICENSE.md).
 
 ## How to cite this course
 
-If you use or reference this material, please cite it as follows:
+Please see the citation page for how to reference this course:
 
-> Agile Fundamentals (University of Manchester), designed and developed by [Adina Rahim](https://github.com/Adina-Rahim).
-> Available at: https://uomresearchit.github.io/Agile-Fundamentals-Training/index.html
+👉 https://github.com/UoMResearchIT/Agile-Fundamentals-Training/blob/main/citation.md
 
 
 ## 📖 References/Further Reading
