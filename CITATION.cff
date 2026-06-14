@@ -5,12 +5,12 @@ title: "Agile Fundamentals"
 version: "1.0.0"
 date-released: 2026-06-14
 
+type: training course
+
 authors:
   - family-names: Rahim
     given-names: Adina
-    orcid: https://orcid.org/0000-0003-3235-9977
-
-affiliation: Research IT, University of Manchester
+    affiliation: Research IT, University of Manchester
 
 repository-code: https://github.com/UoMResearchIT/Agile-Fundamentals-Training
 url: https://uomresearchit.github.io/Agile-Fundamentals-Training/
