@@ -1,4 +1,4 @@
-# Agile Fundamentals ([🔗 Access Published Website](https://fluffy-carnival-z2my5yg.pages.github.io/))
+# Agile Fundamentals ([🔗 Access Published Website](https://uomresearchit.github.io/Agile-Fundamentals-Training/))
 
 This lesson uses the [Carpentries Workbench](https://github.com/carpentries/sandpaper-docs/) as a template structure. The content of this lesson is original and not part of The Carpentries Workbench materials.
 
@@ -36,6 +36,10 @@ A typical learner for this course may come from both technical and non-technical
 
 During the course, participants are divided into Scrum teams, each consisting of a Scrum Master and three developers. The Scrum Master and developer roles may be rotated after each sprint, allowing participants to experience different responsibilities within the team.
 
+## 🧩 Course Design & Development
+
+This course is designed and developed by [👤 Adina Rahim](https://github.com/Adina-Rahim).
+
 ## 🤝 Contributing Information
 
 We welcome all contributions to improve this project. Maintainers will do their best to support contributors and respond to questions, issues, or difficulties.
@@ -54,13 +58,10 @@ We use the GitHub flow for contributions:
 Issues labelled ![good_first_issue](https://img.shields.io/badge/-good%20first%20issue-blueviolet.svg) or
 ![help_wanted](https://img.shields.io/badge/-help%20wanted-green.svg) are especially suitable for new contributors and are actively encouraged.
 
-## 🧩 Course Design & Development
-
-This course is designed and developed by [👤 Adina Rahim](https://github.com/Adina-Rahim).
 
 ## 👨‍👩‍👧 Contributors
 
-The following individuals contributed to this course:
+The following individuals contributed to this course at various stages through review, feedback, and implementation support. Their input helped improve and refine the course.
 
 - [Ann Gledson](https://github.com/AnnAnnFryingPan) 
 - [Andrew Gait](https://github.com/andrewgait) 
@@ -68,7 +69,7 @@ The following individuals contributed to this course:
 
 ## 🛠️ Maintainers (Active)
 
-This section records current and past maintainers of this course.
+This section records current maintainers responsible for ongoing updates and repository management.
 
 **2025 - Present**
 
@@ -98,7 +99,7 @@ For more information, see [LICENSE.md](LICENSE.md).
 
 If you use or reference this material, please cite it as follows:
 
-> *Agile Fundamentals*, designed and developed by Adina Rahim.  
+> Agile Fundamentals (University of Manchester), designed and developed by Adina Rahim.
 > Available at: [repository link]
 
 
