@@ -51,8 +51,8 @@ Instead, familiarise yourself with the user story map (USM) and supporting detai
 
 
 
-## 2.1.	Defining the Product
-### 2.1.1.	Product Visioning
+## 3.1.	Defining the Product
+### 3.1.1.	Product Visioning
 In Agile, projects don’t start with long requirement documents. Instead, they begin with a Product Vision. The Product Vision explains the purpose of the product, the value it should deliver, and the people it is intended to serve.
 
 The Product Vision is usually introduced by the [Product Owner](../learners/reference.md#product-owner) at the start of a project to give everyone a shared sense of direction. It is owned by the Product Owner, but shaped together with [stakeholders](../learners/reference.md#stakeholder), customers, and business goals. The vision then acts as a guiding “north star”, helping the team stay focused throughout development.
@@ -89,7 +89,7 @@ While the PO shares the vision, the rest of the team listens actively and notes 
 :::::::::::::::::::::::::::::::::::::
 
 
-## 2.2. Product Backlog Creation as User Story Mapping 
+## 3.2. Product Backlog Creation as User Story Mapping 
 
 At this point, the Product Vision is clear — the why and who of the product — the next step is to move towards the what. We need a structured way of capturing the key insights about:
 
@@ -113,7 +113,7 @@ Here, we want to make backlog creation a joint effort. This approach ensures gen
 Now that we’ve established the importance of a collaborative approach, it’s time to put it into action. In the next section, we’ll explore how a User Story Map is structured. Through practical exercises, you’ll identify user activities, map user stories, and see how these form the foundation of the Product Backlog.
 
 
-### 2.2.1. Structure of User Story Map
+### 3.2.1. Structure of User Story Map
 
 A User Story Map consists of two main layers. The top layer (backbone) displays main user actions, while the bottom layer contains detailed breakdowns of these actions. 
 
@@ -161,7 +161,7 @@ The vertical layout represents the 'depth' of each epic (what it takes to make e
 
 ::::::::::::::::::::::::::::::::::::: 
 
-### 2.2.2. Core Components of User Story Map Structure
+### 3.2.2. Core Components of User Story Map Structure
 
 A User Story Map is composed of several essential elements that, when combined, give a clear and complete picture of your product:
 
@@ -330,7 +330,7 @@ In your teams, have a go at the P.O. role
 :::::::::::::::::::::::::::::::::::::
 
 
-### 2.2.3. Prioritisation of User Stories & Release Planning 
+### 3.2.3. Prioritisation of User Stories & Release Planning 
 
 As so far we have created our User Story Map and identified our User Activities, Epics, and User Stories, in this section we will learn:
 
