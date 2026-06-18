@@ -25,7 +25,7 @@ For detailed learning objectives of this course, please refer to [Learning Objec
 
 ### 🧠 Learning Outcomes
 
-1. Understand the agile workflow, including key ceremonies, inputs, and outputs.  
+1. Understand the agile workflow, including key scrum ceremonies, artefacts, and team.  
 2. Create and manage product backlogs, including epics and user stories.  
 3. Participate effectively in Scrum activities such as sprint planning, review, retrospective, and refinement.  
 4. Apply agile estimation, prioritisation techniques, and iterative delivery practices within a Scrum team.  
@@ -34,7 +34,7 @@ For detailed learning objectives of this course, please refer to [Learning Objec
 
 A typical learner for this course may come from both technical and non-technical dRTP roles, or be anyone new to Agile. The course is suitable for both developers and project managers.
 
-During the course, participants are divided into Scrum teams, each consisting of a Scrum Master and three developers. The Scrum Master and developer roles may be rotated after each sprint, allowing participants to experience different responsibilities within the team.
+During the course, participants are divided into Scrum teams, each consisting of a Scrum Master and three-four developers. The Scrum Master and developer roles may be rotated after each sprint, allowing participants to experience different responsibilities within the team.
 
 ## 🧩 Course Design & Development
 
