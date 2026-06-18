@@ -39,7 +39,7 @@ Prepare thoroughly in advance and use the diagrams to explain concepts visually 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
-## 3.1. Introduction
+## 4.1. Introduction
 
 To recap from previous Chapters, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#21defining-the-product) phase to defining and organising stakeholder needs through the [Product Backlog](../learners/reference.md#product-backlog). You worked with the[Product Owner](../learners/reference.md#product-owner) (P.O.) to translate these insights into clear, prioritised User Stories. Through [Backlog Refinement](../episodes/backlog_refinement.md), you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
 
@@ -68,7 +68,7 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 :::::::::::::::::::::::::::::::::::::
 
 
-## **3.2. Prepare for the Sprint Planning Meeting**
+## **4.2. Prepare for the Sprint Planning Meeting**
 
 > **Note:** _If you are about to plan your **first sprint**, you can skip Section 3.2 and head straight to Section 3.3._
 
@@ -87,7 +87,7 @@ Before you jump into Sprint Planning, take a moment to remember the lessons from
 :::::::::::::::::::::::::::::::::::::
 
 
-## 3.3. Conduct the Sprint Planning Meeting 
+## 4.3. Conduct the Sprint Planning Meeting 
 
 
 In this section, we will take a closer look at the Sprint Planning process, how a Scrum team collaborates to plan a sprint, define what work will be done, and determine how it will be accomplished.
@@ -127,7 +127,7 @@ Without a shared understanding of what “done” means, teams risk planning wor
 
 To avoid this, Scrum teams establish a shared agreement called the Definition of Done (DoD) before committing to sprint work.
 
-### 3.3.0.	Definition of Done (DoD)
+### 4.3.0.	Definition of Done (DoD)
 
 - The Definition of Done includes all of the characteristics and standards an [Increment](../learners/reference.md#increment) needs to meet in order to be released.
 - The DoD should be inspected and adapted at the [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
@@ -175,7 +175,7 @@ Write each activity or condition on a separate sticky note and place them on the
 ::::::::::::::::::::::::::::::::::::: 
 
 
-### 3.3.1.	Define the Sprint Goal
+### 4.3.1.	Define the Sprint Goal
 
 During sprint planning, teams can easily get stuck discussing small details, like which task to do first, who should do it, and how long it will take.
 That’s where the sprint goal helps.
@@ -203,7 +203,7 @@ Following SMART ensures that you set attainable goals that provide measurable re
 
 ![Examples of Sprint Goals for Rental Booking product](./fig/USM-Just-Sprint-Goals.png){alt='Examples of Sprint Goals for Rental Booking product'}
 
-### 3.3.2.	Identify Candidate Backlog Items
+### 4.3.2.	Identify Candidate Backlog Items
 
 Once the Sprint Goal is clear, the next step is to identify the user stories that will help achieve it. The P.O. presents the high-priority items from the product backlog, and the team discusses which ones best support the Sprint Goal. 
 
@@ -236,7 +236,7 @@ As a team, work with your P.O. to define a clear Sprint Goal.
 
 ::::::::::::::::::::::::::::::::::::
 
-### 3.3.3.	Estimate Stories with relative Story Points
+### 4.3.3.	Estimate Stories with relative Story Points
    
 Sprint planning requires some level of [estimation](../learners/reference.md#estimation). A Story point is a number that represents:
 
@@ -334,7 +334,7 @@ As a team, review the Sprint Goal and the identified backlog items against the S
 ::::::::::::::::::::::::::::::::::::
 
 
-### 3.3.4. Create Sprint Backlog & Commit for the Next Sprint
+### 4.3.4. Create Sprint Backlog & Commit for the Next Sprint
 
 The Sprint Backlog is the set of user stories that the team commits to completing in the upcoming sprint and it includes:
 
