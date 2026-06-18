@@ -29,11 +29,11 @@ Prepare thoroughly in advance and explain in your own language or use the diagra
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
-## 5.1. Introduction
+## 6.1. Introduction
 In this episode, you will learn how to prepare for and conduct a [Sprint Review Meeting](../learners/reference.md#sprint-review).
 
 
-## 5.2. Sprint Review Meeting
+## 6.2. Sprint Review Meeting
 
 A sprint review meeting is a fundamental ceremony in Agile development, specifically within the Scrum framework. It marks the end of a sprint, during which the [development team](../learners/reference.md#development-team) delivers a potentially shippable increment of product functionality.
 
@@ -49,7 +49,7 @@ In a sprint review, the [Scrum Team](../learners/reference.md#scrum-team) and st
 ![The Sprint Review meeting](./fig/sprint_review.png){alt='Sprint Review Meeting visualisation from slides'}[Image Source: Agile Methods for RSE](../episodes/references_external.md)
 
 
-## 5.3. Conduct a Sprint Review Meeting
+## 6.3. Conduct a Sprint Review Meeting
 
 Before conducting a sprint review meeting, you need to plan the review in advance. For example, decide which items will be reviewed and discussed. 
 
@@ -94,11 +94,11 @@ Now that you have planned your sprint review meeting, the next step is to unders
 
 We will explore each of these steps in detail and guide you through practical exercises where necessary to experience the sprint review process firsthand.
 
-### 5.3.1.	Demonstration of Completed Work 
+### 6.3.1.	Demonstration of Completed Work 
 
 The development team demonstrates the features completed during the sprint to key stakeholders, including the product owner, customers, and other relevant parties.
 
-### 5.3.2.	Feedback Collection 
+### 6.3.2.	Feedback Collection 
 
 Stakeholders provide feedback on the demonstrated features, enabling the team to adjust and prioritise work effectively in subsequent sprints.
 
@@ -147,7 +147,7 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 ![Unexpected Bug, even after User Story Fully Meets "Acceptance Criteria"](./fig/USM-Example-Complete-new-bug-example-scenario.png){alt='Unexpected Bug even after User Story Fully Meets "Acceptance Criteria"'}
 
   
-### 5.3.3. Revisit the Sprint Goal and Check the Alignment of the Completed Work With the Product Vision
+### 6.3.3. Revisit the Sprint Goal and Check the Alignment of the Completed Work With the Product Vision
 
 During the Sprint Review, the Scrum Team and stakeholders take a close look at how much progress was made toward the sprint goal. They also check whether the work completed fits with the overall product vision. This helps make sure the team is on the right track and that what’s being built is moving the product in the right direction.
 
@@ -173,7 +173,7 @@ During the Sprint Review, the Scrum Team and stakeholders take a close look at h
 :::::::::::::::::::::::::::::::::::::
 
 
-### 5.3.4. Celebration of Achievements
+### 6.3.4. Celebration of Achievements
 
 This provides an opportunity to celebrate the development team's accomplishments and acknowledge their hard work and dedication.
 
@@ -221,7 +221,7 @@ Pay attention during the upcoming sprint. Notice positive contributions, helpful
 :::::::::::::::::::::::::::::::::::::
 
 
-### 5.3.5. Identification of Improvements
+### 6.3.5. Identification of Improvements
 
 Through discussions and observations during the sprint review, areas for improvement in the development process can be identified and addressed in future iterations.
 
