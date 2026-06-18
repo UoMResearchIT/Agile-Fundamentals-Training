@@ -62,6 +62,7 @@ contact: 'adina.rahim@manchester.ac.uk'
 
 # Order of episodes in your lesson
 episodes:
+- learning_objectives.md
 - introduction.md
 - requirements.md
 - sprint_planning.md
