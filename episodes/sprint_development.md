@@ -29,10 +29,10 @@ exercises: 10
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
-## 4.1. Introduction
+## 5.1. Introduction
 During the Sprint Development period, you will complete the work required to finish the [Sprint Backlog](../learners/reference.md#sprint-backlog) Stories selected for the current [Sprint](../learners/reference.md#sprint), in order to achieve the [Sprint Goal](../learners/reference.md#sprint-goal).
 
-## 4.2. Selecting User Stories
+## 5.2. Selecting User Stories
 
 During the Sprint, participants working in Development roles (this may also include the [Scrum Master](../learners/reference.md#scrum-master) and/or  [Product Owner](../learners/reference.md#product-owner) in this course) will select Stories from the Sprint Backlog to work on.
 
@@ -42,7 +42,7 @@ Once a Story is selected:
 - Move the Story from the “To Do” column to the “Doing” column on the Kanban board.
 
 
-### 4.2.1. How many Stories can I put into "In Progress"?
+### 5.2.1. How many Stories can I put into "In Progress"?
 
 In Agile, a WIP (Work-In-Progress) limit controls how many tasks can be worked on at the same time in each stage of the [workflow](../learners/reference.md#kanban-workflow). WIP limits help by:
 
@@ -77,7 +77,7 @@ Similarly for a single person working on a project, a good starting point is to 
 > **Extra Reading:** If you are interested in learning more about WIP limits and related concepts, you can refer to [The Kanban Guide
 for Scrum Teams](https://scrumorg-website-prod.s3.amazonaws.com/drupal/2021-01/01-2021%20Kanban%20Guide.pdf?nexus-file=https%3A%2F%2Fscrumorg-website-prod.s3.amazonaws.com%2Fdrupal%2F2021-01%2F01-2021%2520Kanban%2520Guide.pdf) after the course.
 
-### 4.2.2. Handling Blocked Stories
+### 5.2.2. Handling Blocked Stories
 
 If a Story becomes blocked because the owner (of the Story) is waiting on something:
 
