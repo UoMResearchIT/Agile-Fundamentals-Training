@@ -109,117 +109,119 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 
 ---
+# User Story Map
 
-## 4. User Story Map 
+## Activity 1 — Plan the Neighbourhood
 
+### Epic 1.1 — Define Residential Areas
 
-## 4.1 – City Planner
+| ID    | User Story                                                                                                                                                       | Acceptance Criteria                                                                                                                                                                                                                                                                   | Type                |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| 1.1.1 | **Define Residential Areas** — As a City Planner, I want to define two residential areas so that the neighbourhood has clearly identified locations for housing. | • Two residential areas are clearly defined.<br>• Each area has a visible boundary.<br>• Both areas have space for housing.<br>• Both areas can be connected to the road network.<br>• The two areas are positioned so that required community services can be located to serve both. | Planning/Definition |
 
-### Activity: Design Neighbourhood Structure
+### Epic 1.2 — Define Commercial Space
 
-*Goal: Plan the overall layout of the neighbourhood.*
+| ID    | User Story                                                                                                                                           | Acceptance Criteria                                                                                                                                                                                                                | Type                |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| 1.2.1 | **Define Commercial Area** — As a City Planner, I want to define a commercial area so that the neighbourhood has a suitable location for businesses. | • One clearly defined commercial area exists.<br>• It is separate from residential-only areas.<br>• It can be connected to the main neighbourhood road.<br>• Its location allows businesses to be accessible to the neighbourhood. | Planning/Definition |
 
-#### Epic 1: Plan Zones
+### Epic 1.3 — Define Community Services
 
-| ID    | Title                          | User Story                                                                                    | Acceptance Criteria                                               |
-| ----- | ------------------------------ | --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| 1.1.1 | Create Clearly Defined Zones   | As a City Planner, I want to divide the neighbourhood into clear zones so that the layout is organized. | Zones are visually separated using baseplates or boundary bricks. |
-| 1.1.2 | Ensure All Zones Are Connected | As a City Planner, I want all zones to be connected by roads so no area is isolated.                   | Every zone has at least one road connection.                      |
-
-#### Epic 2: Connect Neighbourhood to City
-
-| ID    | Title                     | User Story                                                       | Acceptance Criteria                               |
-| ----- | ------------------------- | ---------------------------------------------------------------- | ------------------------------------------------- |
-| 1.1.3 | Connect to Main City Road | As a City Planner, I want the neighbourhood connected to a main city road. | At least one wide road connects to the city road. |
-
----
-
-### Activity: Define Road Standards
-
-*Goal: Establish road hierarchy and connectivity.*
-
-#### Epic 1: Main and Internal Roads
-
-| ID    | Title                 | User Story                                                                | Acceptance Criteria                                 |
-| ----- | --------------------- | ------------------------------------------------------------------------- | --------------------------------------------------- |
-| 1.2.1 | Build Wide Main Roads | As a City Planner, I want main roads to be wide so they act as primary connectors. | Main roads are visibly wider than internal roads.   |
-| 1.2.2 | Build Internal Roads  | As a City Planner, I want each zone to have internal roads for access.             | Roads exist within zones and connect to main roads. |
-
-#### Epic 2: Road Efficiency
-
-| ID    | Title                | User Story                                 | Acceptance Criteria                         |
-| ----- | -------------------- | ------------------------------------------ | ------------------------------------------- |
-| 1.2.3 | Avoid Dead-End Zones | As a City Planner, I want zones to avoid dead ends. | Zones have through-roads or multiple exits. |
+| ID    | User Story                                                                                                                                                      | Acceptance Criteria                                                                                                                                                                                                                                                                                                                                        | Type                |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| 1.3.1 | **Define Service Areas** — As a City Planner, I want to identify suitable locations for community services so that residents can access the services they need. | • Suitable locations are identified for the school, park, hospital and bank.<br>• The school location is between the two residential areas.<br>• Service locations allow access from both residential areas.<br>• Service locations can be connected to the road network.<br>• Locations do not conflict with the defined residential or commercial areas. | Planning/Definition |
 
 ---
 
-### Activity: Place Civic Amenities
+# Activity 2 — Connect the Neighbourhood
 
-*Goal: Ensure residents have access to essential services.*
+## Epic 2.1 — Connect to the Existing City
 
-#### Epic 1: Schools and Parks
+| ID    | User Story                                                                                                                                                                 | Acceptance Criteria                                                                                                                                                                                                                                         | Type        |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2.1.1 | **Create Neighbourhood Entrance** — As a City Planner, I want to connect the neighbourhood to the existing city road so that people can enter and leave the neighbourhood. | • The neighbourhood has a clearly identifiable entrance.<br>• The entrance directly connects to the existing city road.<br>• The entrance provides access to the neighbourhood road network.<br>• The neighbourhood is not isolated from the existing city. | Development |
 
-| ID    | Title                       | User Story                                                                             | Acceptance Criteria                                 |
-| ----- | --------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------- |
-| 1.3.1 | Place Schools Between Zones | As a City Planner, I want schools placed between two zones so they serve residents efficiently. | Each school serves exactly two residential zones.   |
-| 1.3.2 | Place Parks                 | As a City Planner, I want parks accessible to all residential zones.                            | Each residential zone has at least one park nearby. |
+## Epic 2.2 — Build the Road Network
 
-#### Epic 2: Hospitals and Banks
-
-| ID    | Title           | User Story                                           | Acceptance Criteria                                         |
-| ----- | --------------- | ---------------------------------------------------- | ----------------------------------------------------------- |
-| 1.3.3 | Place Hospitals | As a City Planner, I want hospitals reachable from all zones. | Every residential zone has access to at least one hospital. |
-| 1.3.4 | Place Banks     | As a City Planner, I want banks available to all residents.   | Every residential zone has access to at least one bank.     |
+| ID    | User Story                                                                                                                                                                                | Acceptance Criteria                                                                                                                                                                                                            | Type        |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| 2.2.1 | **Build Main Neighbourhood Road** — As a City Planner, I want to build a main neighbourhood road from the entrance so that people can travel through the neighbourhood.                   | • The road begins at the neighbourhood entrance.<br>• It provides a route towards the main neighbourhood areas.<br>• It is visibly wider than internal roads.<br>• Internal roads can connect to it.                           | Development |
+| 2.2.2 | **Build Internal Roads** — As a City Planner, I want to build internal roads connecting the neighbourhood areas to the main road so that people can reach homes, services and businesses. | • Internal roads connect to the main neighbourhood road.<br>• Both residential areas are connected.<br>• Community services are connected.<br>• The commercial area is connected.<br>• No main neighbourhood area is isolated. | Development |
 
 ---
 
-## 4.2 – Local Business Owner
+# Activity 3 — Build Residential Areas
 
-### Activity: Place Commercial Buildings
+## Epic 3.1 — Provide Housing
 
-*Goal: Strategically place businesses for visibility and accessibility.*
+| ID    | User Story                                                                                                                  | Acceptance Criteria                                                                                                                                                                                                                          | Type        |
+| ----- | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 3.1.1 | **Add Homes** — As a City Planner, I want to add homes to the residential areas so that the neighbourhood provides housing. | • Homes are placed within the defined residential areas.<br>• Homes are connected to the road network.<br>• Homes can be distributed across both residential areas.<br>• The residential areas can accommodate the required number of homes. | Development |
 
-#### Epic 1: Initial Placement
+## Epic 3.2 — Maintain Housing Consistency
 
-| ID    | Title                     | User Story                                                          | Acceptance Criteria                             |
-| ----- | ------------------------- | ------------------------------------------------------------------- | ----------------------------------------------- |
-| 2.1.1 | Place Shops on Main Roads | As a Local Business Owner, I want shops along main roads so they are easy to find.  | Shops are adjacent to wide roads.               |
-| 2.1.2 | Cluster Shops Together    | As a Local Business Owner, I want shops grouped together to form a commercial area. | Shops are placed next to each other.            |
-| 2.1.3 | Separate Shops from Homes | As a Local Business Owner, I want shops kept out of residential zones.              | Shops are not placed in residential-only zones. |
-
-#### Epic 2: Expansion & Standards
-
-| ID    | Title                          | User Story                                          | Acceptance Criteria                        |
-| ----- | ------------------------------ | --------------------------------------------------- | ------------------------------------------ |
-| 2.2.1 | Add Shops Consistently         | As a Local Business Owner, I want new shops to match existing ones. | All shops follow the same design.          |
-| 2.2.2 | Keep Shops Road-Accessible     | As a Local Business Owner, I want every shop to touch a road.       | Each shop is directly connected to a road. |
-| 2.2.3 | Maintain Commercial Boundaries | As a Local Business Owner, I want clear commercial boundaries.      | Commercial zones are visually marked.      |
+| ID    | User Story                                                                                                                                                                      | Acceptance Criteria                                                                                                                                                                                                                                           | Type                |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| 3.2.1 | **Keep Housing Consistent** — As a City Planner, I want the residential areas to have consistent housing so that the neighbourhood provides an organised distribution of homes. | • Homes in both residential areas use the same basic housing design.<br>• Both residential areas contain the required number of homes.<br>• Housing is distributed within the defined areas.<br>• The final arrangement is visually consistent and organised. | Quality/Consistency |
 
 ---
 
-## 4.3 – Citizen
+# Activity 4 — Provide Community Services
 
-### Activity: Live in Organized Residential Areas
+## Epic 4.1 — Provide Education Services
 
-*Goal: Ensure fair, structured housing.*
+| ID    | User Story                                                                                                                                  | Acceptance Criteria                                                                                                                                                                                            | Type        |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 4.1.1 | **Place School** — As a City Planner, I want to place a school between the residential areas so that both areas can access the same school. | • One school is provided.<br>• The school is positioned between the two residential areas.<br>• Both residential areas have a connected route to the school.<br>• The school is connected to the road network. | Development |
 
-#### Epic 1: Housing Structure
+## Epic 4.2 — Provide Community Spaces
 
-| ID    | Title                    | User Story                                           | Acceptance Criteria                      |
-| ----- | ------------------------ | ---------------------------------------------------- | ---------------------------------------- |
-| 3.1.1 | Live in Identical Houses | As a Citizen, I want houses in my zone to be identical.  | All houses use the same Lego/Minecraft model.      |
-| 3.1.2 | Equal Housing Per Zone   | As a Citizen, I want equal housing density across zones. | Each zone has the same number of houses. |
+| ID    | User Story                                                                                                                                         | Acceptance Criteria                                                                                                                                                                          | Type        |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 4.2.1 | **Place Park** — As a City Planner, I want to provide a park that residents can access so that the neighbourhood includes outdoor community space. | • At least one park is provided.<br>• The park is accessible from both residential areas.<br>• The park is connected to the neighbourhood layout.<br>• The park is visually distinguishable. | Development |
 
-#### Epic 2: Civic Access
+## Epic 4.3 — Provide Health Services
 
-| ID    | Title                      | User Story                                               | Acceptance Criteria                                         |
-| ----- | -------------------------- | -------------------------------------------------------- | ----------------------------------------------------------- |
-| 3.1.3 | Share Schools Across Zones | As a Citizen, I want schools shared between zones.           | One school serves exactly two zones.                        |
-| 3.2.1 | Access Schools             | As a Citizen, I want schools placed between zones.           | Schools sit at zone boundaries.                             |
-| 3.2.2 | Limit School Coverage      | As a Citizen, I want no school to serve more than two zones. | Each school connects to only two zones.                     |
-| 3.2.4 | Access Parks               | As a Citizen, I want parks nearby.                           | Every residential zone has access to at least one park.     |
-| 3.2.5 | Access Hospitals           | As a Citizen, I want hospitals accessible.                   | Every residential zone has access to at least one hospital. |
-| 3.2.6 | Access Banks               | As a Citizen, I want banks accessible.                       | Every residential zone has access to at least one bank.     |
+| ID    | User Story                                                                                                                                                     | Acceptance Criteria                                                                                                                                                                                  | Type        |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 4.3.1 | **Place Hospital** — As a City Planner, I want to provide a hospital that residents can access so that the neighbourhood includes an essential health service. | • At least one hospital is provided.<br>• The hospital is accessible from both residential areas.<br>• The hospital is connected to the road network.<br>• The hospital is visually distinguishable. | Development |
+
+## Epic 4.4 — Provide Financial Services
+
+| ID    | User Story                                                                                                                                                | Acceptance Criteria                                                                                                                                                                  | Type        |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| 4.4.1 | **Place Bank** — As a City Planner, I want to provide a bank that residents can access so that the neighbourhood includes an essential financial service. | • At least one bank is provided.<br>• The bank is accessible from both residential areas.<br>• The bank is connected to the road network.<br>• The bank is visually distinguishable. | Development |
+
+---
+
+# Activity 5 — Create Commercial Area
+
+## Epic 5.1 — Provide Business Space
+
+| ID    | User Story                                                                                                                                           | Acceptance Criteria                                                                                                                                                                                                            | Type        |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| 5.1.1 | **Place Shops** — As a City Planner, I want to place shops beside the main neighbourhood road so that the commercial area is visible and accessible. | • Shops are placed within the defined commercial area.<br>• Shops are positioned beside the main neighbourhood road.<br>• Shops are accessible from the road network.<br>• Shops are not placed within residential-only areas. | Development |
+
+## Epic 5.2 — Maintain Commercial Consistency
+
+| ID    | User Story                                                                                                                                             | Acceptance Criteria                                                                                                                                                                                                            | Type                |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------- |
+| 5.2.1 | **Keep Shops Consistent** — As a City Planner, I want shops to use a consistent design so that the commercial area is organised and easy to recognise. | • Shops use the same basic design.<br>• Shops are grouped within the commercial area.<br>• Shops are consistently positioned along the main road.<br>• The commercial area is visually distinguishable from residential areas. | Quality/Consistency |
+
+
+### Activity 6 — Validate the Neighbourhood
+
+#### Epic 6.1 — Assess Infrastructure
+
+| ID    | User Story                                                                                                                                             | Acceptance Criteria                                                                                                                                                                                                                                                                                                             | Type       |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| 6.1.1 | **Check Connectivity** — As a City Planner, I want to check that the neighbourhood is connected so that people can travel between the different areas. | • The neighbourhood connects to the existing city road.<br>• The entrance connects to the main neighbourhood road.<br>• Internal roads connect the main neighbourhood areas.<br>• Residential areas are connected.<br>• Community services are connected.<br>• The commercial area is connected.<br>• No main area is isolated. | Validation |
+
+#### Epic 6.2 — Assess Accessibility
+
+| ID    | User Story                                                                                                                                                           | Acceptance Criteria                                                                                                                                                                                                                                                                               | Type       |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| 6.2.1 | **Check Service Access** — As a City Planner, I want to check that residents can access essential services so that the neighbourhood meets the current requirements. | • Both residential areas have access to the school.<br>• Both residential areas have access to the park.<br>• Both residential areas have access to the hospital.<br>• Both residential areas have access to the bank.<br>• Access is possible through the neighbourhood layout and road network. | Validation |
 
 ---
 
