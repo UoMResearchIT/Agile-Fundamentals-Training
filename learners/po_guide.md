@@ -72,7 +72,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ---
 
-# 3. Core City Rules
+## 3. Core City Rules
 
 ## Zoning Rules
 
@@ -116,7 +116,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 * Amenities of the same type should use a consistent design and footprint and be visually distinguishable.
 
 ---
-# User Story Map
+## 4. User Story Map
 
 ``` text
 
@@ -155,15 +155,15 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ---
 
-# Activity 2 — Connect the Neighbourhood
+## Activity 2 — Connect the Neighbourhood
 
-## Epic 2.1 — Connect to the Existing City
+### Epic 2.1 — Connect to the Existing City
 
 | ID    | User Story                                                                                                                                                                 | Acceptance Criteria                                                                                                                                                                                                                                      | Type        |
 | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | 2.1.1 | **Create Neighbourhood Entrance** — As a City Planner, I want to connect the neighbourhood to the existing city road so that people can enter and leave the neighbourhood. | • The neighbourhood has a clearly identifiable entrance.<br>• The entrance directly connects to the existing city road.<br>• The entrance provides access to the main neighbourhood road.<br>• The neighbourhood is not isolated from the existing city. | Development |
 
-## Epic 2.2 — Build the Road Network
+### Epic 2.2 — Build the Road Network
 
 | ID    | User Story                                                                                                                                                                                | Acceptance Criteria                                                                                                                                                                                                                                             | Type        |
 | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
@@ -172,15 +172,15 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ---
 
-# Activity 3 — Build Residential Areas
+## Activity 3 — Build Residential Areas
 
-## Epic 3.1 — Provide Housing
+### Epic 3.1 — Provide Housing
 
 | ID    | User Story                                                                                                                  | Acceptance Criteria                                                                                                                                                                                                                                                                                       | Type        |
 | ----- | --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | 3.1.1 | **Add Homes** — As a City Planner, I want to add homes to the residential areas so that the neighbourhood provides housing. | • Each residential area has **8 homes**.<br>• All homes are placed within their defined residential area.<br>• All homes within the same residential area use the **same colour** and have the **same number of floors**.<br>• All homes use the same basic design and are connected to the road network. | Development |
 
-## Epic 3.2 — Maintain Housing Consistency
+### Epic 3.2 — Maintain Housing Consistency
 
 | ID    | User Story                                                                                                                                                                      | Acceptance Criteria                                                                                                                                                                                                                                                                     | Type                |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
@@ -188,27 +188,27 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ---
 
-# Activity 4 — Provide Community Services
+## Activity 4 — Provide Community Services
 
-## Epic 4.1 — Provide Education Services
+### Epic 4.1 — Provide Education Services
 
 | ID    | User Story                                                                                                                                             | Acceptance Criteria                                                                                                                                                                                 | Type        |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | 4.1.1 | **Place Schools** — As a City Planner, I want to provide schools that serve the residential areas so that residents have access to education services. | • **Two schools** are provided.<br>• Each school serves **two residential areas**.<br>• Each residential area has a connected route to a school.<br>• Each school is connected to the road network. | Development |
 
-## Epic 4.2 — Provide Community Spaces
+### Epic 4.2 — Provide Community Spaces
 
 | ID    | User Story                                                                                                                                                            | Acceptance Criteria                                                                                                                                                                                                                       | Type        |
 | ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | 4.2.1 | **Place Parks** — As a City Planner, I want to provide parks that serve the residential areas so that the neighbourhood includes accessible outdoor community spaces. | • **Two parks** are provided.<br>• Each park serves **two residential areas**.<br>• Each residential area has a connected route to a park.<br>• Each park is connected to the neighbourhood road network and is visually distinguishable. | Development |
 
-## Epic 4.3 — Provide Health Services
+### Epic 4.3 — Provide Health Services
 
 | ID    | User Story                                                                                                                                                        | Acceptance Criteria                                                                                                                                                                                                                         | Type        |
 | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | 4.3.1 | **Place Hospitals** — As a City Planner, I want to provide hospitals that serve the residential areas so that residents have access to essential health services. | • **Two hospitals** are provided.<br>• Each hospital serves **two residential areas**.<br>• Each residential area has a connected route to a hospital.<br>• Each hospital is connected to the road network and is visually distinguishable. | Development |
 
-## Epic 4.4 — Provide Financial Services
+### Epic 4.4 — Provide Financial Services
 
 | ID    | User Story                                                                                                                                                   | Acceptance Criteria                                                                                                                                                                                                         | Type        |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
@@ -216,15 +216,15 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ---
 
-# Activity 5 — Create Commercial Area
+## Activity 5 — Create Commercial Area
 
-## Epic 5.1 — Provide Business Space
+### Epic 5.1 — Provide Business Space
 
 | ID    | User Story                                                                                                                                           | Acceptance Criteria                                                                                                                                                                                                          | Type        |
 | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | 5.1.1 | **Place Shops** — As a City Planner, I want to place shops beside the main neighbourhood road so that the commercial area is visible and accessible. | • Shops are placed within the defined commercial area.<br>• Shops are positioned beside the **main neighbourhood road**.<br>• All shops directly connect to a road.<br>• Shops are not placed within residential-only areas. | Development |
 
-## Epic 5.2 — Maintain Commercial Consistency
+### Epic 5.2 — Maintain Commercial Consistency
 
 | ID    | User Story                                                                                                                                             | Acceptance Criteria                                                                                                                                                                                                            | Type                |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------- |
@@ -232,15 +232,15 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ---
 
-# Activity 6 — Validate the Neighbourhood
+## Activity 6 — Validate the Neighbourhood
 
-## Epic 6.1 — Assess Infrastructure
+### Epic 6.1 — Assess Infrastructure
 
 | ID    | User Story                                                                                                                                             | Acceptance Criteria                                                                                                                                                                                                                                                                                                                 | Type       |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | 6.1.1 | **Check Connectivity** — As a City Planner, I want to check that the neighbourhood is connected so that people can travel between the different areas. | • The neighbourhood connects to the existing city road.<br>• The main neighbourhood road provides a **continuous route through the neighbourhood**.<br>• All four residential areas, community services and the commercial area are connected to the road network.<br>• No main neighbourhood area is isolated or forms a dead end. | Validation |
 
-## Epic 6.2 — Assess Accessibility
+### Epic 6.2 — Assess Accessibility
 
 | ID    | User Story                                                                                                                                                           | Acceptance Criteria                                                                                                                                                                                    | Type       |
 | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
@@ -304,7 +304,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 ```
 ---
 
-## 5. Backlog Refinement — Stories to Split
+## 6. Backlog Refinement — Stories to Split
 
 Before release planning, review the Product Backlog and identify stories that are too large to deliver as a single increment.
 
@@ -371,7 +371,7 @@ Split into:
 
 ---
 
-## 6. Release Plan
+## 7. Release Plan
 
 ### MVP — Core Neighbourhood Layout
 
