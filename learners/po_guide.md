@@ -118,8 +118,6 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 ---
 # User Story Map
 
-# User Story Map
-
 ## Activity 1 — Plan the Neighbourhood
 
 ### Epic 1.1 — Define Residential Areas
