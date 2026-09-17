@@ -156,7 +156,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 | ID    | User Story                                                                                                                  | Acceptance Criteria                                                                                                                                                                                                                          | Type        |
 | ----- | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| 3.1.1 | **Add Homes** — As a City Planner, I want to add homes to the residential areas so that the neighbourhood provides housing. | • Homes are placed within the defined residential areas.<br>• Homes are connected to the road network.<br>• Homes can be distributed across both residential areas.<br>• The residential areas can accommodate the required number of homes. | Development |
+| 3.1.1 | **Add Homes** — As a City Planner, I want to add homes to the residential areas so that the neighbourhood provides housing. | • Each residential area has **4 homes**.<br>• All homes are placed within the defined residential areas.<br>• All homes use the **same colour**.<br>• All homes have the **same number of floors**.<br>• All homes have the **same basic design**.<br>• All homes are connected to the road network. | Development |
 
 ## Epic 3.2 — Maintain Housing Consistency
 
