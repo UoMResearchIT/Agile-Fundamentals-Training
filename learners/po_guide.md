@@ -50,43 +50,25 @@ Planning a new neighbourhood requires decisions about where homes, services, com
 UrbanBuild PLC wants to explore and review the proposed neighbourhood design before real-life construction takes place. A simple, visual and easily changeable prototype will allow the City Planner to explore different layouts, identify issues and refine the design through short development cycles and stakeholder feedback.
 
 
-## 2. Personas
-
----
-
-> **Note for PO:** Avoid explicitly stating which persona is primary or secondary. Allow participants to uncover this by asking questions. This helps them learn how to elicit requirements, think critically, and gain confidence in understanding stakeholder needs without relying on given answers.
+## 2. Personas/Users and Stakeholders
 
 
-### City Planner (Primary)
-Responsible for:
-
-- Ensuring the required zones are well positioned
-- Designing roads
-- Ensuring connectivity
-- Linking the neighbourhood to the main city
-- Planning civic amenities such as schools, parks, hospitals, and banks
+> **Note for PO:** Do not explicitly tell participants who the persona and stakeholders are. Encourage them to identify this themselves by asking questions about who will use the product, who has needs or interests in the product, and who will provide feedback etc.
 
 
+| Role                                     | Description                                                                                                   |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| **City Planner — Persona**               | Works for UrbanBuild PLC and uses the prototype to plan, explore, review and refine the neighbourhood design. |
+| **Citizens — Stakeholders**              | Represent the needs and perspectives of people who will live in the neighbourhood.                            |
+| **Local Business Owners — Stakeholders** | Represent the needs and perspectives of businesses that will operate in the neighbourhood.                    |
 
-> **Note for PO:** _In case people ask why the Planner is designated as the primary persona rather than the Citizen or local Business owner, here is the justification:_
-> 
-> - The Planner is the key role because they use the prototype and are responsible for ensuring compliance with the needs and regulations of residents and local business owners.
-> - Since the main zones and skeleton (which the Planner requires) won’t exist, it would be unclear how citizen stakeholders could provide feedback, or how local business owner representatives could decide where to place their shops near roads, etc.
+The **Product Owner** is a Scrum role responsible for maximising product value and managing the Product Backlog. The Product Owner works with the City Planner and stakeholders to understand product needs and feedback.
+
+The **City Planner is the user/persona of the prototype**, so user stories are written from the City Planner's perspective.
+
+Citizens and Local Business Owners are **stakeholders rather than additional personas**. Their needs inform the requirements for the prototype but do not need to be represented as separate user stories.
 
 
-
-### Local Business Owner (Secondary)
-Responsible for:
-
-- Representing the businesses that will open shops or markets in the city
-- Ensuring shops / businesses are well placed.
-
-### Citizen (Secondary)
-Responsible for:
-
-- Representing the citizens who will eventually be living in residential zones in the neighbourhood
-- Ensuring housing fairness
-- Ensuring shared civic buildings, parks, hospitals, banks, and markets are accessible.
 
 ---
 
