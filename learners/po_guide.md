@@ -289,33 +289,128 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
                                            v
                                   EXISTING CITY ROAD
 ```
+---
 
-## 5. Release Plan
+## 5. Backlog Refinement — Stories to Split
 
-### MVP – Core Neighbourhood Layout
+Before release planning, review the Product Backlog and identify stories that are too large to deliver as a single increment.
 
-**Release Goal** (SMART)
-Build a fully connected neighbourhood with clearly defined zones, main and internal roads, residential housing, schools, parks, and initial shops along main roads so participants can start exploring basic urban planning and business placement in the first sprint.
+For this exercise, split the following stories into smaller user stories. The original story is replaced by the smaller stories and is not separately assigned to a release.
 
-* **City Planner:** 1.1.1, 1.1.2, 1.1.3, 1.2.1, 1.2.2, 1.3.1, 1.3.2, 1.3.3, 1.3.4
-* **Local Business Owner:** 2.1.1
-* **Citizen:** 3.1.1, 3.1.2, 3.2.1, 3.2.4, 3.2.5, 3.2.6
+### 3.1.1 Add Homes
 
-### Release 2 – Standards & Consistency
+Split into:
 
-**Release Goal** (SMART)
-Standardize road layouts and zoning rules, optimize school coverage, and organize commercial areas into clusters so every residential zone has fair access to essential civic amenities and shops are visually grouped and separated from homes by the end of the second sprint.
+* **3.1.1a Add One Home** — Add one home to demonstrate the basic housing capability.
+* **3.1.1b Add Additional Homes** — Extend the housing in the residential areas.
+* **3.1.1c Complete Residential Housing** — Complete the required 8 homes in each residential area.
 
-* **City Planner:** 1.2.3
-* **Local Business Owner:** 2.1.2, 2.1.3
-* **Citizen:** 3.1.3, 3.2.2
+### 4.1.1 Place Schools
 
+Split into:
 
-### Release 3 – Balanced Expansion
+* **4.1.1a Place One School**
+* **4.1.1b Place Second School**
 
-**Release Goal** (SMART)
-Finalize the commercial areas by enforcing consistent shop design, road accessibility, and clear commercial boundaries, while maintaining connectivity, housing consistency, and civic accessibility in the final sprint.
+### 4.2.1 Place Parks
 
-* **City Planner:** Any further zone adjustments following same planning rules
-* **Local Business Owner:** 2.2.1, 2.2.2, 2.2.3
-* **Citizen:** (no additional stories; focus is on maintenance of previous civic access)
+Split into:
+
+* **4.2.1a Place One Park**
+* **4.2.1b Place Second Park**
+
+### 4.3.1 Place Hospitals
+
+Split into:
+
+* **4.3.1a Place One Hospital**
+* **4.3.1b Place Second Hospital**
+
+### 4.4.1 Place Banks
+
+Split into:
+
+* **4.4.1a Place One Bank**
+* **4.4.1b Place Second Bank**
+
+### 5.1.1 Place Shops
+
+Split into:
+
+* **5.1.1a Place One Shop** — Place an initial shop in the commercial area.
+* **5.1.1b Add Further Shops** — Extend the commercial area with additional shops.
+
+### 3.2.1 Keep Housing Consistent
+
+Split into:
+
+* **3.2.1a Apply Consistent Design to Initial Homes**
+* **3.2.1b Apply Consistent Design Across All Housing**
+
+### 5.2.1 Keep Shops Consistent
+
+Split into:
+
+* **5.2.1a Standardise Shop Design**
+* **5.2.1b Complete the Commercial Area**
+
+> **Important:** Once a story is split, the original story is replaced by the smaller stories for release planning. Do not assign both the original and split stories to releases.
+
+---
+
+## 6. Release Plan
+
+### MVP — Core Neighbourhood Layout
+
+**MVP Definition**
+
+The MVP is the smallest complete version that demonstrates the core value of the product and allows the City Planner to explore the neighbourhood and provide feedback.
+
+**Release Goal**
+
+Create a small but complete neighbourhood prototype in the first sprint, with basic housing, services, shops and connected roads.
+
+**Stories included in the MVP:**
+
+* **1.1.1 Define Residential Areas**
+* **1.2.1 Define Commercial Area**
+* **1.3.1 Define Service Areas**
+* **2.1.1 Create Neighbourhood Entrance**
+* **2.2.1 Build Main Neighbourhood Road**
+* **2.2.2 Build Internal Roads**
+* **3.1.1a Add One Home**
+* **4.1.1a Place One School**
+* **4.2.1a Place One Park**
+* **4.3.1a Place One Hospital**
+* **4.4.1a Place One Bank**
+* **5.1.1a Place One Shop**
+* **6.1.1 Check Connectivity**
+* **6.2.1 Check Service Access**
+
+### Release 2 — Expand the Neighbourhood
+
+**Release Goal**
+
+Extend the MVP to meet the full neighbourhood requirements and improve consistency.
+
+**Stories included:**
+
+* **3.1.1b Add Additional Homes**
+* **3.1.1c Complete Residential Housing**
+* **3.2.1a Apply Consistent Design to Initial Homes**
+* **3.2.1b Apply Consistent Design Across All Housing**
+* **4.1.1b Place Second School**
+* **4.2.1b Place Second Park**
+* **4.3.1b Place Second Hospital**
+* **4.4.1b Place Second Bank**
+* **5.1.1b Add Further Shops**
+* **5.2.1a Standardise Shop Design**
+* **5.2.1b Complete the Commercial Area**
+* **6.1.1 Check Connectivity**
+* **6.2.1 Check Service Access**
+
+### Release 3 — Refine Based on Feedback
+
+Use feedback from the City Planner and stakeholders to identify and prioritise further changes.
+
+New or changed stories should be added to the Product Backlog based on what is learned from the previous releases.
