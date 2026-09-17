@@ -154,9 +154,10 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ## Epic 3.1 — Provide Housing
 
-| ID    | User Story                                                                                                                  | Acceptance Criteria                                                                                                                                                                                                                          | Type        |
-| ----- | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| 3.1.1 | **Add Homes** — As a City Planner, I want to add homes to the residential areas so that the neighbourhood provides housing. | • Each residential area has **4 homes**.<br>• All homes are placed within the defined residential areas.<br>• All homes use the **same colour**.<br>• All homes have the **same number of floors**.<br>• All homes have the **same basic design**.<br>• All homes are connected to the road network. | Development |
+| ID    | User Story                                                                                                                  | Acceptance Criteria                                                                                                                                                                                                                                                                                                                                                                                                                                                 | Type        |
+| ----- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 3.1.1 | **Add Homes** — As a City Planner, I want to add homes to the residential areas so that the neighbourhood provides housing. | • Each residential area has **8 homes**.<br>• All 8 homes in each residential area are placed within its defined residential boundary.<br>• All homes within the same residential area use the **same colour** (e.g. all homes in Residential Area 1 are yellow).<br>• All homes within the same residential area have the **same number of floors**.<br>• All homes use the **same basic design**.<br>• All homes are connected to the neighbourhood road network. | Development |
+
 
 ## Epic 3.2 — Maintain Housing Consistency
 
@@ -170,29 +171,28 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ## Epic 4.1 — Provide Education Services
 
-| ID    | User Story                                                                                                                                  | Acceptance Criteria                                                                                                                                                                                            | Type        |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| 4.1.1 | **Place School** — As a City Planner, I want to place a school between the residential areas so that both areas can access the same school. | • One school is provided.<br>• The school is positioned between the two residential areas.<br>• Both residential areas have a connected route to the school.<br>• The school is connected to the road network. | Development |
+| ID    | User Story                                                                                                                                             | Acceptance Criteria                                                                                                                                                                                                                                                                                            | Type        |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 4.1.1 | **Place Schools** — As a City Planner, I want to provide schools that serve the residential areas so that residents have access to education services. | • **Two schools** are provided.<br>• Each school serves **two residential areas**.<br>• Each of the four residential areas has a connected route to a school.<br>• Each school is connected to the road network.<br>• The two schools are positioned so that the residential areas they serve can access them. | Development |
 
 ## Epic 4.2 — Provide Community Spaces
 
-| ID    | User Story                                                                                                                                         | Acceptance Criteria                                                                                                                                                                          | Type        |
-| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| 4.2.1 | **Place Park** — As a City Planner, I want to provide a park that residents can access so that the neighbourhood includes outdoor community space. | • At least one park is provided.<br>• The park is accessible from both residential areas.<br>• The park is connected to the neighbourhood layout.<br>• The park is visually distinguishable. | Development |
+| ID    | User Story                                                                                                                                                            | Acceptance Criteria                                                                                                                                                                                                                                                 | Type        |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 4.2.1 | **Place Parks** — As a City Planner, I want to provide parks that serve the residential areas so that the neighbourhood includes accessible outdoor community spaces. | • **Two parks** are provided.<br>• Each park serves **two residential areas**.<br>• Each of the four residential areas has a connected route to a park.<br>• Each park is connected to the neighbourhood road network.<br>• The parks are visually distinguishable. | Development |
 
 ## Epic 4.3 — Provide Health Services
 
-| ID    | User Story                                                                                                                                                     | Acceptance Criteria                                                                                                                                                                                  | Type        |
-| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| 4.3.1 | **Place Hospital** — As a City Planner, I want to provide a hospital that residents can access so that the neighbourhood includes an essential health service. | • At least one hospital is provided.<br>• The hospital is accessible from both residential areas.<br>• The hospital is connected to the road network.<br>• The hospital is visually distinguishable. | Development |
+| ID    | User Story                                                                                                                                                        | Acceptance Criteria                                                                                                                                                                                                                                                       | Type        |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 4.3.1 | **Place Hospitals** — As a City Planner, I want to provide hospitals that serve the residential areas so that residents have access to essential health services. | • **Two hospitals** are provided.<br>• Each hospital serves **two residential areas**.<br>• Each of the four residential areas has a connected route to a hospital.<br>• Each hospital is connected to the road network.<br>• The hospitals are visually distinguishable. | Development |
 
 ## Epic 4.4 — Provide Financial Services
 
-| ID    | User Story                                                                                                                                                | Acceptance Criteria                                                                                                                                                                  | Type        |
-| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
-| 4.4.1 | **Place Bank** — As a City Planner, I want to provide a bank that residents can access so that the neighbourhood includes an essential financial service. | • At least one bank is provided.<br>• The bank is accessible from both residential areas.<br>• The bank is connected to the road network.<br>• The bank is visually distinguishable. | Development |
+| ID    | User Story                                                                                                                                                   | Acceptance Criteria                                                                                                                                                                                                                                   | Type        |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 4.4.1 | **Place Banks** — As a City Planner, I want to provide banks that serve the residential areas so that residents have access to essential financial services. | • **Two banks** are provided.<br>• Each bank serves **two residential areas**.<br>• Each of the four residential areas has a connected route to a bank.<br>• Each bank is connected to the road network.<br>• The banks are visually distinguishable. | Development |
 
----
 
 # Activity 5 — Create Commercial Area
 
@@ -224,6 +224,63 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 | 6.2.1 | **Check Service Access** — As a City Planner, I want to check that residents can access essential services so that the neighbourhood meets the current requirements. | • Both residential areas have access to the school.<br>• Both residential areas have access to the park.<br>• Both residential areas have access to the hospital.<br>• Both residential areas have access to the bank.<br>• Access is possible through the neighbourhood layout and road network. | Validation |
 
 ---
+
+## 5. Rough Visual Layout
+
+                         EXISTING CITY ROAD
+========================================================================
+                              |
+                              v
+                       [ NEIGHBOURHOOD ]
+                          [ ENTRANCE ]
+                              |
+                              v
+        =================================================================
+        |                 MAIN NEIGHBOURHOOD ROAD                       |
+        |                                                               |
+        |                                                               |
+        |   +-----------+   +-----------+   +-----------+   +-----------+
+        |   | RESIDENTIAL|   | RESIDENTIAL|   | RESIDENTIAL|   | RESIDENTIAL|
+        |   |    AREA 1 |   |    AREA 2 |   |    AREA 3 |   |    AREA 4 |
+        |   |  4 HOMES  |   |  4 HOMES  |   |  4 HOMES  |   |  4 HOMES  |
+        |   +-----+-----+   +-----+-----+   +-----+-----+   +-----+-----+
+        |         |               |               |               |
+        |         +-------+-------+               +-------+-------+
+        |                 |                               |
+        |                 v                               v
+        |        +-------------------+           +-------------------+
+        |        |    SERVICE HUB 1  |           |    SERVICE HUB 2  |
+        |        |                   |           |                   |
+        |        | SCHOOL 1          |           | SCHOOL 2          |
+        |        | PARK 1            |           | PARK 2            |
+        |        | HOSPITAL 1        |           | HOSPITAL 2        |
+        |        | BANK 1            |           | BANK 2            |
+        |        +---------+---------+           +---------+---------+
+        |                  |                               |
+        |                  +---------------+---------------+
+        |                                  |
+        |                                  v
+        |                         +-------------------+
+        |                         | COMMERCIAL AREA   |
+        |                         |  SHOPS / BUSINESS |
+        |                         +-------------------+
+        |                                  |
+        |                                  |
+        +----------------------------------+----------------------------+
+                                           |
+                                           |
+                                           v
+                              BACK TO MAIN ROAD / EXIT
+                                           |
+                                           |
+        =================================================================
+                              MAIN ROAD LOOP
+        =================================================================
+                                           |
+                                           v
+                                  EXISTING CITY ROAD
+
+
 
 ## 5. Release Plan
 
