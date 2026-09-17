@@ -37,30 +37,17 @@ You do **not** need to implement everything described here.
 
 ### Vision Statement
 
-> UrbanBuild PLC wants your team to build a structured, Lego/Minecraft city neighbourhood, where they (as Stakeholders) can view prototypes, so that:
-> 
-> - A **City Planner** can visualise the neighbourhood zones;
-> - A **Local Business Owner representative** can visualise the strategic placement of shops and other businesses; 
-> - A **Citizen** (representative of all citizens) can visualise a conveniently designed residential neighbourhood and connected amenities.
+> UrbanBuild PLC wants to develop a structured Lego/Minecraft city neighbourhood prototype that allows a City Planner to explore, review and refine a proposed neighbourhood design before further development takes place.
+
+> The prototype should help create a well-organised, connected neighbourhood that considers the needs of citizens and local businesses.
+
+> The product will be developed incrementally in short sprints, allowing the team to review progress, gather feedback and adapt the design.
 
 ### Problem Statement
 
-Neighbourhoods often face:
+Planning a new neighbourhood requires decisions about where homes, services, commercial areas and roads should be located and how they connect to one another. Poorly considered layouts can result in uneven distribution of facilities, inconvenient access to essential services and inefficient road networks.
 
-- Uneven distribution of homes and civic buildings  
-- Poor placement of schools, hospitals, parks, and banks  
-- Inefficient road layouts
-
-**The Prototype will allow the project team to:**  
-
-- Visualise the neighbourhood design and connectivity (in a medium (Lego/Minecraft) that is easy to update in short sprints).
-- Decide how they will eventually place residential, commercial, and civic zones when they build the real-life city. (Real-life building work takes place after this current project.)
-
-**The P.O. will represent the Stakeholders**
-
-- We will imagine, that the PO has a regular focus-group with the stakeholders and represents them all when attending any scrum meetings they are involved in.
-- This focus group includes 1 city planner, 1 citizen who represents all citizens and 1 local business owner, representing all business owners.
-- **Optionally**: these 3 stakeholders could attend the sprint review meetings (as they might in real-world sprint reviews), but the P.O. would need to role play them.
+UrbanBuild PLC wants to explore and review the proposed neighbourhood design before real-life construction takes place. A simple, visual and easily changeable prototype will allow the City Planner to explore different layouts, identify issues and refine the design through short development cycles and stakeholder feedback.
 
 
 ## 2. Personas
