@@ -237,6 +237,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ## 5. Rough Visual Layout
 
+```text
                          EXISTING CITY ROAD
 ========================================================================
                               |
@@ -248,11 +249,10 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
         =================================================================
         |                 MAIN NEIGHBOURHOOD ROAD                       |
         |                                                               |
-        |                                                               |
         |   +-----------+   +-----------+   +-----------+   +-----------+
-        |   | RESIDENTIAL|   | RESIDENTIAL|   | RESIDENTIAL|   | RESIDENTIAL|
-        |   |    AREA 1 |   |    AREA 2 |   |    AREA 3 |   |    AREA 4 |
-        |   |  4 HOMES  |   |  4 HOMES  |   |  4 HOMES  |   |  4 HOMES  |
+        |   |RESIDENTIAL|   |RESIDENTIAL|   |RESIDENTIAL|   |RESIDENTIAL|
+        |   |  AREA 1   |   |  AREA 2   |   |  AREA 3   |   |  AREA 4   |
+        |   | 8 HOMES   |   | 8 HOMES   |   | 8 HOMES   |   | 8 HOMES   |
         |   +-----+-----+   +-----+-----+   +-----+-----+   +-----+-----+
         |         |               |               |               |
         |         +-------+-------+               +-------+-------+
@@ -278,7 +278,6 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
         |                                  |
         +----------------------------------+----------------------------+
                                            |
-                                           |
                                            v
                               BACK TO MAIN ROAD / EXIT
                                            |
@@ -289,8 +288,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
                                            |
                                            v
                                   EXISTING CITY ROAD
-
-
+```
 
 ## 5. Release Plan
 
