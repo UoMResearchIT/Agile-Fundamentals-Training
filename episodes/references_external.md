@@ -1,6 +1,11 @@
 ---
-title: "References"
+title: "Course Design & References"
 ---
+
+### Course design and development
+This course is designed and developed by [Adina Rahim](https://github.com/Adina-Rahim), Research IT, University of Manchester.
+
+### References
 
 The following resources were used for reference and inspiration in creating this course content.
 
