@@ -1,15 +1,10 @@
 ---
-title: "Course Design & References"
+title: "References"
 ---
-
-### Course design and development
-This course is designed and developed by [Adina Rahim](https://github.com/Adina-Rahim), Research IT, University of Manchester.
-
-### References
 
 The following resources were used for reference and inspiration in creating this course content.
 
-- Agile Methods for RSE (University of Manchester), designed and developed by Ann Gledson and Adrian Harwood. Available at: [private course material, RSE Department, RIT, University of Manchester].
+- Agile Methods for RSE, designed and developed by Ann Gledson and Adrian Harwood. Available at: [private course material, RSE Department, RIT, University of Manchester].
 - [Atlassian Community – Understanding Structure of the User Story Map](https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853)
 - [Avion – What is User Story Mapping?](https://www.avion.io/what-is-user-story-mapping/)
 - [LEGO4Scrum – LEGO4Scrum](https://www.lego4scrum.com/)
