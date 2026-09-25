@@ -18,7 +18,7 @@ exercises: 0
 | Time          | Item                                                      |
 | ------------- | ----------------------------------------------------------|
 | **PART 1: Agile Basics** | 
-| 9:30-10:00     | [Introduction to Agile](https://livemanchesterac.sharepoint.com/:p:/r/sites/UOM-ITS-Research-IT-RSEOperationalExcellence/Shared%20Documents/RSE%20Operational%20Excellence/Agile%20Working%20Group/Agile%20Fundamentals%20Course/Agile%20Fundamentals%20Updated%20Slides%20(Post%20in-person%20Dry%20Run)/Introduction-to-Agile%20(Part%201).pptx?d=wa94ebbcb4d4f40f9830e7c9ba9991309&csf=1&web=1&e=w9oORV)|
+| 9:30-10:00     | [Introduction to Agile](https://docs.google.com/presentation/d/1seLX6bqGeCpGDeK1WO0T-Gx8tm9lsDNK/edit?usp=sharing&ouid=102057754820754183987&rtpof=true&sd=true)|
 | **PART 2: Practical Work** |
 | 10:00-10:10     | Setup/Adjustment Time |
 | 10:10-11:10    | [Product Discovery](../episodes/requirements.md) |
