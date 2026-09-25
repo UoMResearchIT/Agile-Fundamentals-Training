@@ -18,7 +18,7 @@ exercises: 0
 | Time          | Item                                                      |
 | ------------- | ----------------------------------------------------------|
 | **PART 1: Agile Basics** | 
-| 9:30-10:00     | [Introduction to Agile](https://docs.google.com/presentation/d/1seLX6bqGeCpGDeK1WO0T-Gx8tm9lsDNK/edit?usp=sharing&ouid=102057754820754183987&rtpof=true&sd=true)|
+| 9:30-10:00     | [Introduction to Agile](https://drive.google.com/file/d/10qlgSwicyTWoUZ3RLw7BmiYHh9-9G1LN/view?usp=sharing)|
 | **PART 2: Practical Work** |
 | 10:00-10:10     | Setup/Adjustment Time |
 | 10:10-11:10    | [Product Discovery](../episodes/requirements.md) |
