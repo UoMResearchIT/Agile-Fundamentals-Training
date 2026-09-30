@@ -64,7 +64,7 @@ UrbanBuild PLC wants to explore and review the proposed neighbourhood design bef
 
 The **Product Owner** is a Scrum role responsible for maximising product value and managing the Product Backlog. The Product Owner works with the City Planner and stakeholders to understand product needs and feedback.
 
-The **City Planner is the user/persona of the prototype**, so user stories are written from the City Planner's perspective.
+The **City Planner is the user of the prototype**, so user stories are written from the City Planner's perspective.
 
 Citizens and Local Business Owners are **stakeholders rather than additional personas**. Their needs inform the requirements for the prototype but do not need to be represented as separate user stories.
 
