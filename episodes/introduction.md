@@ -58,7 +58,7 @@ exercises: 0
 | 15:20-15:35   | Sprint 2: [Retrospective](../episodes/sprint_review.md) |
 | **15:35-15:40**  | **Quick Break** |
 | 15:40-16:00   | Course Recap |
-| 16:00-16:30   | How the UoM RSE Department adapts and applies Agile |
+| 16:00-16:30   | How the UoM RSE Department adapts and applies Agile + Any Questions|
 
 
 ## Scrum Development Cycle Overview
