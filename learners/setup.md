@@ -2,15 +2,21 @@
 title: "Setup"
 ---
 
-
-The Agile Fundamentals course introduces beginners to the core principles, values, and practices of Agile in a fun, practical, and interactive way. Through hands-on exercises, participants learn how teams start a Scrum project with a product vision and practise collaboration, planning, [adaptation](../learners/reference.md#adaptation), and delivering value in short cycles. They will experience sprint planning, reviews, and retrospectives firsthand, seeing Agile in action.
+The Agile Fundamentals course introduces beginners to the core principles, values, and practices of Agile in a fun, practical, and interactive way. Through hands-on exercises, participants learn how teams start a Scrum project with a product vision and work together as a Scrum team, taking on different Scrum roles throughout the course. They practise collaboration, planning, [adaptation](../learners/reference.md#adaptation), and delivering value in short cycles. They will experience sprint planning, reviews, and retrospectives firsthand, seeing Agile in action.
  
 The course is designed to support both in-person and online formats:
  
 1. In-person participants use physical materials, and face-to-face collaboration to practise Agile techniques.
 2. Online participants use digital collaboration tools.
 
-**Note:** This is an introductory course and requires no prior knowledge of Agile or Project Management. However, participants must complete some setup tasks and familiarise themselves with their roles before the workshop. Details are provided below.
+**Note:** This is an introductory course and requires no prior knowledge of Agile or Project Management. However, participants must complete some setup tasks and familiarise themselves with their roles before the workshop. See pre-requisites below.
+
+::: caution
+### Course Availability
+
+We are not currently offering this course online to teams external to the University of Manchester due to technical limitations that we are working to resolve.
+
+:::
 
 ## 1. Prerequisites for Course Participants
 
