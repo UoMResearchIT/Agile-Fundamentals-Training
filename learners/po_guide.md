@@ -53,7 +53,7 @@ UrbanBuild PLC wants to explore and review the proposed neighbourhood design bef
 ## 2. Personas/Users and Stakeholders
 
 
-> **Note for PO:** Do not explicitly tell participants who the persona and stakeholders are. Encourage them to identify this themselves by asking questions about who will use the product, who has needs or interests in the product, and who will provide feedback etc.
+> **Note:** Do not explicitly tell participants who the persona and stakeholders are. Encourage them to identify this themselves by asking questions about who will use the product, who has needs or interests in the product, and who will provide feedback etc.
 
 
 | Role                                     | Description                                                                                                   |
