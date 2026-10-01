@@ -40,8 +40,11 @@
   <div class="container-fluid top-nav-container">
     <div class="col-md-8">
       <div class="large-logo">
-        <img id="incubator-logo" alt="Carpentries Incubator" src="assets/images/incubator-logo.svg">
-</div>
+        <a href="index.html">
+        <img id="incubator-logo" alt="Carpentries Incubator" src="assets/images/incubator-logo.svg"></a>
+
+
+      </div>
     </div>
     <div class="selector-container">
       <menu class="theme-selector" id="theme-selector-menu">
@@ -87,8 +90,9 @@
       <span class="menu-title">Menu</span>
     </button>
     <div class="nav-logo">
-      <img class="small-logo" alt="Carpentries Incubator" src="assets/images/incubator-logo-sm.svg">
-</div>
+      <a href="index.html">
+      <img class="small-logo" alt="Carpentries Incubator" src="assets/images/incubator-logo-sm.svg"></a>
+    </div>
     <div class="lesson-title-md">
       Agile Fundamentals
     </div>
@@ -135,7 +139,7 @@
       </fieldset>
     </form>
     -->
-    <a id="search-button" class="btn btn-primary" href="aio.html" role="button" aria-label="Search the All In One page">Search the All In One page</a>
+    <a id="search-button-nav" class="btn btn-primary" href="aio.html" role="button" aria-label="Search the All In One page">Search the All In One page</a>
   </div>
 <!--/div.container-fluid -->
 </nav><div class="container">
@@ -147,6 +151,9 @@
           <i class="search-icon" data-feather="x" role="img"></i>
         </button>
         <div class="sidebar-inner">
+          <div class="row mobile-row" id="theme-row-mobile">
+            <a id="search-button-sidebar" class="btn btn-primary" href="aio.html" role="button" aria-label="Search the All In One page">Search the All In One page</a>
+          </div>
           <div class="row mobile-row" id="theme-row-mobile">
             <menu class="col theme-selector" id="theme-selector-sidebar">
 <li class="nav-item dropdown theme-button-list" id="theme-button-list-sidebar">
@@ -195,6 +202,7 @@
 <!--/div.accordion-item-->
                 </div>
 <!--/div.accordion-flush-->
+
               </div>
 <!--div.sidenav-view-selector -->
             </div>
@@ -339,6 +347,34 @@
             </div>
 
             <hr class="half-width">
+<div class="accordion accordion-flush" id="accordion-links-toggle">
+                <div class="accordion-item">
+                <h2 class="accordion-header" id="flush-heading-links-toggle">
+                  <button class="accordion-button collapsed" id="links" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse-links-toggle" aria-expanded="false" aria-controls="flush-collapse-links-toggle">
+                    LINKS
+                  </button>
+                </h2>
+                <div id="flush-collapse-links-toggle" class="accordion-collapse show collapse" data-bs-parent="#accordion-links-toggle">
+                    <div class="accordion-body">
+                        <ul>
+<li>
+                            <a href="key-points.html">Key Points</a>
+                            </li>
+                            <li>
+                            <a href="reference.html#glossary">Glossary</a>
+                            </li>
+                            <li>
+                            <a href="profiles.html">Learner Profiles</a>
+                            </li>
+                        </ul>
+</div>
+                </div>
+                </div>
+<!--/div.accordion-item-->
+            </div>
+<!--/div.accordion-flush-->
+
+            <hr class="half-width">
 <div class="accordion accordion-flush lesson-resources" id="accordion-resources-toggle">
               <div class="accordion-item">
                 <h2 class="accordion-header" id="flush-heading-resources-toggle">
@@ -349,16 +385,7 @@
                 <div id="flush-collapse-resources-toggle" class="accordion-collapse collapse" data-bs-parent="#accordion-resources-toggle">
                   <div class="accordion-body">
                     <ul>
-<li>
-                        <a href="key-points.html">Key Points</a>
-                      </li>
-                      <li>
-                        <a href="reference.html#glossary">Glossary</a>
-                      </li>
-                      <li>
-                        <a href="profiles.html">Learner Profiles</a>
-                      </li>
-                      <li><a href="organiser_guide.html"></a></li>
+<li><a href="organiser_guide.html"></a></li>
 <li><a href="reference.html">Learner Reference</a></li>
 <li><a href="po_guide.html"></a></li>
                     </ul>
@@ -528,7 +555,7 @@ any links that you are not going to use.
 </div>
 </section></section><section id="aio-introduction"><p>Content from <a href="introduction.html">Outline and Agenda</a></p>
 <hr>
-<p>Last updated on 2026-09-26 |
+<p>Last updated on 2026-10-01 |
 
         <a href="https://github.com/UoMResearchIT/Agile-Fundamentals-Training/edit/main/episodes/introduction.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -567,7 +594,7 @@ course, Facilitators will ensure that their group is running to
 schedule, answer any course-related questions and will also assume the
 role of <a href="reference.html#product-owner">Product Owner</a> when
 required.</li>
-</ul></section><section><h2 class="section-heading" id="agenda">Agenda<a class="anchor" aria-label="anchor" href="#agenda"></a>
+</ul></section><section><h2 class="section-heading" id="agenda-internal-course-run-uom-rses">Agenda Internal Course Run (UoM RSEs)<a class="anchor" aria-label="anchor" href="#agenda-internal-course-run-uom-rses"></a>
 </h2>
 <hr class="half-width">
 <table class="table">
@@ -653,6 +680,126 @@ mins)</td>
 <tr>
 <td>16:07-16:30</td>
 <td>Course Recap &amp; Close</td>
+</tr>
+</tbody>
+</table></section><section><h2 class="section-heading" id="agenda-external-course-run-outside-uom-rses">Agenda External Course Run (outside UoM RSEs)<a class="anchor" aria-label="anchor" href="#agenda-external-course-run-outside-uom-rses"></a>
+</h2>
+<hr class="half-width">
+<table class="table">
+<colgroup>
+<col width="18%">
+<col width="81%">
+</colgroup>
+<thead><tr>
+<th>Time</th>
+<th>Item</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>PART 1: Agile Basics</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>9:30-10:15</td>
+<td><a href="https://drive.google.com/file/d/10qlgSwicyTWoUZ3RLw7BmiYHh9-9G1LN/view?usp=sharing" class="external-link">Introduction
+to Agile</a></td>
+</tr>
+<tr>
+<td><strong>PART 2: Practical Work</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>10:15-10:20</td>
+<td>Setup/Adjustment Time</td>
+</tr>
+<tr>
+<td>10:20-10:30</td>
+<td>Walk Teams through the Scrum Wall</td>
+</tr>
+<tr>
+<td>10:30-11:00</td>
+<td>
+<a href="requirements.html">Product Discovery</a> Part 1 (before
+break)</td>
+</tr>
+<tr>
+<td><strong>11:00-11:10</strong></td>
+<td><strong>Coffee &amp; Questions</strong></td>
+</tr>
+<tr>
+<td>11:10-11:50</td>
+<td>
+<a href="requirements.html">Product Discovery</a> Part 2 (after
+break)</td>
+</tr>
+<tr>
+<td>11:50-12:30</td>
+<td>Sprint 1: <a href="sprint_planning.html">Planning</a>
+</td>
+</tr>
+<tr>
+<td><strong>12:30-13:15</strong></td>
+<td><strong>Lunch &amp; Netwroking</strong></td>
+</tr>
+<tr>
+<td>13:15-13:30</td>
+<td>Sprint 1: <a href="sprint_development.html">Development
+Work</a>
+</td>
+</tr>
+<tr>
+<td>13:30-13:50</td>
+<td>Sprint 1: <a href="sprint_retro.html">Review</a>
+</td>
+</tr>
+<tr>
+<td>13:50-14:05</td>
+<td>Sprint 1: <a href="sprint_review.html">Retrospective</a>
+</td>
+</tr>
+<tr>
+<td>14:05-14:20</td>
+<td>Sprint 2 <a href="backlog_refinement.html">Backlog
+Refinement</a>
+</td>
+</tr>
+<tr>
+<td>14:20-14:40</td>
+<td>Sprint 2: <a href="sprint_planning.html">Planning</a>
+</td>
+</tr>
+<tr>
+<td><strong>14:40-14:50</strong></td>
+<td><strong>Coffee &amp; Questions</strong></td>
+</tr>
+<tr>
+<td>14:50-15:05</td>
+<td>Sprint 2: <a href="sprint_development.html">Development
+Work</a>
+</td>
+</tr>
+<tr>
+<td>15:05-15:20</td>
+<td>Sprint 2: <a href="sprint_retro.html">Review</a>
+</td>
+</tr>
+<tr>
+<td>15:20-15:35</td>
+<td>Sprint 2: <a href="sprint_review.html">Retrospective</a>
+</td>
+</tr>
+<tr>
+<td><strong>15:35-15:40</strong></td>
+<td><strong>Quick Break</strong></td>
+</tr>
+<tr>
+<td>15:40-16:00</td>
+<td>Course Recap</td>
+</tr>
+<tr>
+<td>16:00-16:30</td>
+<td>How the UoM RSE Department adapts and applies Agile + Any
+Questions</td>
 </tr>
 </tbody>
 </table></section><section><h2 class="section-heading" id="scrum-development-cycle-overview">Scrum Development Cycle Overview<a class="anchor" aria-label="anchor" href="#scrum-development-cycle-overview"></a>
@@ -3287,7 +3434,7 @@ Workbench Template</a></li>
         <p>Materials licensed under <a href="LICENSE.html">CC BY-NC-SA 4.0</a> by the authors</p>
 
         <p>Template licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC-BY 4.0</a> by <a href="https://carpentries.org/" class="external-link">The Carpentries</a></p>
-        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/0.21.0" class="external-link">sandpaper (0.21.0)</a>, <a href="https://github.com/carpentries/pegboard/tree/0.7.9" class="external-link">pegboard (0.7.9)</a>, and <a href="https://github.com/carpentries/varnish/tree/1.1.2" class="external-link">varnish (1.1.2)</a></p>
+        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/0.21.1" class="external-link">sandpaper (0.21.1)</a>, <a href="https://github.com/carpentries/pegboard/tree/0.7.9" class="external-link">pegboard (0.7.9)</a>, and <a href="https://github.com/carpentries/varnish/tree/1.1.3" class="external-link">varnish (1.1.3)</a></p>
 		</div>
 		</footer>
 </div> <!-- / div.container -->
@@ -3310,8 +3457,8 @@ Workbench Template</a></li>
   "url": "https://UoMResearchIT.github.io/Agile-Fundamentals-Training/aio.html",
   "identifier": "https://UoMResearchIT.github.io/Agile-Fundamentals-Training/aio.html",
   "dateCreated": "2025-11-27",
-  "dateModified": "2026-09-29",
-  "datePublished": "2026-09-29"
+  "dateModified": "2026-10-01",
+  "datePublished": "2026-10-01"
 }
 
   </script><script>
