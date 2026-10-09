@@ -335,6 +335,10 @@ In your teams, have a go at the P.O. role
 - Write _User Stories_ (specific actions to achieve the epic) under each _Epic_.  
 - At this point just write the title of the User Story as depicted in Figure (placeholder) and Avoid technical details and Acceptance Criteria at this stage, we will write the details after priositisation and release plan ([section 2.1.1.5.](#2115-prioritisation-of-user-stories--release-planning)). This builds the vertical dimension of the map (from abstract goals to concrete actions).
 
+**Step 4: Review and Refine User Stories**
+
+- Review the User Stories created in Step 3. If a User Story is too large or covers multiple actions, break it down into smaller, more manageable User Stories. Use the [INVEST criteria](https://uomresearchit.github.io/Agile-Fundamentals-Training/reference.html#i-n-v-e-s-t--criteria) as a brief guide to check the quality of your User Stories
+
 **Further Instructions**
 
 - In-person participants: use Post-it notes on a wall/whiteboard.
@@ -420,7 +424,7 @@ In your teams, take on the P.O. role and:
   - Add **Description**, ensure each story clearly captures the **who, what, and why** from the user’s perspective.
   - Add **Acceptance Criteria** using Gherkin syntax, as demonstrated in [Section 2.1.1.4](#2114-break-down-epics-into-user-stories).
 
-> **Note:** Remeber that at this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
+> **Note:** Remember that at this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
 
 **Further Instructions**
 
