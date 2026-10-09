@@ -191,6 +191,18 @@ The possible personas for Rental Booking product are listed below:
 
 Now that you have identified the different users of the product [(in Challenge 1)](../episodes/requirements.md#challenge-1-understanding-the-product-15-minutes), it’s time to make some tough decisions. In the real world, teams rarely have unlimited time, budget, or resources to satisfy everyone at once. Agile encourages us to focus on delivering the highest value first — which means deciding _whose needs matter most at the start._
 
+::::::::::::::::::::::::::::::::::::: callout
+
+**Note:** Complete challenge 2 below only if more than one persona has been identified by the PO for the product in Challenge 1 above. The Facilitator will confirm whether the team should undertake this challenge.
+
+::::::::::::::::::::::::::::::::::::: 
+
+::::::::::::::::::::::::::::::::::::: instructor
+
+**Note for the Facilitator acting PO:** Refer to the provided PO Guide to decide whether Challenge 2 is needed, based on the number of personas specified for the product scenario.
+
+::::::::::::::::::::::::::::::::::::: 
+
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Challenge 2: Ranking the User Types / Personas for the required product (5 minutes)
