@@ -72,18 +72,20 @@ While the PO shares the vision, the rest of the team listens actively and notes 
 
 1. What they think the _purpose of the product_ is.
 2. What they think the _core value_ the product will deliver is.
-3. Who the _end users_ are (people the product is intended to serve). Identify user types (personas).
+3. Who are the end users — the people who will directly use the product? Identify the different user types (personas).
+4. Who are the stakeholders — the people or groups who have an interest in, are affected by, or can influence the product, even if they do not use it directly?
 
 **Step 2: Reflection & Discussion (10 minutes)**
 
 - Each team member shares their notes with the group and engages in a group discussion.
 - The group discusses:
   - Whether the vision was clear.
-  - Whether they can correctly identify the purpose, core value, and all user types/end users.
+  - Whether they can correctly identify the purpose, core value, end users (personas), and stakeholders.
 - At the end of the discussion, the team should commonly agree on what they understood from the PO’s briefing about:
   - Purpose of the product
   - Core value it will deliver
   - End users
+  - Stakeholders
 - Team members can ask questions to the Facilitator or PO to clarify anything.
 
 :::::::::::::::::::::::::::::::::::::
