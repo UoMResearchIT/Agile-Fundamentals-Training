@@ -37,11 +37,12 @@ You do **not** need to implement everything described here.
 
 ### Vision Statement
 
-> UrbanBuild PLC wants to develop a structured Lego/Minecraft city neighbourhood prototype that allows a City Planner to explore, review and refine a proposed neighbourhood design before further development takes place.
+> UrbanBuild PLC wants to develop a structured LEGO/Minecraft city neighbourhood prototype that allows a City Planner to explore, review and refine a proposed neighbourhood design before further development takes place.
 
 > The prototype should help create a well-organised, connected neighbourhood that considers the needs of citizens and local businesses.
 
 > The product will be developed incrementally in short sprints, allowing the team to review progress, gather feedback and adapt the design.
+
 
 ### Problem Statement
 

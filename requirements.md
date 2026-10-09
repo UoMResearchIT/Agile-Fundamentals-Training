@@ -72,18 +72,20 @@ While the PO shares the vision, the rest of the team listens actively and notes 
 
 1. What they think the _purpose of the product_ is.
 2. What they think the _core value_ the product will deliver is.
-3. Who the _end users_ are (people the product is intended to serve). Identify user types (personas).
+3. Who are the end users — the people who will directly use the product? Identify the different user types (personas).
+4. Who are the stakeholders — the people or groups who have an interest in, are affected by, or can influence the product, even if they do not use it directly?
 
 **Step 2: Reflection & Discussion (10 minutes)**
 
 - Each team member shares their notes with the group and engages in a group discussion.
 - The group discusses:
   - Whether the vision was clear.
-  - Whether they can correctly identify the purpose, core value, and all user types/end users.
+  - Whether they can correctly identify the purpose, core value, end users (personas), and stakeholders.
 - At the end of the discussion, the team should commonly agree on what they understood from the PO’s briefing about:
   - Purpose of the product
   - Core value it will deliver
   - End users
+  - Stakeholders
 - Team members can ask questions to the Facilitator or PO to clarify anything.
 
 :::::::::::::::::::::::::::::::::::::
@@ -188,6 +190,18 @@ The possible personas for Rental Booking product are listed below:
 > The most important persona for The Rental Booking is usually the guest (the traveller) — because they are the primary driver of usage and revenue. Without guests, there will be no bookings and the platform won’t function.
 
 Now that you have identified the different users of the product [(in Challenge 1)](../episodes/requirements.md#challenge-1-understanding-the-product-15-minutes), it’s time to make some tough decisions. In the real world, teams rarely have unlimited time, budget, or resources to satisfy everyone at once. Agile encourages us to focus on delivering the highest value first — which means deciding _whose needs matter most at the start._
+
+::::::::::::::::::::::::::::::::::::: callout
+
+**Note:** Complete challenge 2 below only if more than one persona has been identified by the PO for the product in Challenge 1 above. The Facilitator will confirm whether the team should undertake this challenge.
+
+::::::::::::::::::::::::::::::::::::: 
+
+::::::::::::::::::::::::::::::::::::: instructor
+
+**Note for the Facilitator acting PO:** Refer to the provided PO Guide to decide whether Challenge 2 is needed, based on the number of personas specified for the product scenario.
+
+::::::::::::::::::::::::::::::::::::: 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
@@ -307,7 +321,7 @@ In your teams, have a go at the P.O. role
 
 **Step 1: Brainstorm User Activities**
 
-- Focus on the _top-priority user persona_ (from [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-the-required-product-5-minutes).  
+- Focus on the identified user persona. If multiple personas were identified in [Challenge 1](https://uomresearchit.github.io/Agile-Fundamentals-Training/requirements.html#product-visioning), focus on the top-priority persona identified in [Challenge 2](https://uomresearchit.github.io/Agile-Fundamentals-Training/requirements.html#define-user-personas).
 - Identify the _big things_ this user needs to do (Activities).  
 - Arrange Activities _left-to-right_ in chronological order , this creates the **“backbone”** of the story map.  
 
