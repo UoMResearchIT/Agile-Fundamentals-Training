@@ -321,7 +321,7 @@ In your teams, have a go at the P.O. role
 
 **Step 1: Brainstorm User Activities**
 
-- Focus on the _top-priority user persona_ (from [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-the-required-product-5-minutes).  
+- Focus on the identified user persona. If multiple personas were identified in Challenge 1, focus on the top-priority persona identified in [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-the-required-product-5-minutes).
 - Identify the _big things_ this user needs to do (Activities).  
 - Arrange Activities _left-to-right_ in chronological order , this creates the **“backbone”** of the story map.  
 
