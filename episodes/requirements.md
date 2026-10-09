@@ -410,7 +410,7 @@ In your teams, take on the P.O. role and:
   - Add **Description**, ensure each story clearly captures the **who, what, and why** from the user’s perspective.
   - Add **Acceptance Criteria** using Gherkin syntax, as demonstrated in [Section 2.1.1.4](#2114-break-down-epics-into-user-stories).
 
-> **Note:** Remeber that at this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
+> **Note:** Remember that at this stage, we are only detailing the User Stories included in the MVP, since these are the stories that will be worked on in the first sprint. Detailing all stories at once is unnecessary, as lower-priority stories will be refined later when they become relevant.
 
 **Further Instructions**
 
