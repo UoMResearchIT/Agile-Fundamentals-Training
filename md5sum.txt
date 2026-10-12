@@ -17,5 +17,5 @@
 "learners/setup.md" "e989b98fe80088d6ba34f877b8168b80" "site/built/setup.md" "2026-10-01"
 "learners/organiser_guide.md" "cc12c5ad2c8b248ef6bf3129ba1f3042" "site/built/organiser_guide.md" "2026-06-03"
 "learners/reference.md" "ea361f51df93cfaeaf900fa9d76c2a5a" "site/built/reference.md" "2026-01-16"
-"learners/po_guide.md" "df389916570272de74662056eb308d6c" "site/built/po_guide.md" "2026-10-12"
+"learners/po_guide.md" "79773b30dfa0c31333928751b459aa9f" "site/built/po_guide.md" "2026-10-12"
 "profiles/learner-profiles.md" "6fbe7d5d0cc2b9cfc9efd2a213e5e4c2" "site/built/learner-profiles.md" "2026-01-28"
