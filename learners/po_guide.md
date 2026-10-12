@@ -117,9 +117,10 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 * Amenities of the same type should use a consistent design and footprint and be visually distinguishable.
 
 ---
+
 ## 4. User Story Map
 
-```
+``` text
 
 ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐
 │          ACTIVITY 1          │        │          ACTIVITY 2          │        │          ACTIVITY 3          │        │          ACTIVITY 4          │        │          ACTIVITY 5          │        │          ACTIVITY 6          │
@@ -303,6 +304,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
                                            v
                                   EXISTING CITY ROAD
 ```
+
 ---
 
 ## 6. Backlog Refinement — Stories to Split
