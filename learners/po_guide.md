@@ -119,7 +119,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 ---
 ## 4. User Story Map
 
-``` text
+```
 
 ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐
 │          ACTIVITY 1          │        │          ACTIVITY 2          │        │          ACTIVITY 3          │        │          ACTIVITY 4          │        │          ACTIVITY 5          │        │          ACTIVITY 6          │
