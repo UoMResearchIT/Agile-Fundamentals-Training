@@ -79,13 +79,14 @@ for Scrum Teams](https://scrumorg-website-prod.s3.amazonaws.com/drupal/2021-01/0
 
 ### 5.2.2. Handling Blocked Stories
 
-If a Story becomes blocked because the owner (of the Story) is waiting on something:
+If a Story becomes blocked because the assigned owner (of the Story) is waiting on something:
 
 - Move the Story to the “Blocked” column on the Kanban board.
 - This indicates that the Story is no longer being actively worked on.
 - The developer then picks up another story from the "To Do" column and moves it to the "Doing" column on the Kanban board (note that this should not exceed the WIP limit).
 
 **Good practice:**
+
 - Add a comment explaining why the Story is blocked.
 - Link any related Stories where relevant.
 
@@ -110,9 +111,9 @@ A few options include:
 - Team members working individually as developers on separate Stories.
 - Dividing roles (for example: one designer, one or two developers/builders, one tester, etc.).
 - Using an Agile [pair-programming](../learners/reference.md#pair-programming) approach, where:
-  - One person does the programming (in this course, is referred to building/development).
+  - One person does the programming (in this course, the building/development).
   - Another reviews it to ensure it meets the acceptance criteria.
-  - (Reminder: You are not doing any programming in this course, but you can follow this approach in this course to improve collaboration.)
+  - (Reminder: You are not doing any programming in this course, but you can follow the approach in this course to improve collaboration.)
 
 
 ## Further Instructions
@@ -126,7 +127,7 @@ A few options include:
 
 ### Team Collaboration and Improvement
 
-- Consider what you discovered during the **Sprint Retrospective** (if this is not your first Sprint).
+- Consider what you discovered during the [Sprint Retrospective](../learners/reference.md#sprint-retrospective) (if this is not your first Sprint).
 - Reflect on team dynamics and any challenges identified.
 - Implement the agreed improvements and new ways of working during this challenge to improve collaboration if required.
 

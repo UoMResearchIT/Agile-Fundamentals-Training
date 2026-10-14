@@ -6,8 +6,9 @@ exercises: 10
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Use Sprint Review meetings to demonstrate the Sprint [Increment](../learners/reference.md#increment) to the Stakeholders
-- Have experience of and understand the task of [Backlog Refinement](../learners/reference.md#backlog-refinement).
+- Use Sprint Review meetings to demonstrate the Sprint [Increment](../learners/reference.md#increment) to the [Stakeholders](../learners/reference.md#stakeholder).
+- Evaluate the [Sprint Goal](../learners/reference.md#sprint-goal) progress and alignment with the Product Vision.
+- Celebrate achievements and identify improvements.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -104,7 +105,7 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: “Demo & Feedback Collection” (5 minutes)
+## Challenge 2: Demo & Feedback Collection (5 minutes)
 
 **Note:** Entire team, you are in the Sprint Review Meeting now!
 
@@ -137,7 +138,7 @@ Stakeholders provide feedback on the demonstrated features, enabling the team to
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-**Important:** Do not prioritise or plan bugs or enhancements in the sprint review; this happens during backlog refinement.
+**Important:** Do not prioritise or plan work on bugs or enhancements in the sprint review; this happens during backlog refinement.
 
 ::::::::::::::::::::::::::::::::::::: 
 
@@ -179,9 +180,9 @@ This provides an opportunity to celebrate the development team's accomplishments
 
 ::::::::::::::::::::::::::::::::::::: challenge 
  
-## CHALLENGE 4: “Spotlight Moment” (2 minutes)
+## CHALLENGE 4: Spotlight Moment (2 minutes)
 
-Each team member, starting with the Scrum Master, must point out one thing another teammate did that they find impressive, whether it’s a task, contribution, or positive behavior.
+Each team member, starting with the Scrum Master, should point out one thing another team member did that they found impressive, whether it’s a task, a contribution, or positive behaviour.
 
 **Rules:**
 
@@ -223,7 +224,7 @@ Pay attention during the upcoming sprint. Notice positive contributions, helpful
 
 ### 6.3.5. Identification of Improvements
 
-Through discussions and observations during the sprint review, areas for improvement in the development process can be identified and addressed in future iterations.
+Through discussions and observations during the sprint review, areas for improvement in the development process can be identified and addressed in future iterations. These can then be shared in a future Sprint Retrospective.
 
 In short, the sprint review promotes collaboration, [transparency](../learners/reference.md#transparency), and continuous improvement within the Agile development framework. It fosters a culture of open communication, collaborative working sessions, and shared responsibility for the product's success.
 
