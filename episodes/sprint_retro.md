@@ -30,7 +30,7 @@ Prepare thoroughly in advance and explain in your own language or use the diagra
 
 
 ## 7.1. Introduction
-In this episode, you will learn how to prepare for and conduct a [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective), in order to improve the process for future Sprints.
+In this episode, you will learn how to prepare for and conduct a [Sprint Retrospective Meeting](../learners/reference.md#sprint-retrospective), in order to improve the processes in future Sprints.
 
 
 ## 7.2. Sprint Retrospective Meeting
@@ -45,7 +45,7 @@ Their purpose is to help the team reflect, learn, and continuously improve.
 - Identify, articulate, and prioritise what went well and what didn’t.
 - Create and implement a plan for improving the way the team works.
 
-> **Important:** _Every team member should attend the retrospective, with a facilitator leading the discussion. The facilitator can be the [scrum master](../learners/reference.md#scrum-master), [product owner](../learners/reference.md#product-owner), or it can rotate throughout the team._
+> **Important:** _Every team member should attend the retrospective, with a member of the team leading the discussion. This member can be the [scrum master](../learners/reference.md#scrum-master), [product owner](../learners/reference.md#product-owner), or it can rotate throughout the team._
 
 **Benefits of sprint retrospectives**
 
@@ -187,7 +187,7 @@ Identify the **top two items** with the most votes and discuss each one, focusin
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-**Step 7. Review Action Items**
+**Review of Action Items**
 
 - The Scrum Master will review the actions at the next Sprint Planning meeting to keep all action items visible during that session and to ensure they are addressed.
 - These actions should also be reviewed at the start of the next retrospective meeting to confirm what has been completed and what still needs attention.  

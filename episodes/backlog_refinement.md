@@ -12,7 +12,7 @@ exercises: 5
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Be able to add new user stories, based on changes in requirements and priorities from the Stakeholder(s).
+- Be able to add new user stories, based on changes in requirements and priorities from the [Product Owner](../learners/reference.md#product-owner) and [Stakeholders](../learners/reference.md#stakeholder).
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -30,7 +30,7 @@ Prepare thoroughly in advance and explain in your own language or use the diagra
 ## 8.1. Introduction
 To recap from our first [sprint](../learners/reference.md#sprint), you’ve learned that the [Product Owner](../learners/reference.md#product-owner) (P.O.) represents the needs of the [stakeholders](../learners/reference.md#stakeholder) and is responsible for creating and maintaining the [Product Backlog](../learners/reference.md#product-backlog). The P.O. defines the end-user requirements and works with the [Development Team](../learners/reference.md#development-team) and [Scrum Master](../learners/reference.md#scrum-master) to help capture these requirements as User Stories, prioritise and detail them, and break larger stories (Epics) into smaller actionable User Stories. This process of prioritising, detailing, and preparing User Stories for upcoming sprints is called [Backlog Refinement](../learners/reference.md#backlog-refinement). 
 
-During [Product Discovery phase](../episodes/requirements.md), you already practiced a form of backlog refinement [(recap)](../episodes/requirements.md#readiness-for-the-first-sprint-planning): you prioritised the top-priority MVP stories, wrote them clearly with descriptions and acceptance criteria, and made them ready for the first Sprint Planning. In this lesson, we will build on that knowledge and prepare for the next Sprint Planning meeting.
+During the [Product Discovery phase](../episodes/requirements.md), you already practised a form of backlog refinement ([recap](../episodes/requirements.md#readiness-for-the-first-sprint-planning)): you prioritised the top-priority MVP stories, wrote them clearly with descriptions and acceptance criteria, and made them ready for the first Sprint Planning. In this lesson, we will build on that knowledge and prepare for the next Sprint Planning meeting.
 
 Agile ways of working encourage a mindset where change is expected and embraced. Backlog refinement is an ongoing activity to ensure the [backlog](../learners/reference.md#backlog) stays relevant, prioritised, and ready for upcoming sprints. 
 
@@ -64,8 +64,8 @@ In your teams:
   
 **Further Instructions**
 
-- Entire Team: engage with your Facilitator who is acting P.O. to confirm any changes in priorities or new demands, and refine your work accordingly
-- Scrum Masters: ensure that all members of the team are involved
+- Entire Team: engage with your P.O. to confirm any changes in priorities or new demands, and refine your work accordingly.
+- Scrum Masters: ensure that all members of the team are involved.
 
 
 :::::::::::::::::::::::::::::::::::::
@@ -95,7 +95,7 @@ If the number of items is low and the team does not have enough work for the upc
 
 Throughout this course, your goal has been to work toward a [Minimum Viable Product](../learners/reference.md#minimum-viable-product) (MVP), also referred to as the first release — the smallest version of the product that still delivers real, usable value.
 
-As a recap from the [Product Discovery](../episodes/requirements.md) chapter, you created your product backlog (as a User Story Map) and developed your first release plan focused on your top-priority user identified in [Challenge 2: Ranking the User Types / Personas for the required Product](../episodes/requirements.md#user-personas) (in the [Product Discovery phase](../episodes/requirements.md)). The purpose of this was to help you deliver real, end-to-end value for that single user, allowing you to test assumptions and ensure the product works fully for that user before expanding to others.
+As a recap from the [Product Discovery](../episodes/requirements.md) chapter, you created your product backlog (as a User Story Map) and developed your first release plan focused on your top-priority user identified in [Challenge 2: Ranking the User Types / Personas for the required Product](../episodes/requirements.md##challenge-2-ranking-the-user-types-personas-for-the-required-product-5-minutes). The purpose of this was to help you deliver real, end-to-end value for that single user, allowing you to test assumptions and ensure the product works fully for that user before expanding to others.
 
 In real-world projects, teams rarely have unlimited time, budget, or resources to satisfy every user at once. Agile encourages you to make strategic choices — deciding which user’s needs will deliver the most value first. This approach helps you focus limited resources where they’ll have the greatest impact. 
 
@@ -144,7 +144,7 @@ Others are __"Backlog Enhancement"__, __"Backlog Grooming"__ or __"Backlog Pruni
 ::::::::::::::::::::::::::::::::::::: 
 
 
-Our [Product Backlog](../learners/reference.md#product-backlog) is once more up to date with the latest set of requirements from the [Stakeholder(s)](../learners/reference.md#stakeholder) broken down into User Stories. We are now ready to do the [Sprint Planning meeting](../learners/reference.md#sprint-planning), where we will select the next subset of User Stories to go into the [Sprint Backlog](../learners/reference.md#sprint-backlog). 
+Our [Product Backlog](../learners/reference.md#product-backlog) is once more up to date with the latest set of requirements from the [Stakeholder(s)](../learners/reference.md#stakeholder) broken down into User Stories. We are now ready to do the [Sprint Planning](../learners/reference.md#sprint-planning)  meeting, where we will select the next subset of User Stories to go into the [Sprint Backlog](../learners/reference.md#sprint-backlog), and we can return to [Chapter 4](../episodes/sprint_planning.md) to do this.
 
 
 ::::::::::::::::::::::::::::::::::::: keypoints 

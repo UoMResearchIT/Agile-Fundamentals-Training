@@ -8,7 +8,7 @@ exercises: 0
 * You are going to spend the day being part of a [Scrum Team](../learners/reference.md#scrum-team), working together on a micro-project.
 * We will be adopting the various [Scrum](../learners/reference.md#scrum) roles as defined in [the reference section](../learners/reference.md#roles). In this course, you will be working in Scrum Teams and will assume the following three Scrum roles:
     * [Scrum Master](../learners/reference.md#scrum-master): Each team will have one Scrum Master. Participants who express interest in this role will act as the Scrum Master. The expected responsibilities are [here](../profiles/profiles.html#scrum-master)
-    * [Product Owner](../learners/reference.md#product-owner) (P.O): Each team will have one P.O. Participants who express interest in this role will act as the P.O. P.O represent the [Stakeholders](../learners/reference.md#stakeholder), who are only "lightly engaged" with the process, and will help you clarify requirements as needed. The expected responsibilities of the P.O are [here](../profiles/profiles.html#product-owner).
+    * [Product Owner](../learners/reference.md#product-owner) (P.O): Each team will have one P.O. In some cases, participants who express interest in this role will act as the P.O. The P.O represents the [Stakeholders](../learners/reference.md#stakeholder), who are only "lightly engaged" with the process, and will help you clarify requirements as needed. The expected responsibilities of the P.O are [here](../profiles/profiles.html#product-owner).
     * [Developer](../learners/reference.md#developer). The remaining participants in each team will act as Developers. The expected responsibilities are [here](../profiles/profiles.html#developer).
 
 
@@ -62,7 +62,7 @@ exercises: 0
 
 
 ## Scrum Development Cycle Overview
-As we explained in the PART 1 of this course, [Scrum](../learners/reference.md#scrum) encourages the mindset where change is the norm and allows the software development process to embrace that change.
+As we explained in the slides in part 1 of this course, [Scrum](../learners/reference.md#scrum) encourages the mindset where change is the norm and allows the (software) development process to embrace that change.
 The Scrum methodology fulfils this philosophy by using Sprint Cycles. Each [Iteration](../learners/reference.md#iteration) (sprint) last 2-4 weeks, and gives the [Stakeholders](../learners/reference.md#stakeholder) and [Product Owner](../learners/reference.md#product-owner) a chance to update priorities for the following sprint.
 
 ![Scrum Development Cycle](./fig/scrum_develpment1.png){alt='Scrum Development, from slides'}[Image Source: Agile Methods for RSEs](../episodes/references_citation.md)
