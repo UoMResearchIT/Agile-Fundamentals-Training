@@ -175,7 +175,7 @@ A User Story Map is composed of several essential elements that, when combined, 
   
 We’re going to explore each part of the User Story Map and see how it helps us build a Product Backlog. To make things easier to follow, we’ll use a sample product — ‘The Rental Booking Product’ (similar to Booking.com or Airbnb) — just to show you how each step works. This is only for illustration. After each step, you’ll then practise by applying the same method to our real product. By the end, you’ll have created your own initial Product Backlog as a User Story Map.
 
-#### 1. Define User Personas
+#### i. Define User Personas
 
 We start our User Story Map by defining the User personas. _User Personas are fictional representations of your actual users. They help teams deeply understand who they are building for_ [[Atlassian](https://community.atlassian.com/forums/App-Central-articles/Understanding-Structure-of-the-User-Story-Map/ba-p/2863853)].
 
@@ -222,24 +222,24 @@ Decide:
 :::::::::::::::::::::::::::::::::::::
 
 
-#### 2. Define User Activities
+#### ii. Define User Activities
 
 The backbone of a User Story Map represents the key actions users take while interacting with product. These top-level actions, often referred to as user goals, provide the framework for organising the rest of the map.
 
 How to define effective user activities?
 
-- **Center on user goals:** Think about what the user is trying to achieve, not just the features you plan to build.
+- **Centre on user goals:** Think about what the user is trying to achieve, not just the features you plan to build.
 - **Sequence logically:** Lay out activities in the order a user would naturally perform them.
 - **Organize related actions:** Group similar activities together to create a clear, structured view.
 
-User activities explain the purpose behind your development "why", while the underlying tasks and user stories provide the specific steps and details needed to deliver it.
+User activities explain the purpose behind your development, while the underlying tasks and user stories provide the specific steps and details needed to deliver it.
 
 **Example:** User activities for the the 'Rental Booking' product are demonstrated in the picture below:
 
 ![User Activities for Rental Booking product](./fig/USM-Activities.png){alt='User Activities for Rental Booking product.'} 
 
 
-#### 3. Identify Epics (Steps) from User Activities
+#### iii. Identify Epics (Steps) from User Activities
 
 Beneath every user activity, you define the larger features or work areas called epics that help achieve that activity.
 
@@ -256,7 +256,7 @@ Defining epics allows you to:
 ![Epics for the Rental Booking product](./fig/USM-ActivitiesAndEpics.png){alt='Epics for the Rental Booking product.'} 
 
 
-#### 4. Break Down Epics into User Stories
+#### iv. Break Down Epics into User Stories
 
 User stories describe specific features or requirements from the perspective of the user. They explain who needs it, what they need, and why it matters. Epics group related User Stories into higher-level feature areas. Breaking down an Epic into User Stories helps the team define smaller, actionable pieces of work that can be planned, developed, and delivered incrementally.
 
@@ -280,14 +280,14 @@ The text in each User Story box in the diagram shown above is a short User Story
 
 To ensure high-quality User Stories, it’s important to follow a few widely accepted rules:
 
-- **Use a consistent format User story structure**
+- **Use a consistent format for a User Story structure**
   
 ```text
 As a <user role>,
 I want <activity>
 so that <business value>
 ```
-see example given in figure below for the 'Rental Booking product'
+See the example given in the figure below for the 'Rental Booking' product.
 
 - **Acceptance criteria** - Acceptance Criteria are conditions that a product must satisfy to be accepted by a user, customer or other stakeholder. These are best written using the Cucumber language and Gherkin syntax.
 
@@ -296,7 +296,7 @@ Given <condition>
 When <trigger>
 Then <result/outcome>
 ```
-see example of Acceptance Criteria given in figure below for the 'Rental Booking product'
+See the example of Acceptance Criteria given in the figure below for the 'Rental Booking' product.
 
 - **INVEST** helps to remember a widely accepted set of criteria, or checklist, to assess the quality of a user story. 
   - I (Independent) 
@@ -306,7 +306,7 @@ see example of Acceptance Criteria given in figure below for the 'Rental Booking
   - S (Small) 
   - T (Testable)
 
-**Example:** User Stroies with the Acceptance Criteria for a 'Rental Booking product'
+**Example:** User Stories with the Acceptance Criteria for a 'Rental Booking' product:
 
 ![Detailed User Stories for Rental Booking product](./fig/USM-StoryTemplateAcceptanceCriteria.png){alt='Detailed User Stories for Rental Booking product.'} 
  
@@ -316,8 +316,6 @@ Connecting user stories to the higher-level activities and epics on your map pro
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Challenge 3: Create User Story Map for the product (15 minutes)
-
-In your teams, have a go at the P.O. role
 
 **Step 1: Brainstorm User Activities**
 
@@ -333,11 +331,12 @@ In your teams, have a go at the P.O. role
 **Step 3: Break Epics into User Stories**
 
 - Write _User Stories_ (specific actions to achieve the epic) under each _Epic_.  
-- At this point just write the title of the User Story as depicted in Figure (placeholder) and Avoid technical details and Acceptance Criteria at this stage, we will write the details after priositisation and release plan ([section 2.1.1.5.](#2115-prioritisation-of-user-stories--release-planning)). This builds the vertical dimension of the map (from abstract goals to concrete actions).
+- For the purpose of this course, at this point just add the title of the User Story and avoid any technical details or Acceptance Criteria at this stage. We will write these details after we have discussed prioritisation and release planning in the next section. 
+- This builds the vertical dimension of the map (from abstract goals to concrete actions).
 
 **Step 4: Review and Refine User Stories**
 
-- Review the User Stories created in Step 3. If a User Story is too large or covers multiple actions, break it down into smaller, more manageable User Stories. Use the [INVEST criteria](https://uomresearchit.github.io/Agile-Fundamentals-Training/reference.html#i-n-v-e-s-t--criteria) as a brief guide to check the quality of your User Stories
+- Review the User Stories created in Step 3. If a User Story is too large or covers multiple actions, break it down into smaller, more manageable User Stories. Use the [INVEST criteria](https://uomresearchit.github.io/Agile-Fundamentals-Training/reference.html#i-n-v-e-s-t--criteria) as a brief guide to check the quality of your User Stories.
 
 **Further Instructions**
 
@@ -350,7 +349,7 @@ In your teams, have a go at the P.O. role
 
 ### 3.2.3. Prioritisation of User Stories & Release Planning 
 
-As so far we have created our User Story Map and identified our User Activities, Epics, and User Stories, in this section we will learn:
+So far we have created our User Story Map and identified our User Activities, Epics, and User Stories. In this section, we will learn:
 
 - how to prioritise our User Stories, 
 - create a release plan, 
@@ -358,21 +357,21 @@ As so far we have created our User Story Map and identified our User Activities,
 
 To support this, we use **Swimlanes**.  Swimlanes are horizontal bands that represent planned product releases or iterations. They allow us to visually organise the backlog and decide what to build first. By slicing the story map into swimlanes, we can separate the MVP features from those that can be delivered in later releases.
 
-#### 1.	Prioritise stories using MoSCoW
+#### i.	Prioritise stories using MoSCoW
    
 In order to identify which stories are most important and should be worked on first, we will prioritise them using MoSCoW labels.
 
 - **M (Must-have):** These are the requirements needed for the project's success.
 - **S (Should-have):** These are important requirements for the project but not necessary.
-- **C (Could-have):** These requirements are “nice to have.” But don’t have as much impact as the others. 
+- **C (Could-have):** These requirements are “nice to have”, but don’t have as much impact as the others.
 - **W (Won’t-have this time):** These requirements aren’t a priority for the project.
 
-**Example:** User Stories with MoSCoW labels for 'Rental Booking product'
+**Example:** User Stories with MoSCoW labels for 'Rental Booking' product
 
 ![Prioritised User Stories with MoSCoW labels for Rental Booking product](./fig/USM-MUSCOW-labelled.png){alt='Prioritised User Stories with MoSCoW labels for Rental Booking product.'} 
 
 
-#### 2. Organise User Stories from Top to Bottom
+#### ii. Organise User Stories from Top to Bottom
 
 After prioritisng we will arrange the MoSCoW categories into swimlanes so each release delivers cohesive user value. The highest priority (Must-have labelled) stories will go into top lane.
 
@@ -386,7 +385,7 @@ After prioritisng we will arrange the MoSCoW categories into swimlanes so each r
 ![Organised User Stories with MoSCoW labels for Rental Booking product](./fig/USM-MUSCOW-labelled-arranged.png){alt='Organised User Stories with MoSCoW labels for Rental Booking product.'} 
 
 
-#### 3. Plan Release
+#### iii. Plan Release
 
 Now that we’ve prioritised our stories and organised them into swimlanes, the next step is to think about how we release value to our users. Release planning is not only about finding the MVP — it’s about shaping a roadmap of incremental deliveries that keep adding value over time.
 
@@ -406,7 +405,7 @@ In short, release planning helps us make tough choices about what to deliver fir
 ![Release plan for Rental Booking product](./fig/USM-Releases.png){alt='Release plan for Rental Booking product.'} 
 
 
-By combining swimlanes with MoSCoW prioritisation, you can clearly see what to build first (MVP), what comes next, and what can be deferred and by structuring your story map into swimlanes, you can better align development to your product roadmap.
+By combining swimlanes with MoSCoW prioritisation, you can clearly see what to build first (MVP), what comes next, and what can be deferred. By structuring your story map into swimlanes, you can better align development to your product roadmap.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
@@ -453,7 +452,7 @@ During this lesson, you focused on discovering user journeys, planning releases,
 
 In real-world projects, teams rarely have unlimited time, budget, or resources to satisfy every user at once. By concentrating on the top-priority persona, you learn how to make strategic decisions under constraints, ensuring limited effort delivers the most value and insight.
 
-In the upcoming lessons, you’ll extend value to the additional essential personas identified in [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-the-required-product-5-minutes). This ensures the product evolves into a balanced, ecosystem-ready solution that supports all critical users.
+In the upcoming lessons, you may extend value to additional essential personas identified in [Challenge 2](#challenge-2-ranking-the-user-types--personas-for-the-required-product-5-minutes). This ensures the product evolves into a balanced, ecosystem-ready solution that supports all critical users.
 
 In short, release planning helps you make tough choices about what to deliver first, what to deliver next, and what can wait — ensuring the product grows in a sustainable and valuable way.
 

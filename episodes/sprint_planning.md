@@ -41,15 +41,15 @@ Prepare thoroughly in advance and use the diagrams to explain concepts visually 
 
 ## 4.1. Introduction
 
-To recap from previous Chapters, you’ve learned how to move from [Product Discovery](../episodes/requirements.md#21defining-the-product) phase to defining and organising stakeholder needs through the [Product Backlog](../learners/reference.md#product-backlog). You worked with the[Product Owner](../learners/reference.md#product-owner) (P.O.) to translate these insights into clear, prioritised User Stories. Through [Backlog Refinement](../episodes/backlog_refinement.md), you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
+To recap from previous Chapters, you’ve learned how to move from the [Product Discovery](../episodes/requirements.md#defining-the-product) phase to defining and organising stakeholder needs through the [Product Backlog](../learners/reference.md#product-backlog). You worked with the [Product Owner](../learners/reference.md#product-owner) (P.O.) to translate these insights into clear, prioritised User Stories. Through [Backlog Refinement](../learners/reference.md#backlog-refinement), you developed these stories further by breaking down large Epics into smaller actionable items, adding descriptions and acceptance criteria, and ensuring each story aligns with business value.
 
 Now, it’s time to move forward. In this next chapter, you’ll learn how to take that refined Product Backlog and plan your Sprint. In Scrum, a sprint is a short, time-boxed period during which the Scrum Team works to complete a set of [product backlog items](../learners/reference.md#product-backlog-item-pbi). Sprints typically last two to four weeks. 
 
 Sprint planning is a Scrum event held at the beginning of a sprint to set expectations for upcoming work. The team collaborates to define sprint goals, determine what work can be accomplished within the sprint, and outline the steps for completing the necessary tasks. 
 
-The key participants of the Sprint planning meetings are the P.O., the [Development Team](../learners/reference.md#development-team) and Scrum Master. 
+The key participants of the Sprint planning meetings are the P.O., the [Development Team](../learners/reference.md#development-team) and the Scrum Master. 
 
-- The P.O. defines the sprint goal (we will cover it in detail in the [section below](../episodes/sprint_planning.md#331define-the-sprint-goal)) based on the value that they seek and what backlog items contribute to that goal.
+- The P.O. defines the sprint goal (we will cover it in detail in the [section below](../episodes/sprint_planning.md#define-the-sprint-goal)) based on the value that they seek and what backlog items contribute to that goal.
 - The Development Team needs to understand how they can or can't deliver that goal.
 - The Scrum Master chairs the meeting, ensuring that the planning process is followed and that everybody participates and understands.
 
@@ -61,18 +61,18 @@ Here is a reminder of the slide that visualises the [Sprint Planning](../learner
 
 ::::::::::::::::::::::::::::::::::::: callout
 
-**Input** to the Sprint Planning is the refined Product Backlog. 
+The **input** to the Sprint Planning is the refined Product Backlog. 
 
-**Outcome** to the Sprint Planning is Sprint Backlog, created after the team agrees on a clear Sprint Goal and understands how they will work toward it.
+The **outcome** of the Sprint Planning is a Sprint Backlog, created after the team agrees on a clear Sprint Goal and understands how they will work toward it.
 
 :::::::::::::::::::::::::::::::::::::
 
 
 ## **4.2. Prepare for the Sprint Planning Meeting**
 
-> **Note:** _If you are about to plan your **first sprint**, you can skip Section 3.2 and head straight to Section 3.3._
+> **Note:** _If you are about to plan your **first sprint**, you can skip Section 4.2 and head straight to Section 4.3._
 
-Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during [Sprint Retrospective](../learners/reference.md#sprint-retrospective) Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
+Before you jump into Sprint Planning, take a moment to remember the lessons from your last sprint. The improvements your team identified during the [Sprint Retrospective](../learners/reference.md#sprint-retrospective) Meeting should guide how you plan and work in the new sprint. This helps you avoid repeating old mistakes and encourages continuous improvement.
 
 
 ::::::::::::::::::::::::::::::::::::: challenge 
@@ -99,7 +99,7 @@ The main steps in the sprint planning meeting are:
 3.	Estimate Effort / Story Points
 4.	Create the Sprint Backlog & Commit for the Next Sprint
    
-We will explore each of these activities in detail below, with hands-on exercises to practice and understand them. You will also see examples using the same "Rental Booking" product featured in [Chapter 1]((../episodes/requirements.md#1defining-the-product)) for demonstration purposes.
+We will explore each of these activities in detail below, with hands-on exercises to practice and understand them. You will also see examples using the same "Rental Booking" product featured in [Chapter 3](../episodes/requirements.md#defining-the-product) for demonstration purposes.
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -115,7 +115,7 @@ We will explore each of these activities in detail below, with hands-on exercise
 
 ## Instrutors Guide: Section Planning Across Sprints
 
-The entire DoD section 3.3.0., along with the associated Challenge 2, only needs to be addressed in Sprint 1. For the rest of the Sprints it would be covered in Sprint Retrospective Chapter.
+The entire DoD section 4.3.0., along with the associated Challenge 2, only needs to be addressed in Sprint 1. For the rest of the Sprints it would be covered in Sprint Retrospective Chapter.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -130,7 +130,7 @@ To avoid this, Scrum teams establish a shared agreement called the Definition of
 ### 4.3.0.	Definition of Done (DoD)
 
 - The Definition of Done includes all of the characteristics and standards an [Increment](../learners/reference.md#increment) needs to meet in order to be released.
-- The DoD should be inspected and adapted at the [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
+- The DoD should be inspected and adapted at the [Sprint Retrospective](../learners/reference.md#sprint-retrospective). 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 What are some best practices for creating a definition of done?
@@ -161,7 +161,7 @@ The DoD starts with organisational standards that all teams must follow as a min
 ::::::::::::::::::::::::::::::::::::: challenge
 ## Challenge 2: Create Your Team’s Definition of Done (5 minutes)
 
-> **Note:** This Challenge only needs to be done in Sprint 1. For the rest of Sprints teams will be inspecting and adapting their DoD during the [Sprint Retrospective](../episodes/sprint_retro.md#62-sprint-retrospective-meeting). 
+> **Note:** This Challenge only needs to be done in Sprint 1. For the rest of Sprints teams will be inspecting and adapting their DoD during the [Sprint Retrospective](../learners/reference.md#sprint-retrospective). 
 
 1. As a team, think about everything that must be completed for a product increment to be usable and valuable.
 Write each activity or condition on a separate sticky note and place them on the board.
@@ -170,6 +170,7 @@ Write each activity or condition on a separate sticky note and place them on the
    - Ask: Is this required for every user story to be considered done?
 4. Agree as a team on which items should be included in your Definition of Done.
    - Remove items that describe how work is done (tasks) rather than when it is done.
+   - (Don't throw these items away! They might be useful then defining Acceptance Criteria on upcoming tasks.)
 5. Take a team vote to confirm that everyone agrees with the Definition of Done.
 
 ::::::::::::::::::::::::::::::::::::: 
@@ -199,7 +200,7 @@ The concept of SMART plays an important role in setting sprint goals. SMART stan
 
 Following SMART ensures that you set attainable goals that provide measurable results and contribute to your larger organizational objectives.
 
-**You can see examples of sprint goals for the "Rental Booking" product in the image below:**
+**You can see examples of sprint goals for the 'Rental Booking' product in the image below:**
 
 ![Examples of Sprint Goals for Rental Booking product](./fig/USM-Just-Sprint-Goals.png){alt='Examples of Sprint Goals for Rental Booking product'}
 
@@ -207,7 +208,7 @@ Following SMART ensures that you set attainable goals that provide measurable re
 
 Once the Sprint Goal is clear, the next step is to identify the user stories that will help achieve it. The P.O. presents the high-priority items from the product backlog, and the team discusses which ones best support the Sprint Goal. 
 
-**Examples of candidate backlog items for the Sprint Goals defined for the "Rental Booking" product are shown in the image below:**
+**Examples of candidate backlog items for the Sprint Goals defined for the 'Rental Booking' product are shown in the image below:**
 
 ![Candidate Backlog Items Supporting Rental Booking Sprint Goals](./fig/USM-Sprint-Goal-Identified-UserStories.png){alt='Candidate Backlog Items Supporting Rental Booking Sprint Goals'}
 
@@ -238,7 +239,7 @@ As a team, work with your P.O. to define a clear Sprint Goal.
 
 ### 4.3.3.	Estimate Stories with relative Story Points
    
-Sprint planning requires some level of [estimation](../learners/reference.md#estimation). A Story point is a number that represents:
+Sprint planning requires some level of [estimation](../learners/reference.md#estimation). A Story Point is a number that represents:
 
 - **Volume:** How much there is
 - **Complexity:** How difficult it is
@@ -247,10 +248,10 @@ Sprint planning requires some level of [estimation](../learners/reference.md#est
 
 Story points are relative, and are not connected to any specific unit of measure.
 
-Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less time, while larger numbers (e.g., 20 or 50) indicate that the story will take more time.
+Planning Poker is a game used to obtain a consensus on how long each User Story will take to complete. Each team member has a set of poker cards with a time estimation written on the back (e.g., ‘don’t know’, ‘infinity’, 0, ½, 1, 3, 5, 10, 13, 20, 50, 100’). In this scale, smaller numbers (e.g., 1) indicate that the story will take less effort, while larger numbers (e.g., 20 or 50) indicate that the story will take more effort.
 
 
-::::::::::::::::::::::::::::::::::::callout:
+:::::::::::::::::::::::::::::::::::: callout
 
 A team can only make estimations based on what they have learnt so far. As more sprints are completed, the team's ability to predict and reach a consensus on how long tasks will take will improve.
 
@@ -258,14 +259,14 @@ A team can only make estimations based on what they have learnt so far. As more 
 
 
 
-![A Typical set of Planning Poker cards](fig/poker.jpg){alt='Planning Poker cards.'}
+![A typical set of Planning Poker cards](fig/poker.jpg){alt='Planning Poker cards.'}
 
-To play Planning Poker, the following steps are repeated for each priority Issue:
+To play Planning Poker, the following steps are repeated for each User Story that could contribute towards the Sprint Goal:
 
-1.	Each player estimates the relative time that the User Story will take and plays the respective card face-down, so nobody can see.
+1.	Each player estimates the relative effort required for the User Story and plays the respective card face-down, so nobody can see.
 2.	When every player has played a card, they are all turned over simultaneously and the answers compared. Team members are invited to explain why they chose their estimates, particularly those with very different answers to the rest of the team.
-3.	Steps 1 and 2 are repeated until a consensus is reached amongst the whole team.
-4.	The agreed time estimate (in days or story points) is added to the User Story. 
+3.	Steps 1 and 2 may be repeated until a consensus is reached amongst the whole team.
+4.	The agreed estimate (in story points) is added to the User Story. 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 
@@ -283,7 +284,7 @@ If it is likely that a consensus is not going to be reached after a few rounds, 
 - Estimates are relative — compare all stories to the smallest story in the list, not to a fixed time.
 - **Example:** If Story B is roughly twice as complex as Story A, it gets about twice the points.
 - Story points help teams plan, address uncertainty or risk, and commit to achievable work, without bias or emotional attachment.
-- Story points reward team members for solving problems based on difficulty, not time spent. 
+- Story points reward team members for solving problems based on multiple measurements, not simply time spent. 
 
 ::::::::::::::::::::::::::::::::::::: 
 
@@ -292,12 +293,12 @@ If it is likely that a consensus is not going to be reached after a few rounds, 
 
 ## Challenge 4: Estimate Stories with relative Story Points (10 minutes)
 
-As a team, estimate the effort required for the selected candidate user stories in relation to your Sprint Goal from [Challenge 1](../episodes/sprint_planning.md#challenge-1-define-the-sprint-goal-7-minutes) above.
+As a team, estimate the effort required for the selected candidate user stories in relation to your Sprint Goal from [Challenge 3](../episodes/sprint_planning.md#challenge-3-define-the-sprint-goal--identify-candidate-backlog-items-5-minutes) above.
 
 **Decide**
 
 - Evaluate each story for how much work there is (volume), how difficult it is (complexity), how familiar the team is with the work (knowledge), and what is unknown or risky (uncertainty).
-- Use Planning Poker to estimate story points **relatively**, by comparing each story to the smallest or simplest story.
+- Use Planning Poker to estimate story points **relatively**, by comparing each story to the smallest or simplest story (ideally, start with a simpler story first so this measure can be approximated).
 - Reach a team consensus on each story’s estimate.
 - Estimates should assume that each story meets the agreed Definition of Done (DoD).
 
@@ -341,9 +342,9 @@ The Sprint Backlog is the set of user stories that the team commits to completin
 - The user stories or product backlog items selected to achieve the Sprint Goal.
 - The effort estimates and priorities agreed on by the team.
 
-The process so far defining the Sprint Goal, selecting candidate backlog items, estimating effort, and validating scope has laid the foundation for creating a realistic, actionable sprint backlog.
+The process so far in defining the Sprint Goal, selecting candidate backlog items, estimating effort, and validating scope has laid the foundation for creating a realistic, actionable sprint backlog.
 
-Referring back to the introductory presentation, we can see that we now have the information required to create the kanban style sprint backlog, as shown below:
+Referring back to the introductory presentation, we can see that we now have the information required to create the [Kanban](../learners/reference.md#kanban-workflow) style sprint backlog, as shown below:
 
 ![The Sprint Backlog Kanban Board](./fig/sprint_backlog_kanban.png){alt='Kanban Style Sprint Backlog visualisation from slides'} [Image Source: Agile Methods for RSE](../episodes/references_external.md)
 
@@ -377,6 +378,6 @@ Now that the Sprint Goal is validated and effort estimates are known, it’s tim
 - A clear DoD ensures quality, minimizes rework, and aligns team members on expectations for completion.
 - DoD should be collaboratively defined, visible, and regularly updated as the team learns and evolves.
 - The Development Team add a story point estimate for each User Story. One way to do this is by playing Planning Poker.
-- The Development Team collectively decide on which User Stories will go into the upcoming Sprint and agree to a [Sprint Goal](../learners/reference.md#sprint-goal).
+- The Development Team collectively decide on which User Stories will go into the upcoming Sprint and agree to a [Sprint Goal](../learners/reference.md#sprint-goal), thus creating a [Kanban](../learners/reference.md#kanban-workflow) style [Sprint Backlog](../learners/reference.md#sprint-backlog).
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
