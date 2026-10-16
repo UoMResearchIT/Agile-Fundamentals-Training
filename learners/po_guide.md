@@ -119,6 +119,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 ---
 
 ## 4. User Story Map
+<img width="16384" height="4598" alt="USM" src="https://github.com/user-attachments/assets/00f11ea5-614a-4dbc-8bbe-cf6178e3059a" />
 
 
 ## Activity 1 — Plan the Neighbourhood
