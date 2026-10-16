@@ -120,20 +120,6 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ## 4. User Story Map
 
-``` text
-
-┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐
-│          ACTIVITY 1          │        │          ACTIVITY 2          │        │          ACTIVITY 3          │        │          ACTIVITY 4          │        │          ACTIVITY 5          │        │          ACTIVITY 6          │
-│    PLAN THE NEIGHBOURHOOD    │        │   CONNECT THE NEIGHBOURHOOD  │        │    BUILD RESIDENTIAL AREAS   │        │   PROVIDE COMMUNITY SERVICES │        │     CREATE COMMERCIAL AREA   │        │   VALIDATE THE NEIGHBOURHOOD │
-└──────────────────────────────┘        └──────────────────────────────┘        └──────────────────────────────┘        └──────────────────────────────┘        └──────────────────────────────┘        └──────────────────────────────┘
-   ┌────────┐ ┌────────┐ ┌────────┐       ┌──────────┐ ┌──────────┐       ┌──────────┐ ┌──────────┐       ┌───────┐ ┌───────┐ ┌───────┐ ┌───────┐       ┌──────────┐ ┌──────────┐       ┌──────────┐ ┌──────────┐
-   │  1.1   │ │  1.2   │ │  1.3   │       │   2.1    │ │   2.2    │       │   3.1    │ │   3.2    │       │  4.1  │ │  4.2  │ │  4.3  │ │  4.4  │       │   5.1    │ │   5.2    │       │   6.1    │ │   6.2    │
-   │Define  │ │Define  │ │Define  │       │Connect  │ │  Build   │       │ Provide │ │ Maintain│       │Provide│ │Provide│ │Provide│ │Provide│       │ Provide │ │ Maintain│       │ Assess │ │ Assess │
-   │Residential│Commercial│Community│      │Existing │ │   Road   │       │ Housing │ │ Housing │       │School │ │ Parks │ │Health │ │ Banks │       │Business │ │Commercial│       │Infra-  │ │Service │
-   │ Areas  │ │ Space  │ │Services│       │ City    │ │ Network  │       │         │ │Consistency│     │       │ │       │ │       │ │       │       │ Space  │ │Consistency│    │structure│ │ Access │
-   └────────┘ └────────┘ └────────┘       └──────────┘ └──────────┘       └──────────┘ └──────────┘       └───────┘ └───────┘ └───────┘ └───────┘       └──────────┘ └──────────┘       └──────────┘ └──────────┘
-
-```
 
 ## Activity 1 — Plan the Neighbourhood
 
