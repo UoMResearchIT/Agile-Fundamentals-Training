@@ -304,7 +304,7 @@ For this exercise, split the following stories into smaller user stories. The or
 Split into:
 
 * **3.1.1a Add One Home** — Add one home to demonstrate the basic housing capability.
-* **3.1.1b Add Additional Homes** — Extend the housing in the residential areas.
+* **3.1.1b Add More Homes** — Extend the housing in the residential areas.
 * **3.1.1c Complete Residential Housing** — Complete the required 8 homes in each residential area.
 
 ### 4.1.1 Place Schools
@@ -340,7 +340,7 @@ Split into:
 Split into:
 
 * **5.1.1a Place One Shop** — Place an initial shop in the commercial area.
-* **5.1.1b Add Further Shops** — Extend the commercial area with additional shops.
+* **5.1.1b Add More Shops** — Extend the commercial area with additional shops.
 
 ### 3.2.1 Keep Housing Consistent
 
@@ -356,63 +356,81 @@ Split into:
 * **5.2.1a Standardise Shop Design**
 * **5.2.1b Complete the Commercial Area**
 
-> **Important:** Once a story is split, the original story is replaced by the smaller stories for release planning. Do not assign both the original and split stories to releases.
+### 6.1.1 Check Connectivity
+
+Split into:
+
+* **6.1.1a Validate Initial Connectivity** — Check that the initial neighbourhood prototype connects to the existing city road and that the roads and areas included in the prototype are connected.
+* **6.1.1b Validate Complete Connectivity** — Check that all required residential areas, community facilities and the commercial area are connected to the road network, with no isolated areas or dead ends.
+
+### 6.2.1 Check Service Access
+
+Split into:
+
+* **6.2.1a Validate Initial Service Access** — Check that the initial school, park, hospital and bank are connected to the road network and that the residential area served by each facility has access to it.
+* **6.2.1b Validate Complete Service Access** — Check that each of the four residential areas has access to a school, park, hospital and bank, in accordance with the neighbourhood requirements.
+
+> **Important:** Once a story is split, the original story is replaced by the smaller stories for release planning. Do not assign both the original and split stories to releases. Use the `a` stories for the initial MVP where appropriate and the `b` stories for completing the neighbourhood in Release 2.
 
 ---
 
 ## 7. Release Plan
 
-### MVP — Core Neighbourhood Layout
+### MVP — Build the Initial Neighbourhood Prototype
 
 **MVP Definition**
 
-The MVP is the smallest complete version that demonstrates the core value of the product and allows the City Planner to explore the neighbourhood and provide feedback.
+The MVP is the smallest usable version of the product that demonstrates its core value and allows the City Planner to explore, review and provide feedback on an initial neighbourhood layout.
 
 **Release Goal**
 
-Create a small but complete neighbourhood prototype in the first sprint, with basic housing, services, shops and connected roads.
+Create an initial neighbourhood prototype in the first sprint, with defined residential and commercial areas, connected roads, one home, one school, one park, one hospital, one bank and one shop. The prototype should be ready for review, with further housing, facilities, consistency improvements and complete service coverage planned for Release 2.
 
 **Stories included in the MVP:**
 
-* **1.1.1 Define Residential Areas**
-* **1.2.1 Define Commercial Area**
-* **1.3.1 Define Service Areas**
-* **2.1.1 Create Neighbourhood Entrance**
-* **2.2.1 Build Main Neighbourhood Road**
-* **2.2.2 Build Internal Roads**
-* **3.1.1a Add One Home**
-* **4.1.1a Place One School**
-* **4.2.1a Place One Park**
-* **4.3.1a Place One Hospital**
-* **4.4.1a Place One Bank**
-* **5.1.1a Place One Shop**
-* **6.1.1 Check Connectivity**
-* **6.2.1 Check Service Access**
+- 1.1.1 Mark Out Residential Areas
+- 1.2.1 Mark Out the Commercial Area
+- 1.3.1 Mark Out Service Areas
+- 2.1.1 Create Neighbourhood Entrance
+- 2.2.1 Build Main Neighbourhood Road
+- 2.2.2 Build Internal Roads
+- 3.1.1a Add One Home
+- 4.1.1a Place One School
+- 4.2.1a Place One Park
+- 4.3.1a Place One Hospital
+- 4.4.1a Place One Bank
+- 5.1.1a Place One Shop
+- 6.1.1a Validate Initial Connectivity
+- 6.2.1a Validate Initial Service Access
 
-### Release 2 — Expand the Neighbourhood
+### Release 2 — Complete the Neighbourhood
 
 **Release Goal**
 
-Extend the MVP to meet the full neighbourhood requirements and improve consistency.
+Extend the MVP to meet the full neighbourhood requirements, including the required housing, facilities and shops, and ensure that the neighbourhood is connected, accessible and visually consistent.
 
 **Stories included:**
 
-* **3.1.1b Add Additional Homes**
-* **3.1.1c Complete Residential Housing**
-* **3.2.1a Apply Consistent Design to Initial Homes**
-* **3.2.1b Apply Consistent Design Across All Housing**
-* **4.1.1b Place Second School**
-* **4.2.1b Place Second Park**
-* **4.3.1b Place Second Hospital**
-* **4.4.1b Place Second Bank**
-* **5.1.1b Add Further Shops**
-* **5.2.1a Standardise Shop Design**
-* **5.2.1b Complete the Commercial Area**
-* **6.1.1 Check Connectivity**
-* **6.2.1 Check Service Access**
+- 3.1.1b Add More Homes
+- 3.1.1c Complete Residential Housing
+- 3.2.1a Apply Consistent Design to Initial Homes
+- 3.2.1b Apply Consistent Design Across All Housing
+- 4.1.1b Place Second School
+- 4.2.1b Place Second Park
+- 4.3.1b Place Second Hospital
+- 4.4.1b Place Second Bank
+- 5.1.1b Add More Shops
+- 5.2.1a Standardise Shop Design
+- 5.2.1b Complete the Commercial Area
+- 6.1.1b Validate Complete Connectivity
+- 6.2.1b Validate Complete Service Access
 
-### Release 3 — Refine Based on Feedback
+### Release 3 — Refine the Neighbourhood Based on Feedback
 
-Use feedback from the City Planner and stakeholders to identify and prioritise further changes.
+**Release Goal**
 
-New or changed stories should be added to the Product Backlog based on what is learned from the previous releases.
+Improve the neighbourhood based on feedback from the City Planner and relevant stakeholders, prioritising changes that improve usability, layout, accessibility or consistency.
+
+**Stories included:**
+
+To be determined based on feedback and backlog prioritisation. Add new or updated user stories to the Product Backlog to capture the agreed improvements, then select the highest-priority stories for Release 3.
