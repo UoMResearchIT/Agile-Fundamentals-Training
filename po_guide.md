@@ -119,21 +119,8 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 ---
 
 ## 4. User Story Map
+<img width="16384" height="4598" alt="USM" src="https://github.com/user-attachments/assets/00f11ea5-614a-4dbc-8bbe-cf6178e3059a" />
 
-``` text
-
-┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐        ┌──────────────────────────────┐
-│          ACTIVITY 1          │        │          ACTIVITY 2          │        │          ACTIVITY 3          │        │          ACTIVITY 4          │        │          ACTIVITY 5          │        │          ACTIVITY 6          │
-│    PLAN THE NEIGHBOURHOOD    │        │   CONNECT THE NEIGHBOURHOOD  │        │    BUILD RESIDENTIAL AREAS   │        │   PROVIDE COMMUNITY SERVICES │        │     CREATE COMMERCIAL AREA   │        │   VALIDATE THE NEIGHBOURHOOD │
-└──────────────────────────────┘        └──────────────────────────────┘        └──────────────────────────────┘        └──────────────────────────────┘        └──────────────────────────────┘        └──────────────────────────────┘
-   ┌────────┐ ┌────────┐ ┌────────┐       ┌──────────┐ ┌──────────┐       ┌──────────┐ ┌──────────┐       ┌───────┐ ┌───────┐ ┌───────┐ ┌───────┐       ┌──────────┐ ┌──────────┐       ┌──────────┐ ┌──────────┐
-   │  1.1   │ │  1.2   │ │  1.3   │       │   2.1    │ │   2.2    │       │   3.1    │ │   3.2    │       │  4.1  │ │  4.2  │ │  4.3  │ │  4.4  │       │   5.1    │ │   5.2    │       │   6.1    │ │   6.2    │
-   │Define  │ │Define  │ │Define  │       │Connect  │ │  Build   │       │ Provide │ │ Maintain│       │Provide│ │Provide│ │Provide│ │Provide│       │ Provide │ │ Maintain│       │ Assess │ │ Assess │
-   │Residential│Commercial│Community│      │Existing │ │   Road   │       │ Housing │ │ Housing │       │School │ │ Parks │ │Health │ │ Banks │       │Business │ │Commercial│       │Infra-  │ │Service │
-   │ Areas  │ │ Space  │ │Services│       │ City    │ │ Network  │       │         │ │Consistency│     │       │ │       │ │       │ │       │       │ Space  │ │Consistency│    │structure│ │ Access │
-   └────────┘ └────────┘ └────────┘       └──────────┘ └──────────┘       └──────────┘ └──────────┘       └───────┘ └───────┘ └───────┘ └───────┘       └──────────┘ └──────────┘       └──────────┘ └──────────┘
-
-```
 
 ## Activity 1 — Plan the Neighbourhood
 
@@ -141,19 +128,19 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 | ID    | User Story                                                                                                                                                        | Acceptance Criteria                                                                                                                                                                                                                                                                                                                                            | Type                |
 | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| 1.1.1 | **Define Residential Areas** — As a City Planner, I want to define four residential areas so that the neighbourhood has clearly identified locations for housing. | • **Four residential areas** are clearly defined using baseplates, boundary bricks or other clear markers.<br>• Each area is clearly labelled or identifiable as a residential area.<br>• Each area has space for **8 homes** and can be connected to the road network.<br>• The four areas are positioned so that required community services can serve them. | Planning/Definition |
+| 1.1.1 | **Mark Out Residential Areas** — As a City Planner, I want to define four residential areas so that the neighbourhood has clearly identified locations for housing. | • **Four residential areas** are clearly defined using baseplates, boundary bricks or other clear markers.<br>• Each area is clearly labelled or identifiable as a residential area.<br>• Each area has space for **8 homes** and can be connected to the road network.<br>• The four areas are positioned so that required community services can serve them. | Planning/Definition |
 
 ### Epic 1.2 — Define Commercial Space
 
 | ID    | User Story                                                                                                                                           | Acceptance Criteria                                                                                                                                                                                                                                                  | Type                |
 | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| 1.2.1 | **Define Commercial Area** — As a City Planner, I want to define a commercial area so that the neighbourhood has a suitable location for businesses. | • One clearly defined commercial area exists and is clearly marked or labelled.<br>• It is separate from residential-only areas.<br>• It can be connected to the main neighbourhood road.<br>• Its location allows businesses to be accessible to the neighbourhood. | Planning/Definition |
+| 1.2.1 | **Mark Out the Commercial Area** — As a City Planner, I want to define a commercial area so that the neighbourhood has a suitable location for businesses. | • One clearly defined commercial area exists and is clearly marked or labelled.<br>• It is separate from residential-only areas.<br>• It can be connected to the main neighbourhood road.<br>• Its location allows businesses to be accessible to the neighbourhood. | Planning/Definition |
 
 ### Epic 1.3 — Define Community Services
 
 | ID    | User Story                                                                                                                                                      | Acceptance Criteria                                                                                                                                                                                                                                                                                                                               | Type                |
 | ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| 1.3.1 | **Define Service Areas** — As a City Planner, I want to identify suitable locations for community services so that residents can access the services they need. | • Suitable locations are identified for **two schools, two parks, two hospitals and two banks**.<br>• Service areas are clearly marked or identifiable.<br>• Each service location can serve **two residential areas** and can be connected to the road network.<br>• Locations do not conflict with the defined residential or commercial areas. | Planning/Definition |
+| 1.3.1 | **Mark Out Service Areas** — As a City Planner, I want to identify suitable locations for community services so that residents can access the services they need. | • Suitable locations are identified for **two schools, two parks, two hospitals and two banks**.<br>• Service areas are clearly marked or identifiable.<br>• Each service location can serve **two residential areas** and can be connected to the road network.<br>• Locations do not conflict with the defined residential or commercial areas. | Planning/Definition |
 
 ---
 
@@ -176,7 +163,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ## Activity 3 — Build Residential Areas
 
-### Epic 3.1 — Provide Housing
+### Epic 3.1 — Build Housing
 
 | ID    | User Story                                                                                                                  | Acceptance Criteria                                                                                                                                                                                                                                                                                       | Type        |
 | ----- | --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
@@ -190,27 +177,27 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ---
 
-## Activity 4 — Provide Community Services
+## Activity 4 — Build Community Facilities
 
-### Epic 4.1 — Provide Education Services
+### Epic 4.1 — Build Education Facilities
 
 | ID    | User Story                                                                                                                                             | Acceptance Criteria                                                                                                                                                                                 | Type        |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | 4.1.1 | **Place Schools** — As a City Planner, I want to provide schools that serve the residential areas so that residents have access to education services. | • **Two schools** are provided.<br>• Each school serves **two residential areas**.<br>• Each residential area has a connected route to a school.<br>• Each school is connected to the road network. | Development |
 
-### Epic 4.2 — Provide Community Spaces
+### Epic 4.2 — Build Community Spaces
 
 | ID    | User Story                                                                                                                                                            | Acceptance Criteria                                                                                                                                                                                                                       | Type        |
 | ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | 4.2.1 | **Place Parks** — As a City Planner, I want to provide parks that serve the residential areas so that the neighbourhood includes accessible outdoor community spaces. | • **Two parks** are provided.<br>• Each park serves **two residential areas**.<br>• Each residential area has a connected route to a park.<br>• Each park is connected to the neighbourhood road network and is visually distinguishable. | Development |
 
-### Epic 4.3 — Provide Health Services
+### Epic 4.3 — Build Health Facilities
 
 | ID    | User Story                                                                                                                                                        | Acceptance Criteria                                                                                                                                                                                                                         | Type        |
 | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | 4.3.1 | **Place Hospitals** — As a City Planner, I want to provide hospitals that serve the residential areas so that residents have access to essential health services. | • **Two hospitals** are provided.<br>• Each hospital serves **two residential areas**.<br>• Each residential area has a connected route to a hospital.<br>• Each hospital is connected to the road network and is visually distinguishable. | Development |
 
-### Epic 4.4 — Provide Financial Services
+### Epic 4.4 — Build Financial Facilities
 
 | ID    | User Story                                                                                                                                                   | Acceptance Criteria                                                                                                                                                                                                         | Type        |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
@@ -218,9 +205,9 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ---
 
-## Activity 5 — Create Commercial Area
+## Activity 5 — Build Commercial Area
 
-### Epic 5.1 — Provide Business Space
+### Epic 5.1 — Build Commercial Facilities
 
 | ID    | User Story                                                                                                                                           | Acceptance Criteria                                                                                                                                                                                                          | Type        |
 | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
@@ -236,13 +223,13 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ## Activity 6 — Validate the Neighbourhood
 
-### Epic 6.1 — Assess Infrastructure
+### Epic 6.1 — Validate Connectivity
 
 | ID    | User Story                                                                                                                                             | Acceptance Criteria                                                                                                                                                                                                                                                                                                                 | Type       |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | 6.1.1 | **Check Connectivity** — As a City Planner, I want to check that the neighbourhood is connected so that people can travel between the different areas. | • The neighbourhood connects to the existing city road.<br>• The main neighbourhood road provides a **continuous route through the neighbourhood**.<br>• All four residential areas, community services and the commercial area are connected to the road network.<br>• No main neighbourhood area is isolated or forms a dead end. | Validation |
 
-### Epic 6.2 — Assess Accessibility
+### Epic 6.2 — Validate Service Accessibility
 
 | ID    | User Story                                                                                                                                                           | Acceptance Criteria                                                                                                                                                                                    | Type       |
 | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- |
@@ -318,7 +305,7 @@ For this exercise, split the following stories into smaller user stories. The or
 Split into:
 
 * **3.1.1a Add One Home** — Add one home to demonstrate the basic housing capability.
-* **3.1.1b Add Additional Homes** — Extend the housing in the residential areas.
+* **3.1.1b Add More Homes** — Extend the housing in the residential areas.
 * **3.1.1c Complete Residential Housing** — Complete the required 8 homes in each residential area.
 
 ### 4.1.1 Place Schools
@@ -354,7 +341,7 @@ Split into:
 Split into:
 
 * **5.1.1a Place One Shop** — Place an initial shop in the commercial area.
-* **5.1.1b Add Further Shops** — Extend the commercial area with additional shops.
+* **5.1.1b Add More Shops** — Extend the commercial area with additional shops.
 
 ### 3.2.1 Keep Housing Consistent
 
@@ -370,63 +357,81 @@ Split into:
 * **5.2.1a Standardise Shop Design**
 * **5.2.1b Complete the Commercial Area**
 
-> **Important:** Once a story is split, the original story is replaced by the smaller stories for release planning. Do not assign both the original and split stories to releases.
+### 6.1.1 Check Connectivity
+
+Split into:
+
+* **6.1.1a Validate Initial Connectivity** — Check that the initial neighbourhood prototype connects to the existing city road and that the roads and areas included in the prototype are connected.
+* **6.1.1b Validate Complete Connectivity** — Check that all required residential areas, community facilities and the commercial area are connected to the road network, with no isolated areas or dead ends.
+
+### 6.2.1 Check Service Access
+
+Split into:
+
+* **6.2.1a Validate Initial Service Access** — Check that the initial school, park, hospital and bank are connected to the road network and that the residential area served by each facility has access to it.
+* **6.2.1b Validate Complete Service Access** — Check that each of the four residential areas has access to a school, park, hospital and bank, in accordance with the neighbourhood requirements.
+
+> **Important:** Once a story is split, the original story is replaced by the smaller stories for release planning. Do not assign both the original and split stories to releases. Use the `a` stories for the initial MVP where appropriate and the `b` stories for completing the neighbourhood in Release 2.
 
 ---
 
 ## 7. Release Plan
 
-### MVP — Core Neighbourhood Layout
+### MVP — Build the Initial Neighbourhood Prototype
 
 **MVP Definition**
 
-The MVP is the smallest complete version that demonstrates the core value of the product and allows the City Planner to explore the neighbourhood and provide feedback.
+The MVP is the smallest usable version of the product that demonstrates its core value and allows the City Planner to explore, review and provide feedback on an initial neighbourhood layout.
 
 **Release Goal**
 
-Create a small but complete neighbourhood prototype in the first sprint, with basic housing, services, shops and connected roads.
+Create an initial neighbourhood prototype in the first sprint, with defined residential and commercial areas, connected roads, one home, one school, one park, one hospital, one bank and one shop. The prototype should be ready for review, with further housing, facilities, consistency improvements and complete service coverage planned for Release 2.
 
 **Stories included in the MVP:**
 
-* **1.1.1 Define Residential Areas**
-* **1.2.1 Define Commercial Area**
-* **1.3.1 Define Service Areas**
-* **2.1.1 Create Neighbourhood Entrance**
-* **2.2.1 Build Main Neighbourhood Road**
-* **2.2.2 Build Internal Roads**
-* **3.1.1a Add One Home**
-* **4.1.1a Place One School**
-* **4.2.1a Place One Park**
-* **4.3.1a Place One Hospital**
-* **4.4.1a Place One Bank**
-* **5.1.1a Place One Shop**
-* **6.1.1 Check Connectivity**
-* **6.2.1 Check Service Access**
+- 1.1.1 Mark Out Residential Areas
+- 1.2.1 Mark Out the Commercial Area
+- 1.3.1 Mark Out Service Areas
+- 2.1.1 Create Neighbourhood Entrance
+- 2.2.1 Build Main Neighbourhood Road
+- 2.2.2 Build Internal Roads
+- 3.1.1a Add One Home
+- 4.1.1a Place One School
+- 4.2.1a Place One Park
+- 4.3.1a Place One Hospital
+- 4.4.1a Place One Bank
+- 5.1.1a Place One Shop
+- 6.1.1a Validate Initial Connectivity
+- 6.2.1a Validate Initial Service Access
 
-### Release 2 — Expand the Neighbourhood
+### Release 2 — Complete the Neighbourhood
 
 **Release Goal**
 
-Extend the MVP to meet the full neighbourhood requirements and improve consistency.
+Extend the MVP to meet the full neighbourhood requirements, including the required housing, facilities and shops, and ensure that the neighbourhood is connected, accessible and visually consistent.
 
 **Stories included:**
 
-* **3.1.1b Add Additional Homes**
-* **3.1.1c Complete Residential Housing**
-* **3.2.1a Apply Consistent Design to Initial Homes**
-* **3.2.1b Apply Consistent Design Across All Housing**
-* **4.1.1b Place Second School**
-* **4.2.1b Place Second Park**
-* **4.3.1b Place Second Hospital**
-* **4.4.1b Place Second Bank**
-* **5.1.1b Add Further Shops**
-* **5.2.1a Standardise Shop Design**
-* **5.2.1b Complete the Commercial Area**
-* **6.1.1 Check Connectivity**
-* **6.2.1 Check Service Access**
+- 3.1.1b Add More Homes
+- 3.1.1c Complete Residential Housing
+- 3.2.1a Apply Consistent Design to Initial Homes
+- 3.2.1b Apply Consistent Design Across All Housing
+- 4.1.1b Place Second School
+- 4.2.1b Place Second Park
+- 4.3.1b Place Second Hospital
+- 4.4.1b Place Second Bank
+- 5.1.1b Add More Shops
+- 5.2.1a Standardise Shop Design
+- 5.2.1b Complete the Commercial Area
+- 6.1.1b Validate Complete Connectivity
+- 6.2.1b Validate Complete Service Access
 
-### Release 3 — Refine Based on Feedback
+### Release 3 — Refine the Neighbourhood Based on Feedback
 
-Use feedback from the City Planner and stakeholders to identify and prioritise further changes.
+**Release Goal**
 
-New or changed stories should be added to the Product Backlog based on what is learned from the previous releases.
+Improve the neighbourhood based on feedback from the City Planner and relevant stakeholders, prioritising changes that improve usability, layout, accessibility or consistency.
+
+**Stories included:**
+
+To be determined based on feedback and backlog prioritisation. Add new or updated user stories to the Product Backlog to capture the agreed improvements, then select the highest-priority stories for Release 3.
