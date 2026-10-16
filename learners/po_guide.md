@@ -176,7 +176,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ---
 
-## Activity 4 — Provide Community Services
+## Activity 4 — Build Community Facilities
 
 ### Epic 4.1 — Provide Education Services
 
@@ -204,7 +204,7 @@ Citizens and Local Business Owners are **stakeholders rather than additional per
 
 ---
 
-## Activity 5 — Create Commercial Area
+## Activity 5 — Build Commercial Area
 
 ### Epic 5.1 — Provide Business Space
 
