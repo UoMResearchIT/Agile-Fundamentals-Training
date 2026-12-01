@@ -4,7 +4,7 @@ title: "Acknowledgements and References"
 
 ## Acknowledgements
 
-I would like to acknowledge and thank Ann Gledson, Andrew Gait and Chandima Samarakoon for their contributions to the Agile Fundamentals training materials. Ann Gledson reviewed the course notes and supported the implementation of improvements following the course dry run. Andrew Gait supported the course review, helped implement improvements based on feedback from the dry run, and contributed to setting up the Miro board and preparing its instructions and guidance. Chandima Samarakoon contributed by adding links to relevant terms in the course glossary.
+I would like to acknowledge and thank [Ann Gledson](https://github.com/AnnAnnFryingPan), [Andrew Gait](https://github.com/andrewgait) and [Chandima Samarakoon Mudiyanselage](https://github.com/chandima131) for their contributions to the Agile Fundamentals training materials. Ann Gledson reviewed the course notes and supported the implementation of improvements following the course dry run. Andrew Gait supported the course review, helped implement improvements based on feedback from the dry run, and contributed to setting up the Miro board and preparing its instructions and guidance. Chandima Samarakoon contributed by adding links to relevant terms in the course glossary.
 
 I would also like to thank the [CHARTED Network+](https://drtp-skills.ac.uk/about/charted/) for funding my Professional Agile certifications. The knowledge and skills gained through this professional development informed my contribution to the design and development of Agile Fundamentals, helping to strengthen and improve the course content.
 
