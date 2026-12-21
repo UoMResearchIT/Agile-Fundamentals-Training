@@ -5,14 +5,10 @@ on:
     types:
       [closed]
 
-permissions:
-  actions: write  # to allow other workflows to access artifacts
-  contents: read
-
 jobs:
   send-close-signal:
     name: "Send closing signal"
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     if: ${{ github.event.action == 'closed' }}
     steps:
       - name: "Create PRtifact"
@@ -24,4 +20,3 @@ jobs:
         with:
           name: pr
           path: ./pr
-
