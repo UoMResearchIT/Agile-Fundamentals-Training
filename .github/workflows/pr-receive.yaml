@@ -16,9 +16,6 @@ jobs:
     runs-on: ubuntu-22.04
     outputs:
       is_valid: ${{ steps.check-pr.outputs.VALID }}
-    permissions:
-      pull-requests: read
-      contents: read
     steps:
       - name: "Record PR number"
         id: record
@@ -53,8 +50,6 @@ jobs:
     needs: test-pr
     runs-on: ubuntu-22.04
     if: ${{ needs.test-pr.outputs.is_valid == 'true' }}
-    permissions:
-      contents: write
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
       RENV_PATHS_ROOT: ~/.local/share/renv/
@@ -63,10 +58,10 @@ jobs:
       MD: ${{ github.workspace }}/site/built
     steps:
       - name: "Check Out Main Branch"
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: "Check Out Staging Branch"
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         with:
           ref: md-outputs
           path: ${{ env.MD }}
@@ -79,24 +74,6 @@ jobs:
 
       - name: "Set up Pandoc"
         uses: r-lib/actions/setup-pandoc@v2
-
-      - name: "Install System Dependencies"
-        run: |
-          sudo apt update
-          sudo apt install -y \
-          libcurl4-openssl-dev \
-          libssl-dev \
-          libxml2-dev \
-          libfontconfig1-dev \
-          libfreetype6-dev \
-          libfribidi-dev \
-          libharfbuzz-dev \
-          libicu-dev \
-          libjpeg-turbo8-dev \
-          libpng-dev \
-          libuv1-dev \
-          libwebp-dev \
-          libtiff-dev
 
       - name: "Setup Lesson Engine"
         uses: carpentries/actions/setup-sandpaper@main
@@ -134,6 +111,7 @@ jobs:
         with:
           name: pr
           path: ${{ env.PR }}
+          overwrite: true
 
       - name: "Upload Diff"
         uses: actions/upload-artifact@v4
